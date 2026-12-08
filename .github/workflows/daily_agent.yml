@@ -1,0 +1,48 @@
+name: Daily Local SEO Lead & Preview Agent
+
+on:
+  schedule:
+    - cron: "0 14 * * *" # 8:00 AM CST (UTC-6)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-daily-agent:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run auto_agent.py
+        env:
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 auto_agent.py
+
+      - name: Commit and push updated previews and seen_leads.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d previews ]; then
+            git add previews/
+          fi
+          git add seen_leads.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: add daily preview sites and update seen leads"
+            git push origin HEAD:main
+          fi

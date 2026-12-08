@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Visibility Audit — Quick 6 Auto</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.35in;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #0f172a;
+      background: #f1f5f9;
+      line-height: 1.4;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 7.8in;
+      margin: 20px auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+      padding: 22px 24px 18px;
+      border: 1px solid #e2e8f0;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .page {
+        margin: 0;
+        max-width: 100%;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #e2e8f0;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #2563eb;
+      margin-bottom: 4px;
+    }
+
+    .business-name {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .business-meta {
+      font-size: 11.5px;
+      color: #475569;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+
+    .score-card {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+
+    .score-ring {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      border: 4px solid currentColor;
+    }
+
+    .score-ring.good { color: #059669; background: #ecfdf5; }
+    .score-ring.warn { color: #d97706; background: #fffbeb; }
+    .score-ring.bad  { color: #dc2626; background: #fef2f2; }
+
+    .score-num {
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .score-denom {
+      font-size: 9px;
+      font-weight: 600;
+      opacity: 0.8;
+      margin-top: 2px;
+    }
+
+    .score-details {
+      text-align: left;
+    }
+
+    .score-title {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+    }
+
+    .score-tier {
+      font-size: 14px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-top: 1px;
+    }
+
+    .score-sub {
+      font-size: 10.5px;
+      color: #64748b;
+    }
+
+    /* Main Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1.68fr 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .section {
+      margin-bottom: 13px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e293b;
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-sub {
+      font-size: 10.5px;
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0;
+      color: #64748b;
+    }
+
+    /* Check List Cards */
+    .check-list {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 11px;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 11.5px;
+    }
+
+    .check-row:last-child {
+      border-bottom: none;
+    }
+
+    .check-label {
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    .check-note {
+      font-size: 10.5px;
+      color: #64748b;
+      font-weight: 400;
+    }
+
+    .check-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .check-value {
+      font-weight: 600;
+      color: #334155;
+      font-size: 11px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .badge-pass {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-warn {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .badge-flag {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    /* Top 3 Fixes */
+    .fixes-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .fix-card {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #2563eb;
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .fix-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .fix-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .fix-desc {
+      font-size: 10.8px;
+      color: #334155;
+      line-height: 1.38;
+    }
+
+    /* Right Column: Mobile Preview */
+    .preview-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      background: #f8fafc;
+      padding: 11px;
+      text-align: center;
+    }
+
+    .phone-frame {
+      width: 100%;
+      max-width: 210px;
+      margin: 0 auto 8px;
+      background: #0f172a;
+      border-radius: 18px;
+      padding: 8px 6px;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.14);
+    }
+
+    .phone-notch {
+      width: 54px;
+      height: 4px;
+      background: #334155;
+      border-radius: 99px;
+      margin: 0 auto 6px;
+    }
+
+    .phone-screen {
+      background: #ffffff;
+      border-radius: 11px;
+      overflow: hidden;
+      aspect-ratio: 390 / 844;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .phone-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .no-screenshot {
+      padding: 18px 12px;
+      font-size: 11px;
+      color: #64748b;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .website-caption {
+      font-size: 10px;
+      color: #475569;
+      word-break: break-all;
+      margin-top: 2px;
+    }
+
+    .quick-summary {
+      margin-top: 10px;
+      padding: 9px 10px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      text-align: left;
+      font-size: 10.5px;
+      color: #334155;
+      line-height: 1.4;
+    }
+
+    .quick-summary strong {
+      display: block;
+      font-size: 10.5px;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 13px;
+      padding-top: 9px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9.8px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <div class="eyebrow">Local Visibility &amp; Google Business Audit</div>
+        <h1 class="business-name">Quick 6 Auto</h1>
+        <div class="business-meta">
+          <span><strong>Location:</strong> 2017 SW 6th Ave, Topeka, KS 66606, USA</span>
+          <span><strong>Phone:</strong> (785) 608-2422</span>
+          <span><strong>Audit Date:</strong> Dec 07, 2026</span>
+        </div>
+      </div>
+
+      <div class="score-card">
+        <div class="score-ring good">
+          <span class="score-num">90</span>
+          <span class="score-denom">/ 100</span>
+        </div>
+        <div class="score-details">
+          <div class="score-title">Visibility Score</div>
+          <div class="score-tier">Strong Visibility</div>
+          <div class="score-sub">1 issue flagged</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-grid">
+      <div class="left-col">
+        <section class="section">
+          <div class="section-title">
+            <span>1. Google Business Profile</span>
+            <span class="section-sub">How customers find &amp; trust you on Google</span>
+          </div>
+          <div class="check-list">
+            <div class="check-row"><div><div class="check-label">Website Listed</div><div class="check-note">Helps customers learn more &amp; book</div></div><div class="check-right"><span class="check-value">Listed</span><span class="badge badge-pass">Pass</span></div></div>
+<div class="check-row"><div><div class="check-label">Business Hours</div><div class="check-note">Tells local searchers when you are open</div></div><div class="check-right"><span class="check-value">7 days</span><span class="badge badge-pass">Pass</span></div></div>
+<div class="check-row"><div><div class="check-label">Profile Photos</div><div class="check-note">Target: 10+ photos (API returns up to 10)</div></div><div class="check-right"><span class="check-value">10 photos</span><span class="badge badge-pass">Pass</span></div></div>
+<div class="check-row"><div><div class="check-label">Star Rating</div><div class="check-note">Target: 4.3 stars or higher</div></div><div class="check-right"><span class="check-value">5.0 ★</span><span class="badge badge-pass">Pass</span></div></div>
+<div class="check-row"><div><div class="check-label">Customer Reviews</div><div class="check-note">Target: 25+ reviews for strong trust</div></div><div class="check-right"><span class="check-value">22 reviews</span><span class="badge badge-flag">Under 25</span></div></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <span>2. Website &amp; Mobile Experience</span>
+            <span class="section-sub">Tested on a phone screen (390&times;844)</span>
+          </div>
+          <div class="check-list">
+            <div class="check-row"><div><div class="check-label">Mobile Speed Score</div><div class="check-note">Google PageSpeed mobile performance</div></div><div class="check-right"><span class="check-value">76 / 100</span><span class="badge badge-pass">Fast</span></div></div>
+<div class="check-row"><div><div class="check-label">Mobile SEO Score</div><div class="check-note">Search engine readability on phones</div></div><div class="check-right"><span class="check-value">100 / 100</span><span class="badge badge-pass">Strong</span></div></div>
+<div class="check-row"><div><div class="check-label">Secure Connection (HTTPS)</div><div class="check-note">Prevents &#x27;Not Secure&#x27; browser warnings</div></div><div class="check-right"><span class="check-value">HTTPS Active</span><span class="badge badge-pass">Pass</span></div></div>
+<div class="check-row"><div><div class="check-label">Tap-to-Call Phone Link</div><div class="check-note">Clickable tel: link for smartphone callers</div></div><div class="check-right"><span class="check-value">Found</span><span class="badge badge-pass">Pass</span></div></div>
+<div class="check-row"><div><div class="check-label">Booking / Contact Button</div><div class="check-note">Clear button to schedule or contact you</div></div><div class="check-right"><span class="check-value">Found</span><span class="badge badge-pass">Pass</span></div></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <span>3. Your Top 3 Fixes</span>
+            <span class="section-sub">Plain-English next steps for maximum impact</span>
+          </div>
+          <div class="fixes-list">
+            <div class="fix-card"><div class="fix-num">1</div><div><div class="fix-title">Collect More Google Reviews (Currently 22)</div><div class="fix-desc">Businesses with 25 or more reviews earn much more trust and appear higher in local search results. Text or email a direct Google review link to happy customers right after each job.</div></div></div>
+<div class="fix-card"><div class="fix-num">2</div><div><div class="fix-title">Keep Asking Customers for Fresh Reviews Every Month</div><div class="fix-desc">Steady new reviews signal to Google that your business is active and trusted. Make asking for a quick review part of your normal wrap-up with every customer.</div></div></div>
+<div class="fix-card"><div class="fix-num">3</div><div><div class="fix-title">Post Weekly Updates &amp; Photos on Google</div><div class="fix-desc">Sharing seasonal offers, completed projects, or quick tips on your Google Business Profile helps your listing stay active and stand out above nearby competitors.</div></div></div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="right-col">
+        <div class="section-title">
+          <span>Mobile Preview</span>
+          <span class="section-sub">390&times;844</span>
+        </div>
+        <div class="preview-card">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <img src="quick_6_auto_mobile.png" alt="Mobile screenshot of Quick 6 Auto" />
+            </div>
+          </div>
+          <div class="website-caption">https://www.quick6auto.com/</div>
+
+          <div class="quick-summary">
+            <strong>What This Means</strong>
+            We found 1 opportunity area across your Google listing and mobile site. Tackling the Top 3 Fixes on the left will help more local customers find, trust, and contact you.
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <span>Prepared for Quick 6 Auto (Quick 6 Auto Topeka, KS)</span>
+      <span>Checks: Google Business Profile, PageSpeed Insights &amp; Mobile Browser Test</span>
+    </footer>
+  </div>
+</body>
+</html>
