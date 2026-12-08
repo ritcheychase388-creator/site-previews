@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boyd’s Garage | Auto Repair in Topeka, KS</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-dark: #1e3a8a;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+      padding-bottom: 72px;
+    }
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 44px 0 40px;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: #cbd5e1;
+      font-size: 1rem;
+      max-width: 600px;
+      margin-bottom: 22px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn-primary {
+      background: #22c55e;
+      color: #052e16;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    main { padding: 28px 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 740px) {
+      .grid { grid-template-columns: 1.15fr 0.85fr; }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .highlights {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .highlights li::before {
+      content: "✓ ";
+      color: #16a34a;
+      font-weight: 800;
+    }
+    .hours-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f1f5f9;
+      color: var(--muted);
+    }
+    .hours-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .hours-list strong { color: var(--ink); font-weight: 600; text-align: right; }
+    .meta-line {
+      margin-top: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta-line a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .reviews-grid {
+      margin-top: 20px;
+      display: grid;
+      gap: 14px;
+    }
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .review-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+    .stars { color: #f59e0b; letter-spacing: 1px; }
+    .review-text { color: #334155; font-size: 14.5px; }
+    .review-date { margin-top: 8px; font-size: 12px; color: #64748b; }
+    footer {
+      text-align: center;
+      padding: 20px 18px;
+      color: #64748b;
+      font-size: 13px;
+    }
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #0f172a;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: center;
+      box-shadow: 0 -4px 14px rgba(15, 23, 42, 0.2);
+    }
+    .sticky-call {
+      display: block;
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 800;
+      padding: 12px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    @media (min-width: 740px) {
+      .sticky-bar { display: none; }
+      body { padding-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="pill">4.3 ★ &middot; 80 Google Reviews</div>
+      <h1>Boyd’s Garage</h1>
+      <p class="subtitle">Reliable car repair and maintenance service serving customers in Topeka, KS and nearby neighborhoods.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:7854089701">Call Now: (785) 408-9701</a>
+        <a class="btn btn-secondary" href="https://maps.google.com/?cid=4054843316006968074&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>Why Topeka Customers Choose Us</h2>
+        <ul class="highlights">
+          <li>Local Auto Repair specialists in Topeka, KS</li>
+          <li>Fast tap-to-call scheduling and straightforward estimates</li>
+          <li>Verified Google listing with local customer feedback</li>
+        </ul>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>Hours &amp; Location</h2>
+        <ul class="hours-list">
+          <li><span>Monday</span><strong>Open 24 hours</strong></li>
+<li><span>Tuesday</span><strong>Open 24 hours</strong></li>
+<li><span>Wednesday</span><strong>Open 24 hours</strong></li>
+<li><span>Thursday</span><strong>Open 24 hours</strong></li>
+<li><span>Friday</span><strong>Open 24 hours</strong></li>
+<li><span>Saturday</span><strong>Open 24 hours</strong></li>
+<li><span>Sunday</span><strong>Open 24 hours</strong></li>
+        </ul>
+        <p class="meta-line"><strong>Address:</strong> 1005 SW 6th Ave, Topeka, KS 66606, USA</p>
+        <p class="meta-line"><strong>Phone:</strong> <a href="tel:7854089701">(785) 408-9701</a></p>
+        
+      </section>
+    </div>
+
+    <section class="reviews-grid">
+      <h2>Customer Reviews</h2>
+      <article class="review-card"><div class="review-head"><strong>Isabel Pelto</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;While traveling, my car started experiencing a thumping and clicking noise. They were able to get us in on a Saturday night and stayed up until the middle of the night to get my Acura MDX repaired, replacing the CV axle and intermediate shaft.
+
+I really appreciated how they took things step by step and made sure each part actually needed to be replaced rather than just making assumptions. They also went above and beyond by bringing my vehicle back to our hotel so we didn’t have to Uber back to the shop to pick it up.
+
+They truly went out of their way to help us, and their kindness and dedication did not go unnoticed. They were an answered prayer, and I cannot recommend them enough!!! Thank you for taking such good care of us and getting us safely back on the road!&rdquo;</p><div class="review-date">3 weeks ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Priscilla Gartner</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;We were on a road trip from Colorado and passing thru Topeka when we noticed that the passenger side of floor was soaked. We called Boyd‘s garage as it was the only auto repair shop open. They are open 24 hours and got us in right away! He, his wife, and the technician were the sweetest people ever. They were able to quickly diagnose and solve the problem! Truly a fantastic experience! Would
+highly recommend! Pricing is fantastic! One of the kindest people I’ve ever met!&rdquo;</p><div class="review-date">3 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Evan Griffin</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;Let me just say ONE thing to start off about the owner of Boyd’s garage, he’s a very genuine guy! As a business owner you wouldn’t expect to make a friend out of it but I was pleasantly surprised after buying a pretty high value car from him! I went through the rent to own process. I put half the value of the vehicle down up front and did what I would consider an in-house finance for the rest of the amount owed. I made the mistake of getting cheap work done to the vehicle which resulted in the transmission needing replaced afterwards! I told him this he understood we worked it out like men. I had a rough Christmas he helped me with anything I needed including allowing me to leave the vehicle at the dealership for the expensive work that needed to be done under the buisness name until I was able to come up with the repair costs. When you know a guy it’s almost guaranteed he knows another right?! Anyway, they replaced my transmission uncertain of if the one I bought would work. But they did it just on word of mouth that I knew it was good! We worked it through and I plan on buying another vehicle through Boyd’s rent a car! He understood that it was Christmas and I had to spend $5000 to fix my issues with the vehicle that I CASUED, there’s no other company or buisness out there I know that would do that! When you go through this shop or this rent to own process with Mr Boyd just know he will be honest and upfront about any and everything regarding your situation and what it takes to make it work for YOU! Great guy, great company would recommend to anyone in a tight spot for work who’s strapped for cash or just looking for a reputable shop to work on there vehicle for any kind of maintenance! Thanks Boyd’s garage and keep up the great work, Topeka needs an honest repair shop that will tell it like it is and that’s you! From foreign to domestic, from a tire change to an engine replacement they are there! I look forward to doing more buisness with you sir!&rdquo;</p><div class="review-date">4 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Jessica Pelto</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;I cannot say enough good things about this garage. They went above and beyond to fix our car late on a Saturday night so we could return home on Sunday morning. They even delivered the car to our hotel for us.  The customer service was superb!&rdquo;</p><div class="review-date">3 weeks ago</div></article>
+    </section>
+  </main>
+
+  <footer>
+    Website preview prepared for Boyd’s Garage &middot; Topeka, KS
+  </footer>
+
+  <div class="sticky-bar"><a class="sticky-call" href="tel:7854089701">Tap to Call (785) 408-9701</a></div>
+</body>
+</html>

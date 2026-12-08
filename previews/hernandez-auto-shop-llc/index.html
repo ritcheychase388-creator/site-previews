@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hernandez Auto shop LLC | Auto Repair in Topeka, KS</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-dark: #1e3a8a;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+      padding-bottom: 72px;
+    }
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 44px 0 40px;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: #cbd5e1;
+      font-size: 1rem;
+      max-width: 600px;
+      margin-bottom: 22px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn-primary {
+      background: #22c55e;
+      color: #052e16;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    main { padding: 28px 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 740px) {
+      .grid { grid-template-columns: 1.15fr 0.85fr; }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .highlights {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .highlights li::before {
+      content: "✓ ";
+      color: #16a34a;
+      font-weight: 800;
+    }
+    .hours-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f1f5f9;
+      color: var(--muted);
+    }
+    .hours-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .hours-list strong { color: var(--ink); font-weight: 600; text-align: right; }
+    .meta-line {
+      margin-top: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta-line a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .reviews-grid {
+      margin-top: 20px;
+      display: grid;
+      gap: 14px;
+    }
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .review-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+    .stars { color: #f59e0b; letter-spacing: 1px; }
+    .review-text { color: #334155; font-size: 14.5px; }
+    .review-date { margin-top: 8px; font-size: 12px; color: #64748b; }
+    footer {
+      text-align: center;
+      padding: 20px 18px;
+      color: #64748b;
+      font-size: 13px;
+    }
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #0f172a;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: center;
+      box-shadow: 0 -4px 14px rgba(15, 23, 42, 0.2);
+    }
+    .sticky-call {
+      display: block;
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 800;
+      padding: 12px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    @media (min-width: 740px) {
+      .sticky-bar { display: none; }
+      body { padding-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="pill">4.2 ★ &middot; 10 Google Reviews</div>
+      <h1>Hernandez Auto shop LLC</h1>
+      <p class="subtitle">Reliable car repair and maintenance service serving customers in Topeka, KS and nearby neighborhoods.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:7855049958">Call Now: (785) 504-9958</a>
+        <a class="btn btn-secondary" href="https://maps.google.com/?cid=3244306292660670180&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>Why Topeka Customers Choose Us</h2>
+        <ul class="highlights">
+          <li>Local Auto Repair specialists in Topeka, KS</li>
+          <li>Fast tap-to-call scheduling and straightforward estimates</li>
+          <li>Verified Google listing with local customer feedback</li>
+        </ul>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>Hours &amp; Location</h2>
+        <ul class="hours-list">
+          <li><span>Monday</span><strong>Open 24 hours</strong></li>
+<li><span>Tuesday</span><strong>Open 24 hours</strong></li>
+<li><span>Wednesday</span><strong>Open 24 hours</strong></li>
+<li><span>Thursday</span><strong>Open 24 hours</strong></li>
+<li><span>Friday</span><strong>Open 24 hours</strong></li>
+<li><span>Saturday</span><strong>Open 24 hours</strong></li>
+<li><span>Sunday</span><strong>Open 24 hours</strong></li>
+        </ul>
+        <p class="meta-line"><strong>Address:</strong> 703 SE Leland St, Topeka, KS 66607, USA</p>
+        <p class="meta-line"><strong>Phone:</strong> <a href="tel:7855049958">(785) 504-9958</a></p>
+        
+      </section>
+    </div>
+
+    <section class="reviews-grid">
+      <h2>Customer Reviews</h2>
+      <article class="review-card"><div class="review-head"><strong>Tony Nguyen</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;Found this shop when my GFs Chevy was knocking before a 3.5hr drive. She was able to make the drive safely and they were able to work on my Mini Cooper and 370z on following weeks. A++&rdquo;</p><div class="review-date">2 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Kaylee Browning</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;I brought my 2007 gsxr 600 to him for a new valve stem my car was done in literally 30 min super quick and also did good work on it!&rdquo;</p><div class="review-date">2 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Jackson Moe</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;I was driving across the country and had some sudden engine issues that needed to be solved quickly. I contacted Hernandez and explained the issue and the parts that I had purchased. He said to bring it over so he could get it done ASAP. I dropped the car off in the morning and it was done by noon that day. He replaced all 6 spark plugs as well as the coils. I would highly recommend Hernandez to anyone who has car trouble in the Topeka area!&rdquo;</p><div class="review-date">6 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Angie Lust</strong><span class="stars">★★★★★</span></div><p class="review-text">&ldquo;It was 9pm Saturday night ac in my car would not work. And this nice gentleman came out to my car when I pulled up to have him look it. Had me taken care of in 30 minutes and very reasonably priced. Would recommend 1000% and will be the first place I go for any automotive issues.&rdquo;</p><div class="review-date">8 months ago</div></article>
+    </section>
+  </main>
+
+  <footer>
+    Website preview prepared for Hernandez Auto shop LLC &middot; Topeka, KS
+  </footer>
+
+  <div class="sticky-bar"><a class="sticky-call" href="tel:7855049958">Tap to Call (785) 504-9958</a></div>
+</body>
+</html>
