@@ -20,7 +20,7 @@ from bs4 import BeautifulSoup
 
 PLACES_SEARCH_URL = "https://places.googleapis.com/v1/places:searchText"
 PLACE_DETAILS_URL = "https://places.googleapis.com/v1/places/{place_id}"
-DEFAULT_BASE_URL = "https://ritcheychase388.github.io/site-previews"
+DEFAULT_BASE_URL = "https://ritcheychase388-creator.github.io/site-previews"
 TARGET_CITY = "Topeka, KS"
 MAX_NEW_LEADS = 3
 
