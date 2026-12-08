@@ -33,17 +33,17 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python3 auto_agent.py
 
-      - name: Commit and push updated previews and seen_leads.json
+      - name: Commit and push updated previews and lead lists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -d previews ]; then
             git add previews/
           fi
-          git add seen_leads.json
+          git add seen_leads.json no_email_leads.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: add daily preview sites and update seen leads"
+            git commit -m "chore: add daily preview sites and update lead lists"
             git push origin HEAD:main
           fi

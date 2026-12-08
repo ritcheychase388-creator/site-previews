@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Automated daily local-business preview generator, Gmail draft creator, and ntfy notifier."""
+"""Automated daily local-business email hunter, preview site generator, Gmail draft creator, and ntfy notifier."""
 
 import argparse
-import base64
 import html
 import imaplib
 import json
@@ -13,10 +12,11 @@ import time
 from email.message import EmailMessage
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
-from urllib.parse import parse_qs, quote_plus, unquote, urlparse
+from urllib.parse import quote_plus, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from ddgs import DDGS
 from google import genai
 
 PLACES_SEARCH_URL = "https://places.googleapis.com/v1/places:searchText"
@@ -25,23 +25,46 @@ PLACE_MEDIA_URL = "https://places.googleapis.com/v1/{photo_name}/media?maxWidthP
 DEFAULT_BASE_URL = "https://ritcheychase388-creator.github.io/site-previews"
 GEMINI_MODEL = "gemini-4-hydrogen"
 TARGET_CITY = "Topeka, KS"
-MAX_NEW_LEADS = 3
+MAX_QUALIFIED_LEADS = 3
+MAX_CANDIDATES_TO_SCAN = 35
+
+WEAK_WEBSITE_HOSTS = (
+    "godaddysites.com",
+    "wixsite.com",
+    "weebly.com",
+    "sites.google.com",
+    "facebook.com",
+)
 
 EMAIL_REGEX = re.compile(r"\b[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}\b")
-IGNORED_EMAIL_DOMAINS = {
+IGNORED_EMAIL_DOMAINS = (
+    "example.com",
+    "wixpress.com",
+    "sentry.io",
     "facebook.com",
+    "google.com",
+    "godaddy.com",
+    "squarespace.com",
     "fb.com",
     "fbcdn.net",
-    "example.com",
-    "sentry.io",
-    "wixpress.com",
     "duckduckgo.com",
-    "google.com",
     "googleapis.com",
     "schema.org",
     "w3.org",
-}
+    "secureserver.net",
+)
+IGNORED_EMAIL_PREFIXES = ("noreply", "no-reply", "donotreply", "mailer-daemon", "postmaster")
 IGNORED_EMAIL_EXTENSIONS = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".css", ".js")
+
+SKIP_SCRAPE_HOSTS = (
+    "facebook.com",
+    "instagram.com",
+    "twitter.com",
+    "x.com",
+    "youtube.com",
+    "linkedin.com",
+    "tiktok.com",
+)
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -52,7 +75,7 @@ DESIGN_ARCHETYPES: List[Dict[str, Any]] = [
     {
         "id": "workshop-industrial",
         "name": "Workshop Industrial",
-        "preferred_niches": ["auto repair", "concrete contractor"],
+        "preferred_niches": ["auto repair", "concrete contractor", "towing", "garage door repair"],
         "palette": {
             "bg": "#fafaf9",
             "surface": "#ffffff",
@@ -72,7 +95,7 @@ DESIGN_ARCHETYPES: List[Dict[str, Any]] = [
     {
         "id": "clean-editorial",
         "name": "Clean Editorial",
-        "preferred_niches": ["HVAC", "plumber"],
+        "preferred_niches": ["HVAC", "plumber", "electrician"],
         "palette": {
             "bg": "#f8fafc",
             "surface": "#ffffff",
@@ -92,7 +115,7 @@ DESIGN_ARCHETYPES: List[Dict[str, Any]] = [
     {
         "id": "heritage-craft",
         "name": "Heritage Craft",
-        "preferred_niches": ["tree service", "landscaping"],
+        "preferred_niches": ["tree service", "landscaping", "fencing", "deck builder"],
         "palette": {
             "bg": "#fcfbf7",
             "surface": "#ffffff",
@@ -112,7 +135,7 @@ DESIGN_ARCHETYPES: List[Dict[str, Any]] = [
     {
         "id": "bold-utility",
         "name": "Bold Utility",
-        "preferred_niches": ["roofing", "plumber"],
+        "preferred_niches": ["roofing", "plumber", "pest control", "pressure washing"],
         "palette": {
             "bg": "#f1f5f9",
             "surface": "#ffffff",
@@ -132,7 +155,7 @@ DESIGN_ARCHETYPES: List[Dict[str, Any]] = [
     {
         "id": "modern-nordic",
         "name": "Modern Nordic",
-        "preferred_niches": ["HVAC", "auto repair"],
+        "preferred_niches": ["HVAC", "auto detailing", "painting"],
         "palette": {
             "bg": "#f4f7f5",
             "surface": "#ffffff",
@@ -152,7 +175,7 @@ DESIGN_ARCHETYPES: List[Dict[str, Any]] = [
     {
         "id": "neighborhood-warm",
         "name": "Neighborhood Warm",
-        "preferred_niches": ["landscaping", "roofing", "concrete contractor"],
+        "preferred_niches": ["handyman", "landscaping", "roofing", "concrete contractor"],
         "palette": {
             "bg": "#fffbeb",
             "surface": "#ffffff",
@@ -179,6 +202,16 @@ TRADE_SERVICES: Dict[str, List[str]] = {
     "tree service": ["Tree Trimming & Pruning", "Tree Removal", "Stump Grinding", "Storm Cleanup", "Lot Clearing"],
     "concrete contractor": ["Driveway Pour / Repair", "Patio or Walkway", "Garage Slab", "Foundation Repair", "Concrete Resurfacing"],
     "landscaping": ["Lawn Maintenance", "Mulch & Bed Cleanup", "Sod & Seeding", "Retaining Wall / Pavers", "Seasonal Yard Cleanup"],
+    "electrician": ["Panel Upgrade", "Outlet & Switch Repair", "Lighting Installation", "Troubleshooting", "EV Charger Install"],
+    "fencing": ["Wood Privacy Fence", "Chain Link Fence", "Vinyl / Aluminum Fence", "Gate Repair", "Storm Fence Repair"],
+    "painting": ["Interior Painting", "Exterior Painting", "Cabinet Refinishing", "Drywall Patch & Paint", "Deck Staining"],
+    "pressure washing": ["Driveway & Sidewalk Wash", "House Soft Wash", "Deck & Fence Cleaning", "Gutter Brightening", "Commercial Flatwork"],
+    "towing": ["Local Emergency Tow", "Jump Start / Battery", "Lockout Service", "Tire Change", "Winch-Out"],
+    "auto detailing": ["Full Interior & Exterior Detail", "Interior Deep Clean", "Paint Correction", "Ceramic Coating", "Headlight Restoration"],
+    "handyman": ["Drywall & Trim Repair", "Door & Window Fix", "Fixture Mounting", "Minor Plumbing / Electrical", "Honey-Do List"],
+    "deck builder": ["New Wood Deck", "Composite Deck Build", "Deck Repair & Boards", "Railing & Stairs", "Covered Porch"],
+    "pest control": ["General Pest Barrier", "Termite Inspection", "Rodent Exclusion", "Ant / Spider Treatment", "Wasp & Hornet Removal"],
+    "garage door repair": ["Broken Spring Replacement", "Opener Repair / Install", "Off-Track Door Fix", "New Garage Door Quote", "Panel & Seal Repair"],
 }
 
 
@@ -208,62 +241,90 @@ def slugify(text: str) -> str:
     return cleaned or "business"
 
 
-def load_json_list(path: Path) -> List[str]:
-    """Load a JSON list of strings from disk."""
+def load_json_list(path: Path) -> List[Any]:
+    """Load a JSON list from disk."""
     if not path.exists():
         return []
     data = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(data, list):
         raise ValueError(f"Expected a JSON list in {path}")
-    return [str(item) for item in data]
+    return data
 
 
-def save_json_list(path: Path, items: List[str]) -> None:
-    """Write a JSON list cleanly with indentation."""
-    path.write_text(json.dumps(items, indent=2) + "\n", encoding="utf-8")
+def save_json(path: Path, data: Any) -> None:
+    """Write JSON cleanly with indentation."""
+    path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 
-def find_new_leads_without_websites(
+def is_qualifying_website(website_url: str) -> bool:
+    """Return True if website is missing or uses a weak/outdated/non-HTTPS URL."""
+    url = (website_url or "").strip()
+    if not url:
+        return True
+    lower = url.lower()
+    if lower.startswith("http://"):
+        return True
+    parsed = urlparse(lower)
+    host = parsed.netloc or lower
+    return any(weak in host for weak in WEAK_WEBSITE_HOSTS)
+
+
+def find_candidates(
     niches: List[str],
-    seen_ids: Set[str],
+    excluded_ids: Set[str],
     api_key: str,
-    limit: int = MAX_NEW_LEADS,
-) -> List[Tuple[str, str]]:
-    """Search niches in Topeka, KS until `limit` unseen businesses without websites are found."""
-    selected: List[Tuple[str, str]] = []
+    max_candidates: int = MAX_CANDIDATES_TO_SCAN,
+) -> List[Dict[str, str]]:
+    """Collect up to `max_candidates` unseen businesses with missing or weak websites."""
+    candidates: List[Dict[str, str]] = []
     queued_ids: Set[str] = set()
 
     headers = {
         "Content-Type": "application/json",
         "X-Goog-Api-Key": api_key,
-        "X-Goog-FieldMask": "places.id,places.displayName,places.websiteUri",
+        "X-Goog-FieldMask": (
+            "places.id,places.displayName,places.formattedAddress,"
+            "places.nationalPhoneNumber,places.websiteUri"
+        ),
     }
 
     for niche in niches:
-        if len(selected) >= limit:
+        if len(candidates) >= max_candidates:
             break
 
         payload = {"textQuery": f"{niche} in {TARGET_CITY}", "pageSize": 20}
-        resp = requests.post(PLACES_SEARCH_URL, headers=headers, json=payload, timeout=20)
+        try:
+            resp = requests.post(PLACES_SEARCH_URL, headers=headers, json=payload, timeout=20)
+        except requests.RequestException as exc:
+            print(f"Warning: Places search error for '{niche}': {exc}")
+            continue
+
         if resp.status_code != 200:
             print(f"Warning: Places search failed for '{niche}' ({resp.status_code}): {resp.text[:200]}")
             continue
 
-        places = resp.json().get("places") or []
-        for place in places:
+        for place in resp.json().get("places") or []:
             place_id = (place.get("id") or "").strip()
-            website = (place.get("websiteUri") or "").strip()
-            if not place_id or website:
+            if not place_id or place_id in excluded_ids or place_id in queued_ids:
                 continue
-            if place_id in seen_ids or place_id in queued_ids:
+
+            website_url = (place.get("websiteUri") or "").strip()
+            if not is_qualifying_website(website_url):
                 continue
 
             queued_ids.add(place_id)
-            selected.append((place_id, niche))
-            if len(selected) >= limit:
+            candidates.append({
+                "place_id": place_id,
+                "niche": niche,
+                "name": ((place.get("displayName") or {}).get("text") or "Local Business").strip(),
+                "address": (place.get("formattedAddress") or TARGET_CITY).strip(),
+                "phone": (place.get("nationalPhoneNumber") or "").strip(),
+                "website_url": website_url,
+            })
+            if len(candidates) >= max_candidates:
                 break
 
-    return selected
+    return candidates
 
 
 def fetch_full_place_details(place_id: str, api_key: str) -> Dict[str, Any]:
@@ -374,51 +435,25 @@ def download_place_photos(photo_names: List[str], preview_dir: Path, api_key: st
 
 
 def _extract_valid_emails(text: str) -> List[str]:
-    """Extract plausible public business email addresses from text."""
+    """Extract plausible public business email addresses while filtering system/fake ones."""
     found: List[str] = []
     for candidate in EMAIL_REGEX.findall(text or ""):
         email = candidate.strip().lower()
         if email.endswith(IGNORED_EMAIL_EXTENSIONS):
             continue
-        domain = email.split("@", 1)[-1]
-        if any(domain == bad or domain.endswith(f".{bad}") for bad in IGNORED_EMAIL_DOMAINS):
+        local_part, _, domain = email.partition("@")
+        if any(local_part.startswith(prefix) for prefix in IGNORED_EMAIL_PREFIXES):
+            continue
+        if any(bad in domain for bad in IGNORED_EMAIL_DOMAINS):
             continue
         if email not in found:
             found.append(email)
     return found
 
 
-def _unwrap_ddg_url(href: str) -> str:
-    """Resolve DuckDuckGo redirect URLs to their target URL."""
-    if not href:
-        return ""
-    if href.startswith("//"):
-        href = "https:" + href
-    parsed = urlparse(href)
-    if "duckduckgo.com" in parsed.netloc and parsed.path.startswith("/l/"):
-        uddg = parse_qs(parsed.query).get("uddg")
-        if uddg:
-            return unquote(uddg[0])
-    return href
-
-
-def _decode_bing_url(href: str) -> str:
-    """Decode Bing redirect URLs (`u=a1<base64>`) to their target URL."""
-    qs = parse_qs(urlparse(href).query)
-    u = (qs.get("u") or [""])[0]
-    if u.startswith("a1"):
-        b64 = u[2:]
-        b64 += "=" * (-len(b64) % 4)
-        try:
-            return base64.urlsafe_b64decode(b64).decode("utf-8", errors="ignore")
-        except Exception:
-            return href
-    return href
-
-
 def _is_facebook_business_url(url: str) -> bool:
     """Filter out generic Facebook utility paths in favor of business pages."""
-    parsed = urlparse(url.lower())
+    parsed = urlparse((url or "").lower())
     if "facebook.com" not in parsed.netloc:
         return False
     blocked_prefixes = (
@@ -438,73 +473,128 @@ def _is_facebook_business_url(url: str) -> bool:
     return not parsed.path.startswith(blocked_prefixes) and parsed.path not in ("", "/")
 
 
-def search_facebook_and_email(business_name: str, city: str = TARGET_CITY) -> Tuple[Optional[str], Optional[str]]:
-    """Search the web for a business's Facebook page URL and any public email address."""
-    query = f'"{business_name}" "{city}" facebook'
-    facebook_url: Optional[str] = None
+def _extract_emails_and_fb_from_html(html_text: str) -> Tuple[Optional[str], Optional[str]]:
+    """Extract first valid email (mailto: or visible text) and Facebook URL from HTML."""
+    soup = BeautifulSoup(html_text, "html.parser")
     found_email: Optional[str] = None
+    facebook_url: Optional[str] = None
 
+    for anchor in soup.select("a[href]"):
+        href = (anchor.get("href") or "").strip()
+        lower_href = href.lower()
+        if lower_href.startswith("mailto:") and not found_email:
+            raw_addr = href.split(":", 1)[1].split("?", 1)[0].strip()
+            valid = _extract_valid_emails(raw_addr)
+            if valid:
+                found_email = valid[0]
+        elif _is_facebook_business_url(href) and not facebook_url:
+            facebook_url = href.split("?")[0] if "/p/" not in href else href
+
+    if not found_email:
+        visible_emails = _extract_valid_emails(soup.get_text(" ", strip=True))
+        if visible_emails:
+            found_email = visible_emails[0]
+
+    if not found_email:
+        raw_emails = _extract_valid_emails(html_text)
+        if raw_emails:
+            found_email = raw_emails[0]
+
+    return found_email, facebook_url
+
+
+def _scrape_url_for_email(url: str) -> Tuple[Optional[str], Optional[str]]:
+    """Fetch a single URL safely and extract any valid email or Facebook link."""
     try:
-        resp = requests.post(
-            "https://html.duckduckgo.com/html/",
-            data={"q": query},
-            headers={"User-Agent": USER_AGENT},
-            timeout=15,
+        resp = requests.get(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"},
+            timeout=10,
+            allow_redirects=True,
         )
         if resp.status_code == 200 and resp.text:
-            soup = BeautifulSoup(resp.text, "html.parser")
-            snippet_emails = _extract_valid_emails(soup.get_text(" ", strip=True))
+            return _extract_emails_and_fb_from_html(resp.text)
+    except requests.RequestException:
+        pass
+    return None, None
+
+
+def find_business_email(
+    business_name: str,
+    website_url: str = "",
+    city: str = TARGET_CITY,
+) -> Tuple[Optional[str], Optional[str]]:
+    """Find a valid email (and optional Facebook URL) via weak website scraping + DDGS search."""
+    found_email: Optional[str] = None
+    facebook_url: Optional[str] = None
+
+    clean_site = (website_url or "").strip()
+    if clean_site and "facebook.com" in clean_site.lower():
+        facebook_url = clean_site
+
+    # Step 1: Scrape weak website homepage + /contact + /about (if not Facebook)
+    if clean_site and "facebook.com" not in clean_site.lower():
+        parsed = urlparse(clean_site)
+        root_url = f"{parsed.scheme}://{parsed.netloc}" if parsed.scheme and parsed.netloc else clean_site
+        pages_to_check = [clean_site]
+        for path in ("/contact", "/contact-us", "/about"):
+            candidate_url = urljoin(root_url + "/", path.lstrip("/"))
+            if candidate_url not in pages_to_check:
+                pages_to_check.append(candidate_url)
+
+        for page_url in pages_to_check:
+            email, fb = _scrape_url_for_email(page_url)
+            if fb and not facebook_url:
+                facebook_url = fb
+            if email:
+                found_email = email
+                return found_email, facebook_url
+
+    # Step 2: Run up to 2 targeted DDGS queries with a 2-second pause between them
+    queries = [
+        f'"{business_name}" "Topeka" "@gmail.com" OR "@yahoo.com" OR "email"',
+        f'"{business_name}" "{city}" contact',
+    ]
+    directory_urls: List[str] = []
+
+    for idx, query in enumerate(queries):
+        if idx > 0:
+            time.sleep(2)
+        try:
+            results = DDGS().text(query, backend="auto", max_results=6) or []
+        except Exception as exc:
+            print(f"    DDGS search error for {business_name}: {exc}")
+            continue
+
+        for item in results:
+            title = str(item.get("title") or "")
+            body = str(item.get("body") or "")
+            href = str(item.get("href") or "").strip()
+
+            if _is_facebook_business_url(href) and not facebook_url:
+                facebook_url = href.split("?")[0] if "/p/" not in href else href
+
+            snippet_emails = _extract_valid_emails(f"{title} {body} {href}")
             if snippet_emails:
                 found_email = snippet_emails[0]
+                return found_email, facebook_url
 
-            for link in soup.select("a.result__a, a[href]"):
-                resolved = _unwrap_ddg_url(link.get("href", ""))
-                if _is_facebook_business_url(resolved):
-                    facebook_url = resolved.split("?")[0] if "/p/" not in resolved else resolved
-                    break
-    except requests.RequestException as exc:
-        print(f"    DuckDuckGo search failed for {business_name}: {exc}")
+            if href:
+                host = urlparse(href.lower()).netloc
+                if host and not any(skip in host for skip in SKIP_SCRAPE_HOSTS):
+                    if href not in directory_urls:
+                        directory_urls.append(href)
 
-    if not facebook_url:
-        try:
-            bing_resp = requests.get(
-                "https://www.bing.com/search",
-                params={"q": query},
-                headers={"User-Agent": USER_AGENT},
-                timeout=15,
-            )
-            if bing_resp.status_code == 200 and bing_resp.text:
-                bing_soup = BeautifulSoup(bing_resp.text, "html.parser")
-                if not found_email:
-                    bing_emails = _extract_valid_emails(bing_soup.get_text(" ", strip=True))
-                    if bing_emails:
-                        found_email = bing_emails[0]
-                for li in bing_soup.select("li.b_algo"):
-                    anchor = li.select_one("h2 a")
-                    if not anchor:
-                        continue
-                    resolved = _decode_bing_url(anchor.get("href", ""))
-                    if _is_facebook_business_url(resolved):
-                        facebook_url = resolved.split("?")[0] if "/p/" not in resolved else resolved
-                        break
-        except requests.RequestException as exc:
-            print(f"    Bing search failed for {business_name}: {exc}")
+    # Step 3: Check up to 2 non-Facebook directory/profile URLs returned by DDGS
+    for url in directory_urls[:2]:
+        email, fb = _scrape_url_for_email(url)
+        if fb and not facebook_url:
+            facebook_url = fb
+        if email:
+            found_email = email
+            return found_email, facebook_url
 
-    if facebook_url and not found_email:
-        try:
-            fb_resp = requests.get(
-                facebook_url,
-                headers={"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"},
-                timeout=12,
-            )
-            if fb_resp.status_code == 200:
-                fb_emails = _extract_valid_emails(fb_resp.text)
-                if fb_emails:
-                    found_email = fb_emails[0]
-        except requests.RequestException:
-            pass
-
-    return facebook_url, found_email
+    return None, facebook_url
 
 
 def choose_archetype(niche: str, used_archetypes: Set[str]) -> Dict[str, Any]:
@@ -828,12 +918,12 @@ def generate_fallback_preview_html(
     }}
     h1, h2, h3 {{ font-family: {archetype["heading_font"]}; line-height: 1.15; }}
     .container {{ width: 100%; max-width: 980px; margin: 0 auto; padding: 0 18px; }}
-    .hero {{ background: {hero_bg_css}; color: #ffffff; padding: { "54px 0" if is_fullbleed else "36px 0" }; text-align: { "center" if is_centered else "left" }; }}
+    .hero {{ background: {hero_bg_css}; color: #ffffff; padding: {"54px 0" if is_fullbleed else "36px 0"}; text-align: {"center" if is_centered else "left"}; }}
     .hero-grid {{ display: grid; grid-template-columns: 1fr; gap: 22px; align-items: center; }}
     @media (min-width: 740px) {{
-      .hero-grid {{ grid-template-columns: { "1.15fr 0.85fr" if (photo_files and not is_fullbleed and not is_centered) else "1fr" }; }}
+      .hero-grid {{ grid-template-columns: {"1.15fr 0.85fr" if (photo_files and not is_fullbleed and not is_centered) else "1fr"}; }}
     }}
-    .badges {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; justify-content: { "center" if is_centered else "flex-start" }; }}
+    .badges {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; justify-content: {"center" if is_centered else "flex-start"}; }}
     .pill {{
       display: inline-flex; align-items: center; gap: 6px;
       padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;
@@ -844,7 +934,7 @@ def generate_fallback_preview_html(
     .status-dot.closed {{ background: #ef4444; }}
     h1 {{ font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin-bottom: 10px; }}
     .sub {{ color: #e2e8f0; margin-bottom: 20px; font-size: 1rem; }}
-    .cta-row {{ display: flex; flex-wrap: wrap; gap: 10px; justify-content: { "center" if is_centered else "flex-start" }; }}
+    .cta-row {{ display: flex; flex-wrap: wrap; gap: 10px; justify-content: {"center" if is_centered else "flex-start"}; }}
     .btn {{
       display: inline-flex; align-items: center; justify-content: center;
       padding: 12px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
@@ -1028,6 +1118,7 @@ def save_gmail_draft(
     business_name: str,
     preview_url: str,
     details: Dict[str, Any],
+    existing_website_url: str = "",
 ) -> bool:
     """Save a ready-to-send draft directly into [Gmail]/Drafts via IMAP."""
     msg = EmailMessage()
@@ -1043,9 +1134,15 @@ def save_gmail_draft(
     else:
         rating_line = f"I came across {business_name} on Google Maps in Topeka, KS, "
 
+    site_note = (
+        "and saw that your Google listing could use a modern, mobile-friendly site update."
+        if existing_website_url
+        else "and saw that your listing doesn't have a website linked yet."
+    )
+
     body = (
         f"Hi {business_name} team,\n\n"
-        f"{rating_line}and saw that your listing doesn't have a website linked yet.\n\n"
+        f"{rating_line}{site_note}\n\n"
         f"I put together a quick, mobile-friendly preview site using your public business info "
         f"so you can see how it looks on a phone:\n"
         f"{preview_url}\n\n"
@@ -1070,30 +1167,38 @@ def save_gmail_draft(
         return False
 
 
-def send_ntfy_notification(ntfy_topic: str, results: List[Dict[str, Any]]) -> None:
+def send_ntfy_notification(
+    ntfy_topic: str,
+    results: List[Dict[str, Any]],
+    candidates_scanned: int,
+) -> None:
     """Send a push notification summary via ntfy.sh."""
     if not ntfy_topic:
         print("Skipping ntfy notification (NTFY_TOPIC not set).")
         return
 
     if not results:
-        title = "Daily Lead Agent: 0 new leads found"
-        body = "Checked all niches in niches.json; no unseen businesses without websites were found today."
+        title = f"Daily Lead Agent: 0 email matches ({candidates_scanned} scanned)"
+        body = (
+            f"Scanned {candidates_scanned} qualifying Topeka businesses across niches.json, "
+            "but none had a verifiable public email address. Saved them to no_email_leads.json for manual calls."
+        )
     else:
-        title = f"Daily Lead Agent: {len(results)} New Preview{'s' if len(results) != 1 else ''} Ready"
-        lines: List[str] = []
+        title = f"Daily Lead Agent: {len(results)} Ready ({candidates_scanned} scanned)"
+        lines: List[str] = [f"Candidates scanned today: {candidates_scanned}"]
         for idx, item in enumerate(results, start=1):
             draft_note = (
-                f"Gmail Draft ready ({item['email']})"
+                "Waiting in Gmail Drafts — review subject & send"
                 if item.get("draft_saved")
-                else ("Email found, draft skipped/failed" if item.get("email") else "No public email found")
+                else "Gmail credentials missing/failed (draft not saved)"
             )
             lines.append(
                 f"{idx}. {item['name']} ({item['niche']} · {item['archetype']})\n"
+                f"   Email: {item['email']}\n"
                 f"   Preview: {item['preview_url']}\n"
                 f"   Draft: {draft_note}\n"
-                f"   Phone: {item['phone'] or 'N/A'}\n"
-                f"   Facebook: {item['facebook_url'] or 'Not found'}"
+                f"   Phone: {item['phone'] or 'N/A'}"
+                + (f"\n   Facebook: {item['facebook_url']}" if item.get("facebook_url") else "")
             )
         body = "\n\n".join(lines)
 
@@ -1110,11 +1215,11 @@ def send_ntfy_notification(ntfy_topic: str, results: List[Dict[str, Any]]) -> No
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run daily local SEO preview + lead outreach agent.")
+    parser = argparse.ArgumentParser(description="Email-first daily local SEO preview + outreach agent.")
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Search and generate previews locally without creating Gmail drafts, sending ntfy, or updating seen_leads.json.",
+        help="Search and generate previews locally without creating Gmail drafts, sending ntfy, or updating JSON trackers.",
     )
     parser.add_argument(
         "--niches",
@@ -1124,8 +1229,14 @@ def main() -> int:
     parser.add_argument(
         "--limit",
         type=int,
-        default=MAX_NEW_LEADS,
-        help="Maximum new businesses to process in this run (default: 3).",
+        default=MAX_QUALIFIED_LEADS,
+        help="Maximum qualified email matches to build in this run (default: 3).",
+    )
+    parser.add_argument(
+        "--max-scan",
+        type=int,
+        default=MAX_CANDIDATES_TO_SCAN,
+        help="Hard safety cap on candidates checked per run (default: 35).",
     )
     args = parser.parse_args()
 
@@ -1145,30 +1256,66 @@ def main() -> int:
     if args.niches.strip():
         niches = [n.strip() for n in args.niches.split(",") if n.strip()]
     else:
-        niches = load_json_list(base_dir / "niches.json")
+        niches = [str(n) for n in load_json_list(base_dir / "niches.json")]
 
     seen_path = base_dir / "seen_leads.json"
-    seen_list = load_json_list(seen_path)
+    seen_list = [str(x) for x in load_json_list(seen_path)]
     seen_set = set(seen_list)
 
-    print(f"Scanning {len(niches)} niches for up to {args.limit} unseen leads without websites...")
-    targets = find_new_leads_without_websites(niches, seen_set, api_key, limit=max(1, args.limit))
-    print(f"Found {len(targets)} qualifying new businesses.")
+    no_email_path = base_dir / "no_email_leads.json"
+    no_email_list: List[Dict[str, str]] = [
+        item for item in load_json_list(no_email_path) if isinstance(item, dict)
+    ]
+    no_email_ids = {str(item.get("place_id", "")).strip() for item in no_email_list if item.get("place_id")}
+
+    excluded_ids = seen_set | no_email_ids
+    max_scan = max(1, min(args.max_scan, MAX_CANDIDATES_TO_SCAN))
+    target_matches = max(1, args.limit)
+
+    print(f"Scanning up to {max_scan} qualifying candidates across {len(niches)} niches (target: {target_matches} with valid emails)...")
+    candidates = find_candidates(niches, excluded_ids, api_key, max_candidates=max_scan)
+    print(f"Found {len(candidates)} unseen candidates (missing or weak websites).")
 
     processed_results: List[Dict[str, Any]] = []
     previews_root = base_dir / "previews"
     used_archetypes: Set[str] = set()
+    candidates_scanned = 0
 
-    for place_id, niche in targets:
+    for cand in candidates:
+        if len(processed_results) >= target_matches:
+            break
+
+        candidates_scanned += 1
+        place_id = cand["place_id"]
+        name = cand["name"]
+        niche = cand["niche"]
+        weak_site = cand["website_url"]
+
+        print(f"\n[{candidates_scanned}/{len(candidates)}] Checking email for: {name} ({niche})")
+        if weak_site:
+            print(f"  Qualifying weak site: {weak_site}")
+        else:
+            print("  Qualifying reason: Missing website")
+
+        email, facebook_url = find_business_email(name, website_url=weak_site, city=TARGET_CITY)
+        if not email:
+            print("  No valid email found — saving to no_email_leads.json and skipping build.")
+            if not args.dry_run and place_id not in no_email_ids:
+                no_email_ids.add(place_id)
+                no_email_list.append({
+                    "place_id": place_id,
+                    "name": name,
+                    "phone": cand["phone"],
+                    "address": cand["address"],
+                })
+            continue
+
+        print(f"  Verified email found: {email}" + (f" | Facebook: {facebook_url}" if facebook_url else ""))
         details = fetch_full_place_details(place_id, api_key)
-        name = details["name"]
         archetype = choose_archetype(niche, used_archetypes)
-        print(f"\nProcessing: {name} ({niche}) | Archetype: {archetype['name']}")
+        print(f"  Archetype: {archetype['name']}")
 
-        facebook_url, email = search_facebook_and_email(name, TARGET_CITY)
-        print(f"  Facebook: {facebook_url or 'Not found'} | Email: {email or 'Not found'}")
-
-        slug = slugify(name)
+        slug = slugify(details["name"])
         preview_dir = previews_root / slug
         if preview_dir.exists() and (preview_dir / "index.html").exists():
             slug = f"{slug}-{place_id[-6:].lower()}"
@@ -1206,17 +1353,18 @@ def main() -> int:
         print(f"  Live URL: {preview_url}")
 
         draft_saved = False
-        if not args.dry_run and email and gmail_address and gmail_app_password:
+        if not args.dry_run and gmail_address and gmail_app_password:
             draft_saved = save_gmail_draft(
                 gmail_address=gmail_address,
                 gmail_app_password=gmail_app_password,
                 to_email=email,
-                business_name=name,
+                business_name=details["name"],
                 preview_url=preview_url,
                 details=details,
+                existing_website_url=weak_site,
             )
             print(f"  Gmail Draft saved: {draft_saved}")
-        elif email and args.dry_run:
+        elif args.dry_run:
             print(f"  [dry-run] Would create Gmail Draft for {email}")
 
         if not args.dry_run and place_id not in seen_set:
@@ -1225,7 +1373,7 @@ def main() -> int:
 
         processed_results.append({
             "place_id": place_id,
-            "name": name,
+            "name": details["name"],
             "niche": niche,
             "archetype": archetype["name"],
             "phone": details["phone"],
@@ -1236,10 +1384,14 @@ def main() -> int:
         })
 
     if not args.dry_run:
-        save_json_list(seen_path, seen_list)
-        send_ntfy_notification(ntfy_topic, processed_results)
+        save_json(seen_path, seen_list)
+        save_json(no_email_path, no_email_list)
+        send_ntfy_notification(ntfy_topic, processed_results, candidates_scanned)
     else:
-        print("\n[dry-run] Skipped updating seen_leads.json and skipped ntfy notification.")
+        print(
+            f"\n[dry-run] Scanned {candidates_scanned} candidates, matched {len(processed_results)} with emails. "
+            "Skipped updating seen_leads.json, no_email_leads.json, and ntfy."
+        )
 
     return 0
 
