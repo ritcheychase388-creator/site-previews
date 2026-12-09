@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "place_id": "ChIJZw7b8_MCv4cRmzguULPuzqY",
+    "name": "Mikey's Certified Auto Care",
+    "phone": "(785) 246-6117",
+    "address": "2219 SW 10th Ave, Topeka, KS 66604, USA"
+  },
+  {
+    "place_id": "ChIJfTlf-30Cv4cRSsJ5j5XDR9U",
+    "name": "Danny's Care Center",
+    "phone": "(785) 228-2340",
+    "address": "700 SW Gage Blvd, Topeka, KS 66606, USA"
+  },
+  {
+    "place_id": "ChIJpZwh8ykdv4cRikLPZHw9rPw",
+    "name": "McElroy's Inc.",
+    "phone": "(785) 266-4870",
+    "address": "3310 SW Topeka Blvd, Topeka, KS 66611, USA"
+  }
+]

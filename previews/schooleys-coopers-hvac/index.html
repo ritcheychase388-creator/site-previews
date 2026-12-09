@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schooleys/Coopers HVAC | Heating &amp; Cooling in Topeka, KS</title>
+  <meta name="description" content="Schooleys/Coopers HVAC in Topeka, KS. Heating, cooling, AC installation, furnace repair, and local HVAC service open Monday–Saturday 8 AM to 9 PM. Call (785) 329-5501.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --accent: #059669;
+      --accent-hover: #047857;
+      --accent-ink: #ffffff;
+      --hero-bg: #1e1b4b;
+      --border: #d1d5db;
+      --radius: 14px;
+      --radius-sm: 8px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img, iframe {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Header Bar */
+    .topbar {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.125rem;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .brand-sub {
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-link {
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.86);
+      transition: color 0.15s ease;
+    }
+
+    .topbar-link:hover {
+      color: #ffffff;
+    }
+
+    .topbar-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+    }
+
+    .topbar-cta:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 52px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: end;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+      color: #f3f4f6;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #9ca3af;
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background-color: #34d399;
+      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+    }
+
+    .status-dot.is-closed {
+      background-color: #f87171;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.125rem, 4.4vw, 3.375rem);
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 58ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      padding: 13px 22px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      padding: 13px 22px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-facts-card {
+      background-color: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .fact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .fact-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .fact-label {
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+
+    .fact-value {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: #ffffff;
+      text-align: right;
+    }
+
+    .fact-value a {
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    /* Section Commons */
+    .section {
+      padding: 56px 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.625rem, 2.8vw, 2.125rem);
+      color: var(--ink);
+    }
+
+    .section-desc {
+      font-size: 0.9375rem;
+      color: var(--muted);
+      max-width: 52ch;
+    }
+
+    /* Bento Photo & Map Showcase */
+    .bento-section {
+      padding-top: 40px;
+      padding-bottom: 56px;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+    }
+
+    .bento-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bento-photo-1 {
+      grid-column: span 7;
+      height: 320px;
+    }
+
+    .bento-photo-2 {
+      grid-column: span 5;
+      height: 320px;
+    }
+
+    .bento-photo-3 {
+      grid-column: span 5;
+      height: 300px;
+    }
+
+    .bento-map {
+      grid-column: span 7;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bento-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .bento-caption {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background-color: rgba(17, 24, 39, 0.82);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .map-frame {
+      width: 100%;
+      flex: 1;
+      border: 0;
+      min-height: 230px;
+    }
+
+    .map-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+    }
+
+    .map-address {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .map-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .map-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Interactive Quick Estimate / Service Selector */
+    .estimate-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .control-group {
+      margin-bottom: 24px;
+    }
+
+    .control-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .control-label {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip[aria-pressed="true"] {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .urgency-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .urgency-btn {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .urgency-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .urgency-btn[aria-pressed="true"] {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-color: var(--hero-bg);
+    }
+
+    .note-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9375rem;
+      color: var(--ink);
+      background-color: #ffffff;
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .summary-panel {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .summary-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .summary-header h3 {
+      font-size: 1.125rem;
+    }
+
+    .summary-count {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: rgba(5, 150, 105, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .summary-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--ink);
+    }
+
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .summary-item span:first-child {
+      color: var(--muted);
+    }
+
+    .summary-item span:last-child {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .summary-preview {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background-color: #f9fafb;
+      border-color: var(--ink);
+    }
+
+    .copy-feedback {
+      font-size: 0.8125rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-align: center;
+      min-height: 1.2em;
+    }
+
+    /* Reviews Section */
+    .rating-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    .stars {
+      color: #d97706;
+      letter-spacing: 1px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .review-text {
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: var(--ink);
+      white-space: pre-line;
+    }
+
+    .review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid #eef2f0;
+      font-size: 0.8125rem;
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .review-time {
+      color: var(--muted);
+    }
+
+    /* Hours & FAQ Section */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .hours-card, .faq-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .hours-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .hours-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background-color: #e5e7eb;
+      color: var(--ink);
+    }
+
+    .hours-badge.is-open {
+      background-color: rgba(5, 150, 105, 0.14);
+      color: #065f46;
+    }
+
+    .hours-badge.is-closed {
+      background-color: rgba(220, 38, 38, 0.12);
+      color: #991b1b;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #eef2f0;
+      font-size: 0.9375rem;
+    }
+
+    .hours-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .hours-row.is-today {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .contact-strip {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .contact-strip a {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-strip a:hover {
+      color: var(--accent);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      margin-top: 16px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 16px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .faq-trigger:hover {
+      color: var(--accent);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1;
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding-bottom: 16px;
+      font-size: 0.9375rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .faq-panel.is-open {
+      display: block;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--hero-bg);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 36px 0;
+      font-size: 0.875rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.85);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .bento-photo-1,
+      .bento-photo-2,
+      .bento-photo-3,
+      .bento-map {
+        grid-column: span 12;
+        height: 260px;
+      }
+
+      .bento-map {
+        height: 310px;
+      }
+
+      .estimate-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 72px;
+      }
+
+      .topbar-nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 36px 0 44px;
+      }
+
+      .section {
+        padding: 40px 0;
+      }
+
+      .urgency-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hours-card, .faq-card {
+        padding: 20px;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background-color: var(--hero-bg);
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        padding: 10px 16px;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .mobile-call-btn {
+        flex: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background-color: var(--accent);
+        color: var(--accent-ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9375rem;
+        padding: 12px 14px;
+        border-radius: var(--radius-sm);
+      }
+
+      .mobile-estimate-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(255, 255, 255, 0.12);
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.875rem;
+        padding: 12px 14px;
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-name">Schooleys/Coopers HVAC</span>
+        <span class="brand-sub">Topeka, KS &middot; Heating &amp; Cooling</span>
+      </div>
+      <nav class="topbar-nav" aria-label="Primary">
+        <a class="topbar-link" href="#gallery">Photos &amp; Map</a>
+        <a class="topbar-link" href="#estimate">Service Estimate</a>
+        <a class="topbar-link" href="#reviews">Reviews</a>
+        <a class="topbar-link" href="#hours-faq">Hours &amp; FAQ</a>
+        <a class="topbar-cta" href="tel:7853295501">Call (785) 329-5501</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill" id="hero-status-pill" aria-live="polite">
+            <span class="status-dot" id="hero-status-dot"></span>
+            <span id="hero-status-text">Checking Topeka hours&hellip;</span>
+          </div>
+          <h1>Dependable HVAC repair and installation in Topeka, KS.</h1>
+          <p class="hero-lead">
+            Locally owned heating and cooling service from Mike, Dustin, and the Schooleys/Coopers HVAC crew. Whether you need a fast AC repair, a furnace check, or a full system replacement, we give straightforward pricing and clean work.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="tel:7853295501">Call (785) 329-5501</a>
+            <a class="btn-secondary" href="#estimate">Build Service Request</a>
+          </div>
+        </div>
+
+        <aside class="hero-facts-card" aria-label="Business details">
+          <div class="fact-row">
+            <span class="fact-label">Location</span>
+            <span class="fact-value">433 SW 32nd Terrace, Topeka, KS 66611</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Phone</span>
+            <span class="fact-value"><a href="tel:7853295501">(785) 329-5501</a></span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Email</span>
+            <span class="fact-value"><a href="mailto:schooleyshvac@gmail.com">schooleyshvac@gmail.com</a></span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Google Rating</span>
+            <span class="fact-value">4.8 &#9733; (35 reviews)</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Bento Photo & Map Grid -->
+    <section class="section bento-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Local Topeka Shop</span>
+            <h2 class="section-title">Work on site &amp; service area</h2>
+          </div>
+          <p class="section-desc">
+            Serving homeowners across Topeka and Shawnee County from SW 32nd Terrace, Monday through Saturday from 8:00 AM to 9:00 PM.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-photo bento-photo-1">
+            <img src="photo1.jpg" alt="Schooleys/Coopers HVAC equipment and installation work in Topeka, KS" loading="eager">
+            <span class="bento-caption">AC &amp; Heating Installations</span>
+          </div>
+          <div class="bento-card bento-photo bento-photo-2">
+            <img src="photo2.jpg" alt="HVAC service and outdoor unit setup by Schooleys/Coopers HVAC" loading="lazy">
+            <span class="bento-caption">Diagnostics &amp; Repairs</span>
+          </div>
+          <div class="bento-card bento-photo bento-photo-3">
+            <img src="photo3.jpg" alt="Completed residential HVAC work in Topeka, Kansas" loading="lazy">
+            <span class="bento-caption">Clean System Upgrades</span>
+          </div>
+          <div class="bento-card bento-map">
+            <iframe
+              class="map-frame"
+              src="https://maps.google.com/maps?q=433+SW+32nd+Terrace%2C+Topeka%2C+KS+66611%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Business Location Map">
+            </iframe>
+            <div class="map-bar">
+              <span class="map-address">433 SW 32nd Terrace, Topeka, KS 66611</span>
+              <a class="map-link" href="https://maps.google.com/?cid=7680940926796596604&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Quick Estimate / Service Selector -->
+    <section class="section" id="estimate">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Quick Service Selector</span>
+            <h2 class="section-title">Tell us what your system needs</h2>
+          </div>
+          <p class="section-desc">
+            Select one or more HVAC services below, choose your timing, and send the summary by email or call us directly.
+          </p>
+        </div>
+
+        <div class="estimate-card">
+          <div>
+            <div class="control-group">
+              <span class="control-label">1. Select service(s) needed</span>
+              <div class="chip-grid" id="service-chips" role="group" aria-label="HVAC Services">
+                <button type="button" class="service-chip" data-service="AC Tune-Up" aria-pressed="false">AC Tune-Up</button>
+                <button type="button" class="service-chip" data-service="Furnace Repair" aria-pressed="false">Furnace Repair</button>
+                <button type="button" class="service-chip" data-service="No-Cool / No-Heat Emergency" aria-pressed="false">No-Cool / No-Heat Emergency</button>
+                <button type="button" class="service-chip" data-service="Thermostat Replacement" aria-pressed="false">Thermostat Replacement</button>
+                <button type="button" class="service-chip" data-service="Full System Quote" aria-pressed="false">Full System Quote</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">2. Timing / urgency</span>
+              <div class="urgency-grid" id="urgency-buttons" role="group" aria-label="Urgency">
+                <button type="button" class="urgency-btn" data-urgency="Today" aria-pressed="true">Today</button>
+                <button type="button" class="urgency-btn" data-urgency="This Week" aria-pressed="false">This Week</button>
+                <button type="button" class="urgency-btn" data-urgency="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="estimate-note">3. Short note (optional)</label>
+              <textarea
+                id="estimate-note"
+                class="note-input"
+                placeholder="Example: Upstairs isn't cooling, thermostat is blank, or looking for a quote on a new AC unit."></textarea>
+            </div>
+          </div>
+
+          <div class="summary-panel" aria-live="polite">
+            <div class="summary-header">
+              <h3>Request Summary</h3>
+              <span class="summary-count" id="selected-count">0 selected</span>
+            </div>
+
+            <ul class="summary-list">
+              <li class="summary-item">
+                <span>Services</span>
+                <span id="summary-services">General HVAC Inquiry</span>
+              </li>
+              <li class="summary-item">
+                <span>Timing</span>
+                <span id="summary-urgency">Today</span>
+              </li>
+              <li class="summary-item">
+                <span>Service Area</span>
+                <span>Topeka, KS</span>
+              </li>
+            </ul>
+
+            <div class="summary-preview" id="summary-message"></div>
+
+            <div class="summary-actions">
+              <a class="btn-primary" id="call-summary-btn" href="tel:7853295501">Call (785) 329-5501 Now</a>
+              <a class="btn-outline" id="email-summary-btn" href="mailto:schooleyshvac@gmail.com">Email Request to Schooleys/Coopers</a>
+              <button type="button" class="btn-outline" id="copy-summary-btn">Copy Summary Text</button>
+              <div class="copy-feedback" id="copy-feedback" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Real Google Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Customer Feedback</span>
+            <h2 class="section-title">What Topeka homeowners say</h2>
+          </div>
+          <div class="rating-summary">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>4.8 average from 35 Google reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-text">&ldquo;AC went out during a hot spell.  Mike and Dustin came by quick to troubleshoot and even went out to buy us a window unit to keep us cool until they could get to us since we needed a new unit.  Installed new AC and mini split quick, clean, and for great price.  Fast and great service!  Thank you!!&rdquo;</p>
+            <div class="review-meta">
+              <span class="review-author">Glenn Baker</span>
+              <span class="review-time">5 &#9733; &middot; 4 months ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">&ldquo;We needed a new AC unit installed and Schooleys was fantastic from start to finish. They gave us a great price that was noticeably better than the other quotes we received. Once the job was scheduled, they got the entire unit in and running the same day. The crew was professional, worked efficiently, and left everything clean. I especially liked that they&rsquo;re a locally owned business &mdash; it made a big difference in the level of care and service we received.
+If you&rsquo;re in the market for a new air conditioning system, I highly recommend giving Schooleys a call. Fair pricing, quick work, and great customer service!&rdquo;</p>
+            <div class="review-meta">
+              <span class="review-author">Garrett Kern</span>
+              <span class="review-time">5 &#9733; &middot; 4 months ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">&ldquo;The crew did an awesome job! Very professional and honest. Quote was very reasonable and install time was fast. We are very satisfied with the service and products.&rdquo;</p>
+            <div class="review-meta">
+              <span class="review-author">Kelly frosch</span>
+              <span class="review-time">5 &#9733; &middot; 3 years ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">&ldquo;My go to HVAC company! Mike and dustin knocked out some projects I had fast! Their pricing was extremely reasonable  and were willing to work with me. Highly recommend giving these guys a call!&rdquo;</p>
+            <div class="review-meta">
+              <span class="review-author">Ryan Green</span>
+              <span class="review-time">5 &#9733; &middot; 2 years ago</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Hours & FAQ Accordion -->
+    <section class="section" id="hours-faq">
+      <div class="container">
+        <div class="info-grid">
+          <div class="hours-card">
+            <div class="hours-header">
+              <div>
+                <span class="eyebrow">Weekly Schedule</span>
+                <h2 class="section-title" style="font-size: 1.5rem;">Shop Hours</h2>
+              </div>
+              <span class="hours-badge" id="hours-badge">Checking&hellip;</span>
+            </div>
+
+            <ul class="hours-list" id="hours-list">
+              <!-- Populated by JavaScript from verified weekdayDescriptions -->
+            </ul>
+
+            <div class="contact-strip">
+              <div>Address: <strong>433 SW 32nd Terrace, Topeka, KS 66611</strong></div>
+              <div>Phone: <a href="tel:7853295501">(785) 329-5501</a></div>
+              <div>Email: <a href="mailto:schooleyshvac@gmail.com">schooleyshvac@gmail.com</a></div>
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <span class="eyebrow">Common Questions</span>
+            <h2 class="section-title" style="font-size: 1.5rem;">Topeka HVAC FAQ</h2>
+
+            <div class="faq-list" id="faq-accordion">
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+                  <span>What hours are you available for AC or furnace repairs?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel is-open" id="faq-1">
+                  We are open Monday through Saturday from 8:00 AM to 9:00 PM, and closed on Sunday. Call (785) 329-5501 during open hours and we will let you know the earliest time we can get out to your home in Topeka.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                  <span>Do you install new air conditioners and mini-split systems?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" id="faq-2">
+                  Yes. In addition to repairs and seasonal tune-ups, we handle full AC replacements and mini-split installations. Call or email us to set up a straightforward quote for your home.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                  <span>How fast can a full AC replacement be installed?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" id="faq-3">
+                  Once your quote is approved and the job is scheduled, standard residential AC change-outs are typically completed and running the same day, with all work areas cleaned up before we leave.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+                  <span>How do I request a quote or schedule service?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" id="faq-4">
+                  You can call us directly at (785) 329-5501, email schooleyshvac@gmail.com, or use the Quick Service Selector above to build a pre-filled email with your selected service and timing.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-name">Schooleys/Coopers HVAC</div>
+        <div>433 SW 32nd Terrace, Topeka, KS 66611, USA</div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:7853295501">(785) 329-5501</a>
+        <a href="mailto:schooleyshvac@gmail.com">schooleyshvac@gmail.com</a>
+        <a href="https://maps.google.com/?cid=7680940926796596604&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick contact actions">
+    <a class="mobile-call-btn" href="tel:7853295501">Call (785) 329-5501</a>
+    <a class="mobile-estimate-btn" href="#estimate">Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* -----------------------------------------------------------
+         1. Live Open / Closed Status Parser (America/Chicago)
+      ----------------------------------------------------------- */
+      var HOURS_DESCRIPTIONS = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+        "Saturday: 8:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+        "Sunday: Closed"
+      ];
+
+      function normalizeSpaces(str) {
+        return str.replace(/[\u202f\u2009\u00a0]/g, ' ').trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        var clean = normalizeSpaces(timeStr).toUpperCase();
+        var match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var mins = parseInt(match[2], 10);
+        var period = match[3];
+        if (period === 'AM' && hours === 12) hours = 0;
+        if (period === 'PM' && hours !== 12) hours += 12;
+        return hours * 60 + mins;
+      }
+
+      function getChicagoNowParts() {
+        var now = new Date();
+        var formatter = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/Chicago',
+          weekday: 'long',
+          hour: 'numeric',
+          minute: 'numeric',
+          hour12: false
+        });
+        var parts = formatter.formatToParts(now);
+        var weekday = '';
+        var hour = 0;
+        var minute = 0;
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === 'weekday') weekday = parts[i].value;
+          if (parts[i].type === 'hour') hour = parseInt(parts[i].value, 10);
+          if (parts[i].type === 'minute') minute = parseInt(parts[i].value, 10);
+        }
+        if (hour === 24) hour = 0;
+        return {
+          weekday: weekday,
+          minutes: hour * 60 + minute
+        };
+      }
+
+      function evaluateOpenStatus() {
+        var chicago = getChicagoNowParts();
+        var todayEntry = null;
+        var hoursListEl = document.getElementById('hours-list');
+        if (hoursListEl) {
+          hoursListEl.innerHTML = '';
+        }
+
+        for (var i = 0; i < HOURS_DESCRIPTIONS.length; i++) {
+          var raw = HOURS_DESCRIPTIONS[i];
+          var colonIdx = raw.indexOf(':');
+          var dayName = raw.slice(0, colonIdx).trim();
+          var timeText = normalizeSpaces(raw.slice(colonIdx + 1));
+          var isToday = dayName.toLowerCase() === chicago.weekday.toLowerCase();
+
+          if (isToday) {
+            todayEntry = { dayName: dayName, timeText: timeText };
+          }
+
+          if (hoursListEl) {
+            var li = document.createElement('li');
+            li.className = 'hours-row' + (isToday ? ' is-today' : '');
+            var spanDay = document.createElement('span');
+            spanDay.textContent = dayName;
+            var spanHours = document.createElement('span');
+            spanHours.textContent = timeText;
+            li.appendChild(spanDay);
+            li.appendChild(spanHours);
+            hoursListEl.appendChild(li);
+          }
+        }
+
+        var isOpen = false;
+        var statusLabel = 'Closed now';
+
+        if (todayEntry) {
+          var lower = todayEntry.timeText.toLowerCase();
+          if (lower.indexOf('open 24 hours') !== -1) {
+            isOpen = true;
+            statusLabel = 'Open 24 hours (Topeka time)';
+          } else if (lower === 'closed') {
+            isOpen = false;
+            statusLabel = 'Closed today (Sunday) \u2022 Opens Mon 8:00 AM';
+          } else {
+            var ranges = todayEntry.timeText.split(',');
+            var closeDisplay = '';
+            for (var r = 0; r < ranges.length; r++) {
+              var parts = ranges[r].split(/\u2013|\u2014|-/);
+              if (parts.length === 2) {
+                var startMin = parseTimeToMinutes(parts[0]);
+                var endMin = parseTimeToMinutes(parts[1]);
+                if (startMin !== null && endMin !== null) {
+                  if (endMin <= startMin) {
+                    if (chicago.minutes >= startMin || chicago.minutes < endMin) {
+                      isOpen = true;
+                      closeDisplay = normalizeSpaces(parts[1]);
+                    }
+                  } else {
+                    if (chicago.minutes >= startMin && chicago.minutes < endMin) {
+                      isOpen = true;
+                      closeDisplay = normalizeSpaces(parts[1]);
+                    }
+                  }
+                }
+              }
+            }
+            if (isOpen) {
+              statusLabel = 'Open now in Topeka \u2022 Closes ' + closeDisplay;
+            } else {
+              statusLabel = 'Closed right now \u2022 Today: ' + todayEntry.timeText;
+            }
+          }
+        }
+
+        var heroDot = document.getElementById('hero-status-dot');
+        var heroText = document.getElementById('hero-status-text');
+        var hoursBadge = document.getElementById('hours-badge');
+
+        if (heroDot) {
+          heroDot.classList.remove('is-open', 'is-closed');
+          heroDot.classList.add(isOpen ? 'is-open' : 'is-closed');
+        }
+        if (heroText) {
+          heroText.textContent = statusLabel;
+        }
+        if (hoursBadge) {
+          hoursBadge.classList.remove('is-open', 'is-closed');
+          hoursBadge.classList.add(isOpen ? 'is-open' : 'is-closed');
+          hoursBadge.textContent = isOpen ? 'Open Now' : 'Closed';
+        }
+      }
+
+      evaluateOpenStatus();
+      setInterval(evaluateOpenStatus, 60000);
+
+      /* -----------------------------------------------------------
+         2. Quick Estimate / Service Selector Widget
+      ----------------------------------------------------------- */
+      var selectedServices = [];
+      var selectedUrgency = 'Today';
+
+      var serviceChips = document.querySelectorAll('#service-chips .service-chip');
+      var urgencyBtns = document.querySelectorAll('#urgency-buttons .urgency-btn');
+      var noteInput = document.getElementById('estimate-note');
+      var countEl = document.getElementById('selected-count');
+      var servicesOutEl = document.getElementById('summary-services');
+      var urgencyOutEl = document.getElementById('summary-urgency');
+      var messagePreviewEl = document.getElementById('summary-message');
+      var emailBtn = document.getElementById('email-summary-btn');
+      var copyBtn = document.getElementById('copy-summary-btn');
+      var copyFeedback = document.getElementById('copy-feedback');
+
+      function updateEstimateSummary() {
+        var servicesText = selectedServices.length > 0
+          ? selectedServices.join(', ')
+          : 'General HVAC Inquiry';
+        var noteText = noteInput ? noteInput.value.trim() : '';
+
+        if (countEl) {
+          countEl.textContent = selectedServices.length + ' selected';
+        }
+        if (servicesOutEl) {
+          servicesOutEl.textContent = servicesText;
+        }
+        if (urgencyOutEl) {
+          urgencyOutEl.textContent = selectedUrgency;
+        }
+
+        var bodyLines = [
+          'Hi Schooleys/Coopers HVAC,',
+          '',
+          'Service(s) needed: ' + servicesText,
+          'Timing / urgency: ' + selectedUrgency,
+          'Location: Topeka, KS area'
+        ];
+        if (noteText) {
+          bodyLines.push('Notes: ' + noteText);
+        }
+        bodyLines.push('', 'Please let me know your availability. Thank you!');
+
+        var fullMessage = bodyLines.join('\n');
+        if (messagePreviewEl) {
+          messagePreviewEl.textContent = fullMessage;
+        }
+
+        if (emailBtn) {
+          var subject = 'HVAC Service Request (' + selectedUrgency + ') - ' + servicesText;
+          emailBtn.href = 'mailto:schooleyshvac@gmail.com?subject=' +
+            encodeURIComponent(subject) +
+            '&body=' + encodeURIComponent(fullMessage);
+        }
+      }
+
+      for (var i = 0; i < serviceChips.length; i++) {
+        serviceChips[i].addEventListener('click', function () {
+          var svc = this.getAttribute('data-service');
+          var idx = selectedServices.indexOf(svc);
+          if (idx === -1) {
+            selectedServices.push(svc);
+            this.setAttribute('aria-pressed', 'true');
+          } else {
+            selectedServices.splice(idx, 1);
+            this.setAttribute('aria-pressed', 'false');
+          }
+          updateEstimateSummary();
+        });
+      }
+
+      for (var j = 0; j < urgencyBtns.length; j++) {
+        urgencyBtns[j].addEventListener('click', function () {
+          selectedUrgency = this.getAttribute('data-urgency');
+          for (var k = 0; k < urgencyBtns.length; k++) {
+            urgencyBtns[k].setAttribute('aria-pressed', urgencyBtns[k] === this ? 'true' : 'false');
+          }
+          updateEstimateSummary();
+        });
+      }
+
+      if (noteInput) {
+        noteInput.addEventListener('input', updateEstimateSummary);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var text = messagePreviewEl ? messagePreviewEl.textContent : '';
+          if (!text) return;
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Summary copied to clipboard.';
+              setTimeout(function () {
+                if (copyFeedback) copyFeedback.textContent = '';
+              }, 2600);
+            }).catch(function () {
+              fallbackCopy(text);
+            });
+          } else {
+            fallbackCopy(text);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          if (copyFeedback) copyFeedback.textContent = 'Summary copied to clipboard.';
+        } catch (err) {
+          if (copyFeedback) copyFeedback.textContent = 'Press Ctrl+C to copy the summary above.';
+        }
+        document.body.removeChild(ta);
+        setTimeout(function () {
+          if (copyFeedback) copyFeedback.textContent = '';
+        }, 2600);
+      }
+
+      updateEstimateSummary();
+
+      /* -----------------------------------------------------------
+         3. FAQ Accordion
+      ----------------------------------------------------------- */
+      var faqTriggers = document.querySelectorAll('#faq-accordion .faq-trigger');
+      for (var f = 0; f < faqTriggers.length; f++) {
+        faqTriggers[f].addEventListener('click', function () {
+          var isExpanded = this.getAttribute('aria-expanded') === 'true';
+          var targetId = this.getAttribute('aria-controls');
+          var targetPanel = document.getElementById(targetId);
+
+          for (var g = 0; g < faqTriggers.length; g++) {
+            var otherId = faqTriggers[g].getAttribute('aria-controls');
+            var otherPanel = document.getElementById(otherId);
+            faqTriggers[g].setAttribute('aria-expanded', 'false');
+            if (otherPanel) otherPanel.classList.remove('is-open');
+          }
+
+          if (!isExpanded) {
+            this.setAttribute('aria-expanded', 'true');
+            if (targetPanel) targetPanel.classList.add('is-open');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+```

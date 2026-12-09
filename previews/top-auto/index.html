@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Auto | Car Repair &amp; Maintenance in Topeka, KS</title>
+  <meta name="description" content="Top Auto in Topeka, KS — honest car repair and maintenance at 230 SW Gage Blvd. Rated 4.9 stars across 42 Google reviews. Call (785) 289-5167.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-ink: #ffffff;
+      --hero-bg: #0f172a;
+      --border: #e2e8f0;
+      --success-bg: #dcfce7;
+      --success-ink: #166534;
+      --closed-bg: #fee2e2;
+      --closed-ink: #991b1b;
+      --radius: 12px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0 0 0.75rem;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Editorial Navigation Bar */
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      white-space: nowrap;
+      background: #e2e8f0;
+      color: var(--ink);
+    }
+
+    .status-pill.is-open {
+      background: var(--success-bg);
+      color: var(--success-ink);
+    }
+
+    .status-pill.is-closed {
+      background: var(--closed-bg);
+      color: var(--closed-ink);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .header-call {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .header-call:hover {
+      background: var(--accent-hover);
+    }
+
+    @media (min-width: 820px) {
+      .nav-links {
+        display: flex;
+      }
+      .header-call {
+        display: inline-flex;
+      }
+    }
+
+    /* Full-bleed Photo Hero */
+    .hero {
+      position: relative;
+      background: var(--hero-bg);
+      color: #ffffff;
+      overflow: hidden;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      padding: 72px 0;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.80) 0%, rgba(15, 23, 42, 0.88) 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 740px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 22px;
+    }
+
+    .trust-badge .stars {
+      color: #fbbf24;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      color: #ffffff;
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 2.2vw, 1.2rem);
+      color: #e2e8f0;
+      max-width: 600px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary-dark {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-secondary-dark:hover {
+      background: rgba(255, 255, 255, 0.20);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 22px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    /* Section Commons */
+    .section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin-bottom: 0;
+    }
+
+    /* Trust Snapshot & Reviews */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 700px) {
+      .trust-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+    }
+
+    .trust-card-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .trust-card-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .trust-card-note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 740px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-stars {
+      color: #d97706;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+
+    .review-time {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .review-author {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .review-source {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Quick Estimate Widget */
+    .estimate-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) {
+      .estimate-layout {
+        grid-template-columns: 1.25fr 0.95fr;
+      }
+    }
+
+    .panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .panel-white {
+      background: var(--surface);
+    }
+
+    .field-label {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.94rem;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .chip-btn {
+      appearance: none;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background: #e0f2fe;
+      border-color: var(--accent);
+      color: #075985;
+      font-weight: 700;
+    }
+
+    .timing-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 88px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--ink);
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      border-color: var(--accent);
+    }
+
+    .summary-card {
+      background: var(--ink);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .summary-card h3 {
+      color: #ffffff;
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .summary-sub {
+      color: #cbd5e1;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .summary-block {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 14px 0;
+    }
+
+    .summary-k {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .summary-v {
+      font-size: 0.96rem;
+      color: #f8fafc;
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .btn-ghost-dark {
+      background: rgba(255, 255, 255, 0.10);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-ghost-dark:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* Hours & Embedded Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 820px) {
+      .location-grid {
+        grid-template-columns: 0.95fr 1.25fr;
+      }
+    }
+
+    .hours-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hours-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-list li.is-today {
+      font-weight: 700;
+      color: var(--accent-hover);
+    }
+
+    .contact-details {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .contact-details a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-details a:hover {
+      text-decoration: underline;
+    }
+
+    .map-frame-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      flex: 1;
+      min-height: 340px;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 12px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .map-footer a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Photo Strip & FAQ */
+    .photo-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+
+    @media (min-width: 700px) {
+      .photo-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .photo-card {
+      margin: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: 0;
+      padding: 18px 20px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-icon {
+      font-size: 1.2rem;
+      line-height: 1;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      display: none;
+    }
+
+    .faq-panel.is-open {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: #cbd5e1;
+      padding: 44px 0 96px;
+      font-size: 0.92rem;
+    }
+
+    @media (min-width: 740px) {
+      .site-footer {
+        padding-bottom: 44px;
+      }
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    .footer-brand {
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar (< 740px) */
+    .mobile-call-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      gap: 10px;
+      box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .mobile-call-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+    }
+
+    .mobile-call-btn {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .mobile-dir-btn {
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    @media (min-width: 740px) {
+      .mobile-call-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Top Auto</span>
+        <span class="brand-sub">230 SW Gage Blvd · Topeka, KS</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#reviews">Reviews</a>
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#hours-map">Hours &amp; Map</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="status-pill" id="header-status-pill" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="header-status-text">Checking hours...</span>
+        </span>
+        <a class="header-call" href="tel:7852895167">Call (785) 289-5167</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <img src="photo1.jpg" alt="Top Auto repair shop in Topeka, Kansas" class="hero-bg-img">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="trust-badge">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span>4.9 Rating &middot; 42 Google Reviews</span>
+        </div>
+        <h1>Straightforward Auto Repair in Topeka, KS</h1>
+        <p class="hero-lead">
+          Top Auto provides car repair and maintenance service at 230 SW Gage Blvd—with clear communication, honest diagnostics, and parts shown after the job.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:7852895167">Call (785) 289-5167</a>
+          <a class="btn btn-secondary-dark" href="https://maps.google.com/?cid=18377174555425222839&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+        <div class="hero-meta">
+          <span>Mon&ndash;Fri: 8:00 AM &ndash; 5:00 PM</span>
+          <span>&bull;</span>
+          <span>230 SW Gage Blvd, Topeka, KS 66606</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Trust Snapshot & Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Verified Local Feedback</span>
+          <h2 class="section-title">Why Topeka Drivers Come Back to Top Auto</h2>
+          <p class="section-desc">
+            Rated 4.9 out of 5 across 42 Google reviews. Customers consistently note transparent explanations, fair pricing, and accurate second opinions.
+          </p>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-card">
+            <div class="trust-card-label">Google Rating</div>
+            <div class="trust-card-value">4.9 / 5.0</div>
+            <p class="trust-card-note">Based on 42 verified customer reviews</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-card-label">Topeka Location</div>
+            <div class="trust-card-value">230 SW Gage Blvd</div>
+            <p class="trust-card-note">Convenient Gage Blvd access in Topeka, KS 66606</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-card-label">Weekday Hours</div>
+            <div class="trust-card-value">8:00 AM &ndash; 5:00 PM</div>
+            <p class="trust-card-note">Monday through Friday &middot; Closed weekends</p>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">8 months ago</span>
+              </div>
+              <p class="review-text">
+                &ldquo;Great shop with honest and fair prices. Great communication and showed me the parts after the job was done. I&rsquo;ll be going back for any other mechanic needs&rdquo;
+              </p>
+            </div>
+            <div class="review-author">
+              <span>Todd Nince</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">8 months ago</span>
+              </div>
+              <p class="review-text">
+                &ldquo;A different shop told me I needed multiple seals replaced and that it would be several thousand dollars. Joey took another look and saw that only one seal was faulty and the others just had backsplash from it. He drastically brought my bill down and saved us both a lot of time. It's not every day you find someone with as much integrity as he has. THANK YOU JOEY.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">
+              <span>Robin</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">10 months ago</span>
+              </div>
+              <p class="review-text">
+                &ldquo;Joey has worked on my vehicle(s) and many family and friends vehicles. He&rsquo;s very knowledgeable and transparent about repair work. If I&rsquo;m not working on my car, Joey is.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">
+              <span>Chase Schwant</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">3 years ago</span>
+              </div>
+              <p class="review-text">
+                &ldquo;The guys at Top Auto were very professional! They did a great job helping me with the loose parts under my van as well as giving it a quick once over. Joey performed the work and was super nice! I definitely recommend and will come back if I need more work done.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">
+              <span>Mark Snead</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Quick Estimate Widget -->
+    <section class="section section-alt" id="estimate">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Quick Service Request</span>
+          <h2 class="section-title">Build Your Repair or Maintenance Summary</h2>
+          <p class="section-desc">
+            Select the services your vehicle needs, pick your preferred timing, and add a quick note. Call directly or send your summary by email so Top Auto has the details ready.
+          </p>
+        </div>
+
+        <div class="estimate-layout">
+          <div class="panel panel-white">
+            <span class="field-label">1. Select one or more services</span>
+            <div class="service-chips" id="service-chips" role="group" aria-label="Auto repair services">
+              <button type="button" class="chip-btn" data-service="Brake Inspection" aria-pressed="false">Brake Inspection</button>
+              <button type="button" class="chip-btn" data-service="Oil & Filter Change" aria-pressed="false">Oil &amp; Filter Change</button>
+              <button type="button" class="chip-btn" data-service="Check Engine Diagnostics" aria-pressed="false">Check Engine Diagnostics</button>
+              <button type="button" class="chip-btn" data-service="A/C & Heating Repair" aria-pressed="false">A/C &amp; Heating Repair</button>
+              <button type="button" class="chip-btn" data-service="Suspension & Alignment" aria-pressed="false">Suspension &amp; Alignment</button>
+            </div>
+
+            <span class="field-label">2. When do you need service?</span>
+            <div class="timing-row" id="timing-row" role="group" aria-label="Preferred timing">
+              <button type="button" class="timing-btn" data-timing="Today" aria-pressed="false">Today</button>
+              <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+              <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+            </div>
+
+            <label class="field-label" for="vehicle-note">3. Vehicle &amp; symptom note (optional)</label>
+            <textarea id="vehicle-note" class="note-input" placeholder="Example: 2016 Honda CR-V, squeaking from front brakes when stopping."></textarea>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Request Summary</h3>
+            <p class="summary-sub">Ready to share with Top Auto &middot; (785) 289-5167</p>
+
+            <div class="summary-block">
+              <div class="summary-k">Selected Services</div>
+              <div class="summary-v" id="summary-services">None selected yet (choose from the list)</div>
+            </div>
+
+            <div class="summary-block">
+              <div class="summary-k">Timing</div>
+              <div class="summary-v" id="summary-timing">This Week</div>
+            </div>
+
+            <div class="summary-block">
+              <div class="summary-k">Vehicle / Notes</div>
+              <div class="summary-v" id="summary-note">No note entered</div>
+            </div>
+
+            <div class="summary-actions">
+              <a class="btn btn-primary" href="tel:7852895167" id="summary-call-btn">Call Top Auto: (785) 289-5167</a>
+              <a class="btn btn-ghost-dark" href="mailto:impallari@gmail.com" id="summary-email-btn">Email Summary to Top Auto</a>
+              <button type="button" class="btn btn-ghost-dark" id="copy-summary-btn">Copy Summary Text</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Hours & Embedded Map -->
+    <section class="section" id="hours-map">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Visit the Shop</span>
+          <h2 class="section-title">Hours &amp; Location in Topeka</h2>
+          <p class="section-desc">
+            Located at 230 SW Gage Blvd in Topeka, KS 66606. Open Monday through Friday from 8:00 AM to 5:00 PM.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="hours-card">
+            <div>
+              <div class="hours-header">
+                <h3 style="margin:0;">Shop Hours</h3>
+                <span class="status-pill" id="card-status-pill">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span id="card-status-text">Checking...</span>
+                </span>
+              </div>
+              <ul class="hours-list" id="hours-list"></ul>
+            </div>
+
+            <div class="contact-details">
+              <p style="margin-bottom:6px;">
+                <strong>Address:</strong> 230 SW Gage Blvd, Topeka, KS 66606, USA
+              </p>
+              <p style="margin-bottom:6px;">
+                <strong>Phone:</strong> <a href="tel:7852895167">(785) 289-5167</a>
+              </p>
+              <p style="margin-bottom:0;">
+                <strong>Email:</strong> <a href="mailto:impallari@gmail.com">impallari@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=230+SW+Gage+Blvd%2C+Topeka%2C+KS+66606%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Business Location Map">
+            </iframe>
+            <div class="map-footer">
+              <span>230 SW Gage Blvd, Topeka, KS 66606</span>
+              <a href="https://maps.google.com/?cid=18377174555425222839&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Photo Strip & FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Around the Shop</span>
+          <h2 class="section-title">Shop Photos &amp; Common Questions</h2>
+          <p class="section-desc">
+            A look at Top Auto in Topeka and answers to practical questions before you bring your vehicle in.
+          </p>
+        </div>
+
+        <div class="photo-strip">
+          <figure class="photo-card">
+            <img src="photo1.jpg" alt="Top Auto service bays and shop exterior in Topeka, KS" loading="lazy">
+          </figure>
+          <figure class="photo-card">
+            <img src="photo2.jpg" alt="Vehicle repair and maintenance work at Top Auto" loading="lazy">
+          </figure>
+          <figure class="photo-card">
+            <img src="photo3.jpg" alt="Top Auto shop facility on SW Gage Blvd" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Can I get a second opinion if another shop quoted a major repair?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel is-open">
+              Yes. Call (785) 289-5167 to schedule a look at your vehicle. Customers regularly bring vehicles to Top Auto for a straightforward inspection so you only fix what is actually faulty.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Will you walk me through what needs to be fixed before doing the work?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Clear communication is central to how the shop operates—we explain what we found before moving forward and can show you the replaced parts once the repair is finished.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What are your hours and do you open on weekends?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Top Auto is open Monday through Friday from 8:00 AM to 5:00 PM, and closed on Saturday and Sunday.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How is the fastest way to book service or ask a question?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Calling <a href="tel:7852895167" style="color:var(--accent);font-weight:700;">(785) 289-5167</a> during weekday hours is fastest. You can also use the Quick Service Request above to email your vehicle details to <a href="mailto:impallari@gmail.com" style="color:var(--accent);font-weight:700;">impallari@gmail.com</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Top Auto</div>
+        <div>230 SW Gage Blvd, Topeka, KS 66606, USA</div>
+        <div>Phone: <a href="tel:7852895167" style="color:#ffffff;text-decoration:none;font-weight:700;">(785) 289-5167</a></div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.facebook.com/TopekaAutoShop/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://maps.google.com/?cid=18377174555425222839&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+        <a href="mailto:impallari@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick actions">
+    <a class="mobile-call-btn" href="tel:7852895167">Call (785) 289-5167</a>
+    <a class="mobile-dir-btn" href="https://maps.google.com/?cid=18377174555425222839&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Directions</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status & Hours Renderer (America/Chicago)
+      const HOURS_DATA = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function parseTimeToMinutes(timeStr) {
+        const cleaned = timeStr.replace(/[\u202f\u2009\u00a0]/g, ' ').trim();
+        const match = cleaned.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const minutes = parseInt(match[2], 10);
+        const period = match[3].toUpperCase();
+        if (period === 'PM' && hours !== 12) hours += 12;
+        if (period === 'AM' && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function getChicagoTimeInfo() {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/Chicago',
+          weekday: 'long',
+          hour: 'numeric',
+          minute: '2-digit',
+          hour12: false
+        });
+        const parts = formatter.formatToParts(now);
+        const map = {};
+        parts.forEach(p => { map[p.type] = p.value; });
+        let h = parseInt(map.hour, 10);
+        if (h === 24) h = 0;
+        const m = parseInt(map.minute, 10);
+        return {
+          weekday: map.weekday,
+          minutesNow: h * 60 + m
+        };
+      }
+
+      function evaluateShopStatus() {
+        const { weekday, minutesNow } = getChicagoTimeInfo();
+        const hoursListEl = document.getElementById('hours-list');
+        let todayLine = '';
+
+        hoursListEl.innerHTML = '';
+        HOURS_DATA.forEach(entry => {
+          const colonIdx = entry.indexOf(':');
+          const dayName = entry.slice(0, colonIdx).trim();
+          const dayHours = entry.slice(colonIdx + 1).trim();
+          const isToday = dayName.toLowerCase() === weekday.toLowerCase();
+          if (isToday) todayLine = dayHours;
+
+          const li = document.createElement('li');
+          if (isToday) li.className = 'is-today';
+          const daySpan = document.createElement('span');
+          daySpan.textContent = dayName;
+          const timeSpan = document.createElement('span');
+          timeSpan.textContent = dayHours;
+          li.appendChild(daySpan);
+          li.appendChild(timeSpan);
+          hoursListEl.appendChild(li);
+        });
+
+        let isOpen = false;
+        let label = 'Closed Now';
+
+        const normalized = todayLine.replace(/[\u202f\u2009\u00a0]/g, ' ').trim();
+        if (/open 24 hours/i.test(normalized)) {
+          isOpen = true;
+          label = 'Open 24 Hours';
+        } else if (/closed/i.test(normalized) || !normalized) {
+          isOpen = false;
+          label = 'Closed Now';
+        } else {
+          const ranges = normalized.split(',').map(r => r.trim());
+          for (const range of ranges) {
+            const parts = range.split(/[\u2013\u2014-]/);
+            if (parts.length === 2) {
+              const start = parseTimeToMinutes(parts[0]);
+              const end = parseTimeToMinutes(parts[1]);
+              if (start !== null && end !== null && minutesNow >= start && minutesNow < end) {
+                isOpen = true;
+                label = 'Open Now \u00b7 Until ' + parts[1].trim();
+                break;
+              }
+            }
+          }
+          if (!isOpen) {
+            label = 'Closed Now';
+          }
+        }
+
+        const headerPill = document.getElementById('header-status-pill');
+        const headerText = document.getElementById('header-status-text');
+        const cardPill = document.getElementById('card-status-pill');
+        const cardText = document.getElementById('card-status-text');
+
+        [headerPill, cardPill].forEach(pill => {
+          pill.classList.remove('is-open', 'is-closed');
+          pill.classList.add(isOpen ? 'is-open' : 'is-closed');
+        });
+        headerText.textContent = label;
+        cardText.textContent = label;
+      }
+
+      evaluateShopStatus();
+      setInterval(evaluateShopStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector Widget
+      const selectedServices = new Set();
+      let selectedTiming = 'This Week';
+
+      const serviceChips = document.querySelectorAll('#service-chips .chip-btn');
+      const timingBtns = document.querySelectorAll('#timing-row .timing-btn');
+      const noteInput = document.getElementById('vehicle-note');
+
+      const summaryServicesEl = document.getElementById('summary-services');
+      const summaryTimingEl = document.getElementById('summary-timing');
+      const summaryNoteEl = document.getElementById('summary-note');
+      const summaryEmailBtn = document.getElementById('summary-email-btn');
+      const copySummaryBtn = document.getElementById('copy-summary-btn');
+
+      function buildSummaryText() {
+        const services = selectedServices.size > 0
+          ? Array.from(selectedServices).join(', ')
+          : 'General vehicle inspection / estimate';
+        const note = noteInput.value.trim() || 'None provided';
+        return (
+          'Service Request for Top Auto\n' +
+          'Services: ' + services + '\n' +
+          'Preferred Timing: ' + selectedTiming + '\n' +
+          'Vehicle / Notes: ' + note
+        );
+      }
+
+      function updateSummary() {
+        const servicesList = selectedServices.size > 0
+          ? Array.from(selectedServices).join(', ')
+          : 'None selected yet (choose from the list)';
+        summaryServicesEl.textContent = servicesList;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteInput.value.trim() || 'No note entered';
+
+        const subject = encodeURIComponent('Service Request - Top Auto (' + selectedTiming + ')');
+        const body = encodeURIComponent(buildSummaryText());
+        summaryEmailBtn.href = 'mailto:impallari@gmail.com?subject=' + subject + '&body=' + body;
+      }
+
+      serviceChips.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const service = btn.getAttribute('data-service');
+          if (selectedServices.has(service)) {
+            selectedServices.delete(service);
+            btn.setAttribute('aria-pressed', 'false');
+          } else {
+            selectedServices.add(service);
+            btn.setAttribute('aria-pressed', 'true');
+          }
+          updateSummary();
+        });
+      });
+
+      timingBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedTiming = btn.getAttribute('data-timing');
+          timingBtns.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          updateSummary();
+        });
+      });
+
+      noteInput.addEventListener('input', updateSummary);
+
+      copySummaryBtn.addEventListener('click', () => {
+        const text = buildSummaryText();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            const orig = copySummaryBtn.textContent;
+            copySummaryBtn.textContent = 'Copied to Clipboard';
+            setTimeout(() => { copySummaryBtn.textContent = orig; }, 2000);
+          });
+        } else {
+          const temp = document.createElement('textarea');
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+          const orig = copySummaryBtn.textContent;
+          copySummaryBtn.textContent = 'Copied to Clipboard';
+          setTimeout(() => { copySummaryBtn.textContent = orig; }, 2000);
+        }
+      });
+
+      updateSummary();
+
+      // 3. FAQ Accordion
+      const faqTriggers = document.querySelectorAll('#faq-list .faq-trigger');
+      faqTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const expanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panel = trigger.nextElementSibling;
+          trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          panel.classList.toggle('is-open', !expanded);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
