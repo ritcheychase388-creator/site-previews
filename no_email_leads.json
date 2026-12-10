@@ -16,5 +16,35 @@
     "name": "McElroy's Inc.",
     "phone": "(785) 266-4870",
     "address": "3310 SW Topeka Blvd, Topeka, KS 66611, USA"
+  },
+  {
+    "place_id": "ChIJJ6s8zC0Dv4cRU_-9FD1ORh4",
+    "name": "Paramount Automotive",
+    "phone": "(785) 438-7308",
+    "address": "3710 SW South Park Ave, Topeka, KS 66609, USA"
+  },
+  {
+    "place_id": "ChIJb3W8yQoDv4cR3m8hSCqgJ64",
+    "name": "Chris Foster Automotive Repair",
+    "phone": "(785) 233-0718",
+    "address": "116 SE Monroe St, Topeka, KS 66603, USA"
+  },
+  {
+    "place_id": "ChIJt-6-KNMAv4cRNYGN2wlDFWM",
+    "name": "Dehn Heating & Cooling Inc",
+    "phone": "(785) 246-2568",
+    "address": "421 NE US 24 HWY, Topeka, KS 66608, USA"
+  },
+  {
+    "place_id": "ChIJM6vDJ24Dv4cR9lOn5AC_h_c",
+    "name": "Haberkorn Heating & Air Conditioning",
+    "phone": "(785) 232-9464",
+    "address": "1100 SE 6th St, Topeka, KS 66607, USA"
+  },
+  {
+    "place_id": "ChIJ93FT8mUDv4cROXsH-VLXqEk",
+    "name": "DeBacker's Inc.",
+    "phone": "(785) 232-2916",
+    "address": "1520 SE 10th Ave, Topeka, KS 66607, USA"
   }
 ]

@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friess Heating &amp; Air Conditioning, Inc | Topeka, KS HVAC</title>
+  <meta name="description" content="Friess Heating & Air Conditioning, Inc in Topeka, KS. Straightforward HVAC repair, maintenance, and system quotes. Call (785) 234-5200.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-ink: #ffffff;
+      --hero-bg: #0f172a;
+      --border: #e2e8f0;
+      --open-bg: #ecfdf5;
+      --open-ink: #065f46;
+      --open-border: #a7f3d0;
+      --closed-bg: #fef2f2;
+      --closed-ink: #991b1b;
+      --closed-border: #fecaca;
+      --radius: 12px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      line-height: 1.2;
+      margin-top: 0;
+      letter-spacing: -0.02em;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Editorial Bar */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-nav a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--ink);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background: var(--accent-hover);
+    }
+
+    @media (min-width: 820px) {
+      .header-nav {
+        display: flex;
+      }
+      .brand-name {
+        font-size: 1.15rem;
+      }
+    }
+
+    /* Full-Bleed Photo Hero */
+    .hero {
+      position: relative;
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      overflow: hidden;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 72px 0;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.82) 0%, rgba(15, 23, 42, 0.72) 50%, rgba(15, 23, 42, 0.9) 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero-trust-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .hero-stars {
+      color: #fbbf24;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      color: #ffffff;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 2.2vw, 1.18rem);
+      color: #e2e8f0;
+      max-width: 600px;
+      margin: 0 auto 28px;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary-light {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-secondary-light:hover {
+      background-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-outline {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background-color: #f1f5f9;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .hero-meta-sep {
+      opacity: 0.5;
+    }
+
+    /* Sections */
+    .section {
+      padding: 68px 0;
+    }
+
+    .section-surface {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Trust Snapshot */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .trust-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .trust-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .trust-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 720px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-stars {
+      color: #d97706;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+
+    .review-time {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      margin: 0;
+      color: var(--ink);
+      font-size: 0.97rem;
+      line-height: 1.65;
+    }
+
+    .review-author {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .review-source {
+      font-weight: 500;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Interactive Quick Estimate Widget */
+    .estimator-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) {
+      .estimator-wrap {
+        grid-template-columns: 1.25fr 0.95fr;
+      }
+    }
+
+    .estimator-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .step-block {
+      margin-bottom: 24px;
+    }
+
+    .step-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip,
+    .urgency-chip {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: left;
+    }
+
+    .service-chip:hover,
+    .urgency-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip[aria-pressed="true"],
+    .urgency-chip[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 88px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .summary-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    .summary-list {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .summary-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .summary-key {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .summary-val {
+      font-size: 0.96rem;
+      color: var(--ink);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .summary-actions .btn {
+      width: 100%;
+    }
+
+    .copy-feedback {
+      font-size: 0.85rem;
+      color: var(--open-ink);
+      font-weight: 600;
+      text-align: center;
+      min-height: 20px;
+      margin-top: 6px;
+    }
+
+    /* Hours & Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 860px) {
+      .location-grid {
+        grid-template-columns: 0.95fr 1.25fr;
+      }
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+
+    .status-pill.is-open {
+      background: var(--open-bg);
+      color: var(--open-ink);
+      border-color: var(--open-border);
+    }
+
+    .status-pill.is-closed {
+      background: var(--closed-bg);
+      color: var(--closed-ink);
+      border-color: var(--closed-border);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .hours-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .hours-item.is-today {
+      background: #f1f5f9;
+      color: var(--ink);
+      font-weight: 700;
+      border-radius: 6px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.94rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .contact-link {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      min-height: 380px;
+    }
+
+    .map-frame {
+      width: 100%;
+      flex: 1 1 auto;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 12px 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      font-size: 0.9rem;
+    }
+
+    .map-footer a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .map-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Photo Strip */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+
+    @media (min-width: 640px) {
+      .photo-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .photo-card {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .photo-frame {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      background: #e2e8f0;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: none;
+      border: 0;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .faq-trigger:hover {
+      background: #f8fafc;
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: #cbd5e1;
+      padding: 40px 0 96px;
+      font-size: 0.9rem;
+    }
+
+    @media (min-width: 740px) {
+      .site-footer {
+        padding-bottom: 44px;
+      }
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 740px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .footer-brand {
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.1);
+      display: flex;
+      gap: 10px;
+    }
+
+    .mobile-call-bar .btn {
+      flex: 1 1 0;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+    }
+
+    @media (min-width: 740px) {
+      .mobile-call-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Friess Heating &amp; Air Conditioning, Inc</span>
+        <span class="brand-sub">Topeka, KS &middot; HVAC &amp; General Contractor</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#reviews">Reviews</a>
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#hours-map">Hours &amp; Map</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="tel:7852345200" class="header-cta">Call (785) 234-5200</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Friess Heating & Air Conditioning overview">
+      <img src="photo1.jpg" alt="Friess Heating & Air Conditioning, Inc HVAC service in Topeka, KS" class="hero-bg-img">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-trust-badge">
+          <span class="hero-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span>4.9 Rating &middot; 43 Google Reviews</span>
+          <span>&middot;</span>
+          <span id="hero-status-text">Checking hours...</span>
+        </div>
+        <h1>Straightforward Heating &amp; Cooling Service in Topeka, KS</h1>
+        <p class="hero-lead">Prompt arrivals, honest diagnostics, and dependable AC and furnace work without pushy upsells—serving Topeka homeowners from 120 SW 4th St.</p>
+        <div class="hero-actions">
+          <a href="tel:7852345200" class="btn btn-primary">Call (785) 234-5200</a>
+          <a href="https://maps.google.com/?cid=2660946858253663656&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-light">Get Directions</a>
+        </div>
+        <div class="hero-meta">
+          <span>120 SW 4th St, Topeka, KS 66603</span>
+          <span class="hero-meta-sep">&bull;</span>
+          <span>Mon&ndash;Fri: 7:00 AM &ndash; 3:30 PM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Snapshot & Customer Reviews -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Verified Google Feedback</span>
+          <h2>Trusted by Topeka Homeowners</h2>
+          <p>Real comments from local customers on Google regarding communication, punctuality, and repairs.</p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-label">Google Rating</div>
+            <div class="trust-value">4.9 / 5.0</div>
+            <div class="trust-sub">Based on 43 customer reviews</div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-label">Shop Hours</div>
+            <div class="trust-value">Mon&ndash;Fri, 7:00&ndash;3:30</div>
+            <div class="trust-sub">Closed Saturday &amp; Sunday</div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-label">Location</div>
+            <div class="trust-value">120 SW 4th St</div>
+            <div class="trust-sub">Topeka, KS 66603</div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">a week ago</span>
+              </div>
+              <p class="review-text">&ldquo;I haven't had service this straight forward since the 90s. The guy came out earlier than expected, did the work and left in about 30-40 minutes. No fluff or small talk to keep up with. He didn't try to sell me on some new service or request a review like all the other places do. I'm impressed by his professionalism and the price was surprisingly affordable. I didn't expect to enjoy my experience at all and certainly not enough to log back in just to write a review, but here I am! Thank you, Johnathan! I really appreciate you!&rdquo;</p>
+            </div>
+            <div class="review-author">
+              <span>marie mallory</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">4 months ago</span>
+              </div>
+              <p class="review-text">&ldquo;The guys are awesome and did an amazing job! Seriously if you need work done on your AC unit or house call them! Cannot recommend enough and the service was fast, reliable, and they were super helpful. If you&rsquo;re on the fence and see this review then pull the trigger and give em&rsquo; a call&rdquo;</p>
+            </div>
+            <div class="review-author">
+              <span>Billy Backshots</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">5 months ago</span>
+              </div>
+              <p class="review-text">&ldquo;I was having issues with my mini split unit communicating with outdoor unit. Jonathan, the technician, was polite, respectful, on time, explained everything in detail and even recommended another technician who has more experience with my particular unit brand.&rdquo;</p>
+            </div>
+            <div class="review-author">
+              <span>Vic Bryan</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">a year ago</span>
+              </div>
+              <p class="review-text">&ldquo;I have been using this company for my HVAC service and maintenance for over five years, and they continue to impress me with their professionalism and reliability. Their technicians are knowledgeable, thorough, and always take the time to explain what they&rsquo;re doing and why. Scheduling is easy, appointments are prompt, and the work is consistently high quality. I appreciate their honest recommendations and the fact that they never try to upsell unnecessary services. My system has run smoothly year-round thanks to their regular maintenance. I highly recommend them to anyone looking for dependable, trustworthy HVAC service.&rdquo;</p>
+            </div>
+            <div class="review-author">
+              <span>w droge</span>
+              <span class="review-source">Google Review</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Widget -->
+    <section id="estimate" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Service Request Builder</span>
+          <h2>Quick HVAC Service &amp; Estimate Selector</h2>
+          <p>Select what your heating or cooling system needs, pick your preferred timing, and reach out by phone or email with your details ready.</p>
+        </div>
+
+        <div class="estimator-wrap">
+          <div class="estimator-panel">
+            <div class="step-block">
+              <div class="step-title"><span class="step-num">1</span> Select one or more services</div>
+              <div class="chip-grid" id="service-chips" role="group" aria-label="HVAC Services">
+                <button type="button" class="service-chip" data-service="AC Tune-Up" aria-pressed="true">AC Tune-Up</button>
+                <button type="button" class="service-chip" data-service="Furnace Repair" aria-pressed="false">Furnace Repair</button>
+                <button type="button" class="service-chip" data-service="No-Cool / No-Heat Emergency" aria-pressed="false">No-Cool / No-Heat Emergency</button>
+                <button type="button" class="service-chip" data-service="Thermostat Replacement" aria-pressed="false">Thermostat Replacement</button>
+                <button type="button" class="service-chip" data-service="Full System Quote" aria-pressed="false">Full System Quote</button>
+              </div>
+            </div>
+
+            <div class="step-block">
+              <div class="step-title"><span class="step-num">2</span> How soon do you need service?</div>
+              <div class="chip-grid" id="urgency-chips" role="group" aria-label="Preferred timing">
+                <button type="button" class="urgency-chip" data-urgency="Today" aria-pressed="false">Today</button>
+                <button type="button" class="urgency-chip" data-urgency="This Week" aria-pressed="true">This Week</button>
+                <button type="button" class="urgency-chip" data-urgency="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="step-block">
+              <div class="step-title"><span class="step-num">3</span> Optional note (symptoms, system type, or Topeka neighborhood)</div>
+              <textarea id="estimate-note" class="note-input" placeholder="Example: AC blowing warm air, mini-split communication issue, or seasonal checkup..."></textarea>
+            </div>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Service Summary</h3>
+            <p class="summary-sub">Ready to send to Friess Heating &amp; Air Conditioning, Inc.</p>
+
+            <div class="summary-list">
+              <div class="summary-row">
+                <span class="summary-key">Selected Services</span>
+                <span class="summary-val" id="summary-services">AC Tune-Up</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Preferred Timing</span>
+                <span class="summary-val" id="summary-timing">This Week</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Notes</span>
+                <span class="summary-val" id="summary-note">None added</span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a href="tel:7852345200" class="btn btn-primary" id="estimate-call-btn">Call (785) 234-5200 Now</a>
+              <a href="mailto:friessheating@gmail.com" class="btn btn-outline" id="estimate-email-btn">Email This Request</a>
+              <button type="button" class="btn btn-outline" id="copy-summary-btn">Copy Summary to Clipboard</button>
+            </div>
+            <div class="copy-feedback" id="copy-feedback" role="status"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Embedded Map -->
+    <section id="hours-map" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Visit or Contact</span>
+          <h2>Hours, Contact &amp; Topeka Location</h2>
+          <p>Located at 120 SW 4th St in Topeka, Kansas. Live status reflects current Central Time (America/Chicago).</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-card">
+            <div>
+              <div id="live-status-pill" class="status-pill is-closed">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="live-status-label">Checking hours...</span>
+              </div>
+
+              <ul class="hours-list" id="hours-list">
+                <li class="hours-item" data-day="Monday"><span>Monday</span><span>7:00 AM &ndash; 3:30 PM</span></li>
+                <li class="hours-item" data-day="Tuesday"><span>Tuesday</span><span>7:00 AM &ndash; 3:30 PM</span></li>
+                <li class="hours-item" data-day="Wednesday"><span>Wednesday</span><span>7:00 AM &ndash; 3:30 PM</span></li>
+                <li class="hours-item" data-day="Thursday"><span>Thursday</span><span>7:00 AM &ndash; 3:30 PM</span></li>
+                <li class="hours-item" data-day="Friday"><span>Friday</span><span>7:00 AM &ndash; 3:30 PM</span></li>
+                <li class="hours-item" data-day="Saturday"><span>Saturday</span><span>Closed</span></li>
+                <li class="hours-item" data-day="Sunday"><span>Sunday</span><span>Closed</span></li>
+              </ul>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-label">Address</span>
+                <span>120 SW 4th St, Topeka, KS 66603, USA</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Phone</span>
+                <a href="tel:7852345200" class="contact-link">(785) 234-5200</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <a href="mailto:friessheating@gmail.com" class="contact-link">friessheating@gmail.com</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Facebook</span>
+                <a href="https://www.facebook.com/friesshvac" target="_blank" rel="noopener noreferrer" class="contact-link">facebook.com/friesshvac</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              src="https://maps.google.com/maps?q=120+SW+4th+St%2C+Topeka%2C+KS+66603%2C+USA&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Business Location Map">
+            </iframe>
+            <div class="map-footer">
+              <span>120 SW 4th St, Topeka, KS 66603</span>
+              <a href="https://maps.google.com/?cid=2660946858253663656&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Strip & FAQ -->
+    <section id="faq" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">In Topeka</span>
+          <h2>Shop &amp; Field Photos</h2>
+          <p>A closer look at Friess Heating &amp; Air Conditioning, Inc.</p>
+        </div>
+
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <div class="photo-frame">
+              <img src="photo1.jpg" alt="Friess Heating & Air Conditioning, Inc Topeka service photo 1" loading="lazy">
+            </div>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-frame">
+              <img src="photo2.jpg" alt="Friess Heating & Air Conditioning, Inc Topeka service photo 2" loading="lazy">
+            </div>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-frame">
+              <img src="photo3.jpg" alt="Friess Heating & Air Conditioning, Inc Topeka service photo 3" loading="lazy">
+            </div>
+          </figure>
+        </div>
+
+        <div class="section-head">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Topeka HVAC FAQ</h2>
+          <p>Answers to practical questions before you call or email.</p>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>What are your regular hours in Topeka?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              Friess Heating &amp; Air Conditioning, Inc is open Monday through Friday from 7:00 AM to 3:30 PM, and closed on Saturday and Sunday. You can call <a href="tel:7852345200">(785) 234-5200</a> during business hours or email <a href="mailto:friessheating@gmail.com">friessheating@gmail.com</a> anytime.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>What types of heating and cooling work can I request?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              Common requests include AC tune-ups, furnace repair, no-cool or no-heat troubleshooting, thermostat replacements, routine seasonal maintenance, and quotes for full system replacements.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>Do technicians push unnecessary upgrades during a service call?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              Customers consistently note in Google reviews that technicians explain what they are doing clearly, focus on fixing the problem at hand, and give honest recommendations without pressuring you into unnecessary upsells.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>How should I prepare before calling for an appointment?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              Let us know what symptoms you are seeing (such as warm air from vents, thermostat issues, or an outdoor unit not communicating), whether it is an AC, furnace, or mini-split system, and your preferred timing. You can use the Quick Estimate selector above to organize those details before calling or emailing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Friess Heating &amp; Air Conditioning, Inc</div>
+        <div>120 SW 4th St, Topeka, KS 66603, USA &middot; (785) 234-5200</div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:7852345200">Call</a>
+        <a href="mailto:friessheating@gmail.com">Email</a>
+        <a href="https://www.facebook.com/friesshvac" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://maps.google.com/?cid=2660946858253663656&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick mobile actions">
+    <a href="tel:7852345200" class="btn btn-primary">Call (785) 234-5200</a>
+    <a href="https://maps.google.com/?cid=2660946858253663656&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Directions</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status Indicator in America/Chicago time
+      const weekdayDescriptions = [
+        "Monday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Tuesday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Wednesday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Thursday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Friday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function parseTimeToMinutes(timeStr) {
+        const cleaned = timeStr.replace(/[\u202f\u00a0\u2009]/g, " ").trim();
+        const match = cleaned.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const minutes = parseInt(match[2], 10);
+        const meridiem = match[3].toUpperCase();
+        if (meridiem === "PM" && hours !== 12) hours += 12;
+        if (meridiem === "AM" && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function formatMinutes(totalMins) {
+        const h24 = Math.floor(totalMins / 60) % 24;
+        const m = totalMins % 60;
+        const meridiem = h24 >= 12 ? "PM" : "AM";
+        let h12 = h24 % 12;
+        if (h12 === 0) h12 = 12;
+        return h12 + ":" + String(m).padStart(2, "0") + " " + meridiem;
+      }
+
+      function parseSchedule(descriptions) {
+        const map = {};
+        descriptions.forEach(function (entry) {
+          const colonIdx = entry.indexOf(":");
+          if (colonIdx === -1) return;
+          const day = entry.slice(0, colonIdx).trim();
+          const rest = entry.slice(colonIdx + 1).replace(/[\u202f\u00a0\u2009]/g, " ").trim();
+
+          if (/closed/i.test(rest)) {
+            map[day] = { type: "closed" };
+          } else if (/open 24 hours/i.test(rest)) {
+            map[day] = { type: "open24" };
+          } else {
+            const parts = rest.split(/\s*[\u2013\u2014\-]\s*/);
+            if (parts.length === 2) {
+              const start = parseTimeToMinutes(parts[0]);
+              const end = parseTimeToMinutes(parts[1]);
+              if (start !== null && end !== null) {
+                map[day] = { type: "range", start: start, end: end };
+              }
+            }
+          }
+        });
+        return map;
+      }
+
+      function updateOpenStatus() {
+        const schedule = parseSchedule(weekdayDescriptions);
+        const daysOrder = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+        const now = new Date();
+        const chicagoParts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "numeric",
+          hour12: false
+        }).formatToParts(now);
+
+        let currentDay = "Monday";
+        let currentHour = 0;
+        let currentMinute = 0;
+
+        chicagoParts.forEach(function (part) {
+          if (part.type === "weekday") currentDay = part.value;
+          if (part.type === "hour") currentHour = parseInt(part.value, 10) % 24;
+          if (part.type === "minute") currentMinute = parseInt(part.value, 10);
+        });
+
+        const nowMinutes = currentHour * 60 + currentMinute;
+        const todayRule = schedule[currentDay];
+
+        let isOpen = false;
+        let statusMessage = "Closed now";
+
+        if (todayRule) {
+          if (todayRule.type === "open24") {
+            isOpen = true;
+            statusMessage = "Open 24 hours";
+          } else if (todayRule.type === "range") {
+            if (nowMinutes >= todayRule.start && nowMinutes < todayRule.end) {
+              isOpen = true;
+              statusMessage = "Open now \u00b7 Closes at " + formatMinutes(todayRule.end);
+            } else if (nowMinutes < todayRule.start) {
+              statusMessage = "Closed now \u00b7 Opens today at " + formatMinutes(todayRule.start);
+            }
+          }
+        }
+
+        if (!isOpen && statusMessage === "Closed now") {
+          const todayIdx = daysOrder.indexOf(currentDay);
+          for (let offset = 1; offset <= 7; offset++) {
+            const nextDay = daysOrder[(todayIdx + offset) % 7];
+            const nextRule = schedule[nextDay];
+            if (nextRule && nextRule.type !== "closed") {
+              if (nextRule.type === "open24") {
+                statusMessage = "Closed now \u00b7 Opens " + nextDay;
+              } else {
+                const dayLabel = offset === 1 ? "tomorrow" : nextDay;
+                statusMessage = "Closed now \u00b7 Opens " + dayLabel + " at " + formatMinutes(nextRule.start);
+              }
+              break;
+            }
+          }
+        }
+
+        const pill = document.getElementById("live-status-pill");
+        const pillLabel = document.getElementById("live-status-label");
+        const heroStatus = document.getElementById("hero-status-text");
+
+        if (pill && pillLabel) {
+          pill.classList.toggle("is-open", isOpen);
+          pill.classList.toggle("is-closed", !isOpen);
+          pillLabel.textContent = statusMessage + " (Central Time)";
+        }
+
+        if (heroStatus) {
+          heroStatus.textContent = statusMessage;
+        }
+
+        const hourItems = document.querySelectorAll("#hours-list .hours-item");
+        hourItems.forEach(function (item) {
+          item.classList.toggle("is-today", item.getAttribute("data-day") === currentDay);
+        });
+      }
+
+      updateOpenStatus();
+      setInterval(updateOpenStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector Widget
+      const serviceChips = document.querySelectorAll("#service-chips .service-chip");
+      const urgencyChips = document.querySelectorAll("#urgency-chips .urgency-chip");
+      const noteInput = document.getElementById("estimate-note");
+      const summaryServicesEl = document.getElementById("summary-services");
+      const summaryTimingEl = document.getElementById("summary-timing");
+      const summaryNoteEl = document.getElementById("summary-note");
+      const emailBtn = document.getElementById("estimate-email-btn");
+      const copyBtn = document.getElementById("copy-summary-btn");
+      const copyFeedback = document.getElementById("copy-feedback");
+
+      function getSelectedServices() {
+        const selected = [];
+        serviceChips.forEach(function (chip) {
+          if (chip.getAttribute("aria-pressed") === "true") {
+            selected.push(chip.getAttribute("data-service"));
+          }
+        });
+        return selected;
+      }
+
+      function getSelectedTiming() {
+        let timing = "This Week";
+        urgencyChips.forEach(function (chip) {
+          if (chip.getAttribute("aria-pressed") === "true") {
+            timing = chip.getAttribute("data-urgency");
+          }
+        });
+        return timing;
+      }
+
+      function updateEstimatorSummary() {
+        const services = getSelectedServices();
+        const timing = getSelectedTiming();
+        const note = noteInput.value.trim();
+
+        const servicesText = services.length > 0 ? services.join(", ") : "General HVAC Inquiry (none selected)";
+        const noteText = note.length > 0 ? note : "None added";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = timing;
+        summaryNoteEl.textContent = noteText;
+
+        const subject = "HVAC Service Request: " + (services.length > 0 ? services.join(", ") : "Inquiry");
+        const bodyLines = [
+          "Hello Friess Heating & Air Conditioning,",
+          "",
+          "I would like to request information or schedule service:",
+          "- Services: " + servicesText,
+          "- Preferred Timing: " + timing,
+          "- Notes: " + noteText,
+          "",
+          "Thank you!"
+        ];
+
+        emailBtn.href =
+          "mailto:friessheating@gmail.com?subject=" +
+          encodeURIComponent(subject) +
+          "&body=" +
+          encodeURIComponent(bodyLines.join("\n"));
+      }
+
+      serviceChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          const isPressed = chip.getAttribute("aria-pressed") === "true";
+          chip.setAttribute("aria-pressed", isPressed ? "false" : "true");
+          updateEstimatorSummary();
+        });
+      });
+
+      urgencyChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          urgencyChips.forEach(function (c) {
+            c.setAttribute("aria-pressed", "false");
+          });
+          chip.setAttribute("aria-pressed", "true");
+          updateEstimatorSummary();
+        });
+      });
+
+      noteInput.addEventListener("input", updateEstimatorSummary);
+
+      copyBtn.addEventListener("click", function () {
+        const textToCopy =
+          "Friess Heating & Air Conditioning Service Request\n" +
+          "Services: " + summaryServicesEl.textContent + "\n" +
+          "Timing: " + summaryTimingEl.textContent + "\n" +
+          "Notes: " + summaryNoteEl.textContent + "\n" +
+          "Phone: (785) 234-5200";
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            copyFeedback.textContent = "Summary copied to clipboard.";
+            setTimeout(function () {
+              copyFeedback.textContent = "";
+            }, 3000);
+          }).catch(function () {
+            copyFeedback.textContent = "Copy unavailable in this browser.";
+          });
+        } else {
+          const temp = document.createElement("textarea");
+          temp.value = textToCopy;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand("copy");
+            copyFeedback.textContent = "Summary copied to clipboard.";
+            setTimeout(function () {
+              copyFeedback.textContent = "";
+            }, 3000);
+          } catch (e) {
+            copyFeedback.textContent = "Please copy your summary manually.";
+          }
+          document.body.removeChild(temp);
+        }
+      });
+
+      updateEstimatorSummary();
+
+      // 3. FAQ Accordion
+      const faqTriggers = document.querySelectorAll("#faq-accordion .faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          const expanded = trigger.getAttribute("aria-expanded") === "true";
+          const panelId = trigger.getAttribute("aria-controls");
+          const panel = document.getElementById(panelId);
+
+          trigger.setAttribute("aria-expanded", expanded ? "false" : "true");
+          if (panel) {
+            panel.hidden = expanded;
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
