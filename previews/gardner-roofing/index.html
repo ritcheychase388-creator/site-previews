@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gardner Roofing | Roofing in Topeka, KS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #334155;
+      --accent: #dc2626;
+      --accent-ink: #ffffff;
+      --hero-bg: #1e293b;
+      --border: #cbd5e1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: hidden; }
+    body {
+      font-family: 'Work Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding-bottom: 78px;
+    }
+    h1, h2, h3 { font-family: 'Oswald', sans-serif; line-height: 1.15; }
+    .container { width: 100%; max-width: 980px; margin: 0 auto; padding: 0 18px; }
+    .hero { background: linear-gradient(rgba(15,23,42,0.72), rgba(15,23,42,0.82)), url('photo1.jpg') center/cover no-repeat; color: #ffffff; padding: 54px 0; text-align: left; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: center; }
+    @media (min-width: 740px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; justify-content: flex-start; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.24);
+    }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: #94a3b8; }
+    .status-dot.open { background: #22c55e; }
+    .status-dot.closed { background: #ef4444; }
+    h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin-bottom: 10px; }
+    .sub { color: #e2e8f0; margin-bottom: 20px; font-size: 1rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-start; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
+      border: none; cursor: pointer; font-size: 15px;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-secondary { background: rgba(255,255,255,0.14); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); }
+    .hero-photo img {
+      width: 100%; height: 240px; object-fit: cover; border-radius: 14px; display: block;
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+    main { padding: 26px 0; display: grid; gap: 20px; }
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 740px) { .two-col { grid-template-columns: 1fr 1fr; } }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+    }
+    .card h2 { font-size: 1.35rem; margin-bottom: 12px; }
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .svc-chip {
+      padding: 8px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--ink); font-weight: 600; font-size: 13.5px; cursor: pointer;
+    }
+    .svc-chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .est-controls { display: grid; gap: 10px; margin-bottom: 12px; }
+    .est-controls select, .est-controls input {
+      width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      font-family: inherit; font-size: 14px;
+    }
+    .est-summary {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; font-size: 14px; color: var(--muted); margin-bottom: 12px;
+    }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .gallery-item img { width: 100%; height: 170px; object-fit: cover; border-radius: 10px; display: block; }
+    .hours-list { list-style: none; display: grid; gap: 7px; font-size: 14px; margin-bottom: 12px; }
+    .hours-list li { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid #f1f5f9; padding-bottom: 5px; }
+    .meta { font-size: 14px; color: var(--muted); margin-top: 6px; }
+    .meta a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .map-wrap iframe { width: 100%; height: 240px; border: 0; border-radius: 10px; display: block; }
+    .reviews-grid { display: grid; gap: 12px; }
+    .review-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .review-head { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 14px; }
+    .stars { color: #f59e0b; }
+    .review-text { font-size: 14px; color: var(--muted); }
+    .review-date { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      width: 100%; text-align: left; background: none; border: none; padding: 12px 0;
+      display: flex; justify-content: space-between; gap: 10px; font-weight: 700;
+      font-size: 15px; color: var(--ink); cursor: pointer; font-family: inherit;
+    }
+    .faq-a { display: none; padding-bottom: 12px; font-size: 14px; color: var(--muted); }
+    .faq-item.open .faq-a { display: block; }
+    footer { text-align: center; padding: 18px; color: var(--muted); font-size: 13px; }
+    .sticky-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; background: var(--hero-bg);
+      padding: 10px 16px; display: flex; justify-content: center; z-index: 50;
+    }
+    .sticky-bar a {
+      width: 100%; max-width: 460px; text-align: center; background: var(--accent);
+      color: var(--accent-ink); padding: 12px; border-radius: 10px; font-weight: 800; text-decoration: none;
+    }
+    @media (min-width: 740px) { .sticky-bar { display: none; } body { padding-bottom: 16px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badges">
+          <span class="pill">4.3 ★ · 53 Google Reviews</span>
+          <span class="pill"><span class="status-dot" id="statusDot"></span><span id="statusText">Checking hours...</span></span>
+        </div>
+        <h1>Gardner Roofing</h1>
+        <p class="sub">Roofing Contractor in Topeka, KS. Straightforward local service when you need help fast.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:7852280088">Call (785) 228-0088</a>
+          <a class="btn btn-secondary" href="https://maps.google.com/?cid=6664718518340930193&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+      
+    </div>
+  </header>
+
+  <main class="container">
+        <section class="card" id="estimate">
+      <h2>Quick Estimate &amp; Service Selector</h2>
+      <div class="chip-wrap" id="serviceChips"><button type="button" class="svc-chip" data-service="Storm Damage Inspection">Storm Damage Inspection</button>
+<button type="button" class="svc-chip" data-service="Roof Leak Repair">Roof Leak Repair</button>
+<button type="button" class="svc-chip" data-service="Shingle Replacement">Shingle Replacement</button>
+<button type="button" class="svc-chip" data-service="Gutter &amp; Flashing Check">Gutter &amp; Flashing Check</button>
+<button type="button" class="svc-chip" data-service="Full Roof Replacement">Full Roof Replacement</button></div>
+      <div class="est-controls">
+        <select id="timingSelect" aria-label="Preferred timing">
+          <option value="Today / Urgent">Timing: Today / Urgent</option>
+          <option value="This Week">Timing: This Week</option>
+          <option value="Flexible / Just Checking Price">Timing: Flexible / Quote Only</option>
+        </select>
+        <input id="noteInput" type="text" placeholder="Optional note (e.g. vehicle, issue, or neighborhood)" />
+      </div>
+      <div class="est-summary" id="estimateSummary">Select a service above to build a quick request summary.</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:7852280088">Call with Request: (785) 228-0088</a>
+        <a class="btn btn-secondary" style="color:var(--ink);border-color:var(--border);" id="emailSummaryLink" href="mailto:leighann@gardnerroofing.net">Email Summary</a>
+      </div>
+    </section>
+<section class="card"><h2>Photos</h2><div class="gallery-grid"><figure class="gallery-item"><img src="photo1.jpg" alt="Gardner Roofing photo 1" /></figure>
+<figure class="gallery-item"><img src="photo2.jpg" alt="Gardner Roofing photo 2" /></figure>
+<figure class="gallery-item"><img src="photo3.jpg" alt="Gardner Roofing photo 3" /></figure></div></section>
+    <section class="card">
+      <h2>Customer Reviews</h2>
+      <div class="reviews-grid"><article class="review-card"><div class="review-head"><strong>Roger “Big Perm” Easter</strong><span class="stars">★★★★★</span></div><p class="review-text">"If your looking for a great roofing company, this is them. When I moved in to my new house they replaced my roof. The level of customer service is to kind. They also stand beside there work. They put on a new roof for my house in 2024 and did such a awesome job that I when right back to them for my next task here just recently. The way they explain everything that is going on and the steps is spot on. You will love the level of service they give, I do. I will be using them again for my gutter replacement here soon!"</p><div class="review-date">a month ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Chris McGinley</strong><span class="stars">★★★★★</span></div><p class="review-text">"We hired this company to do a roof replacement.  Their quote was the best of 5 roofers.  They completed the entire job in a day and a half.  It looked very good and the staff was very polite.  They left my lot spic and span after they finished.  I would recommend you to call them for a quote."</p><div class="review-date">5 years ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Charles Smith</strong><span class="stars">★★★★★</span></div><p class="review-text">"My experience has been great. Communication between myself and the staff has been spot on. They worked around another project and always got back to me in a timely fashion. Thank you Bryce and Austin. What I was most impressed with was the clean up. It was as if they were never there. A previous bad experience with a roofing contractor and clean up made me appreciate this more. Thank you to the roofing installation technicians who performed the work. As for the craftsmanship it looks great and I am sure that if I have any problems they will help solve them. Thanks again, Charles Smith."</p><div class="review-date">a year ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Doug Joseph</strong><span class="stars">★★★★★</span></div><p class="review-text">"Gardner roofing was great!  They tore off and replaced my roof in one day and did not leave a mess.  I am so happy I chose a local roofer and would highly recommend them to anyone who needs a roof replacement."</p><div class="review-date">a year ago</div></article></div>
+    </section>
+    <div class="two-col">
+      <section class="card">
+        <h2>Hours &amp; Contact</h2>
+        <ul class="hours-list"><li><span>Monday</span><strong>8:00 AM – 3:00 PM</strong></li>
+<li><span>Tuesday</span><strong>8:00 AM – 3:00 PM</strong></li>
+<li><span>Wednesday</span><strong>8:00 AM – 3:00 PM</strong></li>
+<li><span>Thursday</span><strong>8:00 AM – 3:00 PM</strong></li>
+<li><span>Friday</span><strong>8:00 AM – 12:00 PM</strong></li>
+<li><span>Saturday</span><strong>Closed</strong></li>
+<li><span>Sunday</span><strong>Closed</strong></li></ul>
+        <p class="meta"><strong>Address:</strong> 4614 SW Topeka Blvd, Topeka, KS 66609, USA</p>
+        <p class="meta"><strong>Phone:</strong> <a href="tel:7852280088">(785) 228-0088</a></p>
+        
+      </section>
+      <section class="card map-wrap">
+        <h2>Find Us in Topeka</h2>
+        <iframe src="https://maps.google.com/maps?q=4614+SW+Topeka+Blvd%2C+Topeka%2C+KS+66609%2C+USA&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" title="Business Location Map"></iframe>
+      </section>
+    </div>
+    <section class="card">
+      <h2>Common Questions</h2>
+      <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>How fast can I schedule roofing service in Topeka?</span><span>+</span></button><div class="faq-a">Call (785) 228-0088 directly for current same-day or next-day openings in Topeka and surrounding Shawnee County.</div></div>
+<div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>Do you provide upfront estimates before starting work?</span><span>+</span></button><div class="faq-a">Yes — select the service you need in our Quick Estimate tool above and call us so we can walk through pricing options with you.</div></div>
+<div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>Where are you located and what are your hours?</span><span>+</span></button><div class="faq-a">We are located at 4614 SW Topeka Blvd, Topeka, KS 66609, USA. See our live Open/Closed status and full weekly hours on this page.</div></div>
+    </section>
+  </main>
+
+  <footer>Preview site prepared for Gardner Roofing · Topeka, KS</footer>
+  <div class="sticky-bar"><a href="tel:7852280088">Tap to Call (785) 228-0088</a></div>
+
+  <script>
+    (function() {
+      const hoursData = ["Monday: 8:00\u202fAM\u2009\u2013\u20093:00\u202fPM", "Tuesday: 8:00\u202fAM\u2009\u2013\u20093:00\u202fPM", "Wednesday: 8:00\u202fAM\u2009\u2013\u20093:00\u202fPM", "Thursday: 8:00\u202fAM\u2009\u2013\u20093:00\u202fPM", "Friday: 8:00\u202fAM\u2009\u2013\u200912:00\u202fPM", "Saturday: Closed", "Sunday: Closed"];
+      const dot = document.getElementById('statusDot');
+      const txt = document.getElementById('statusText');
+      function toMins(t) {
+        const m = t.trim().match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+        if (!m) return null;
+        let h = parseInt(m[1], 10) % 12;
+        if (m[3].toUpperCase() === 'PM') h += 12;
+        return h * 60 + parseInt(m[2], 10);
+      }
+      function checkOpen() {
+        if (!hoursData || !hoursData.length) { txt.textContent = 'Call for hours'; return; }
+        const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Chicago' }));
+        const dayName = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][now.getDay()];
+        const line = hoursData.find(l => l.startsWith(dayName));
+        if (!line) { txt.textContent = 'Call for hours'; return; }
+        const val = line.split(':').slice(1).join(':').trim();
+        if (/open 24 hours/i.test(val)) { dot.classList.add('open'); txt.textContent = 'Open 24 hours'; return; }
+        if (/closed/i.test(val)) { dot.classList.add('closed'); txt.textContent = 'Closed now'; return; }
+        const parts = val.split(/[–-]/);
+        if (parts.length === 2) {
+          const s = toMins(parts[0]), e = toMins(parts[1]), cur = now.getHours() * 60 + now.getMinutes();
+          if (s !== null && e !== null) {
+            const isOpen = e >= s ? (cur >= s && cur <= e) : (cur >= s || cur <= e);
+            dot.classList.add(isOpen ? 'open' : 'closed');
+            txt.textContent = isOpen ? ('Open now · ' + val) : ('Closed now · ' + val);
+            return;
+          }
+        }
+        txt.textContent = val;
+      }
+      checkOpen();
+
+      const selected = new Set();
+      const chips = document.querySelectorAll('.svc-chip');
+      const timing = document.getElementById('timingSelect');
+      const note = document.getElementById('noteInput');
+      const summary = document.getElementById('estimateSummary');
+      const emailLink = document.getElementById('emailSummaryLink');
+      const copyBtn = document.getElementById('copySummaryBtn');
+
+      function updateSummary() {
+        const list = selected.size ? Array.from(selected).join(', ') : 'General inquiry';
+        const msg = 'Services: ' + list + ' | ' + timing.value + (note.value ? ' | Note: ' + note.value : '');
+        summary.textContent = msg;
+        if (emailLink) {
+          emailLink.href = 'mailto:leighann@gardnerroofing.net?subject=' + encodeURIComponent('Estimate request for Gardner Roofing') + '&body=' + encodeURIComponent(msg);
+        }
+      }
+      chips.forEach(c => c.addEventListener('click', () => {
+        const s = c.dataset.service;
+        if (selected.has(s)) { selected.delete(s); c.classList.remove('active'); }
+        else { selected.add(s); c.classList.add('active'); }
+        updateSummary();
+      }));
+      timing.addEventListener('change', updateSummary);
+      note.addEventListener('input', updateSummary);
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          if (navigator.clipboard) navigator.clipboard.writeText(summary.textContent);
+          copyBtn.textContent = 'Copied!';
+          setTimeout(() => copyBtn.textContent = 'Copy Summary', 1500);
+        });
+      }
+
+      document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.parentElement;
+          const open = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.lastElementChild.textContent = open ? '−' : '+';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
