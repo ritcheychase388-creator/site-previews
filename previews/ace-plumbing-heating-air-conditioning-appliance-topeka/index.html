@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ace Plumbing, Heating &amp; Air Conditioning, Appliance | Topeka, KS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --accent: #059669;
+      --accent-hover: #047857;
+      --accent-ink: #ffffff;
+      --hero-bg: #1e1b4b;
+      --border: #d1d5db;
+      --radius: 12px;
+      --radius-lg: 16px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Header Bar */
+    .topbar {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-mark {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .topbar-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #f9fafb;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #9ca3af;
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background: #34d399;
+      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+    }
+
+    .status-dot.is-closed {
+      background: #f87171;
+    }
+
+    .header-call-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border-radius: 8px;
+      transition: background-color 0.15s ease;
+    }
+
+    .header-call-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Editorial Hero */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 56px 0 72px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: end;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6ee7b7;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: #d1d5db;
+      max-width: 60ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      padding: 13px 22px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.96rem;
+      padding: 13px 20px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-secondary-dark:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .hero-facts-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .fact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .fact-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .fact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #a5b4fc;
+      font-weight: 600;
+    }
+
+    .fact-value {
+      font-size: 0.98rem;
+      color: #ffffff;
+      font-weight: 500;
+    }
+
+    .fact-value a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .fact-value a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Sections */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-tight-top {
+      padding-top: 40px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .section-eyebrow {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 56ch;
+      margin: 6px 0 0;
+    }
+
+    /* Bento Photo & Map Showcase */
+    .bento-wrap {
+      margin-top: -32px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+    }
+
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bento-photo-main {
+      grid-column: span 7;
+      min-height: 360px;
+    }
+
+    .bento-photo-side-a {
+      grid-column: span 5;
+      min-height: 360px;
+    }
+
+    .bento-photo-side-b {
+      grid-column: span 5;
+      min-height: 300px;
+    }
+
+    .bento-map-card {
+      grid-column: span 7;
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bento-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      flex: 1;
+      min-height: 220px;
+    }
+
+    .map-frame-wrap {
+      flex: 1;
+      min-height: 235px;
+      position: relative;
+      background: #e5e7eb;
+    }
+
+    .map-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .bento-caption {
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .bento-caption strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .text-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Interactive Service Estimate */
+    .estimate-shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      overflow: hidden;
+    }
+
+    .estimate-controls {
+      padding: 32px;
+      border-right: 1px solid var(--border);
+    }
+
+    .control-group {
+      margin-bottom: 24px;
+    }
+
+    .control-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .control-label {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 0.98rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip {
+      appearance: none;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: left;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .timing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background: #1e1b4b;
+      color: #ffffff;
+      border-color: #1e1b4b;
+    }
+
+    .note-input {
+      width: 100%;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.94rem;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background: #ffffff;
+    }
+
+    .estimate-summary {
+      padding: 32px;
+      background: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .summary-box-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .summary-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 18px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .summary-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.92rem;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .summary-list li span:first-child {
+      color: var(--muted);
+    }
+
+    .summary-list li strong {
+      text-align: right;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .summary-note-preview {
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 8px;
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background: #f3f4f6;
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+      min-height: 18px;
+      text-align: center;
+    }
+
+    /* Reviews */
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .stars {
+      color: #d97706;
+      letter-spacing: 1px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-author {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .review-time {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* Hours & FAQ Split */
+    .info-split {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .hours-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .hours-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .hours-badge-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    .hours-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-list li.is-today {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .hours-day {
+      color: var(--ink);
+    }
+
+    .hours-list li.is-today .hours-day {
+      color: var(--accent);
+    }
+
+    .hours-time {
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .hours-list li.is-today .hours-time {
+      color: var(--accent);
+    }
+
+    .address-block {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+      display: grid;
+      gap: 6px;
+    }
+
+    .address-block strong {
+      color: var(--ink);
+    }
+
+    /* FAQ Accordion */
+    .faq-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .faq-list {
+      margin-top: 14px;
+      display: grid;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px 0;
+      text-align: left;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1rem;
+      line-height: 1;
+      color: var(--muted);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .faq-panel {
+      display: none;
+      padding-bottom: 16px;
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    .faq-panel.is-open {
+      display: block;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 32px 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .bento-photo-main,
+      .bento-photo-side-a,
+      .bento-photo-side-b,
+      .bento-map-card {
+        grid-column: span 12;
+        min-height: 260px;
+      }
+
+      .estimate-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .estimate-controls {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .info-split {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 72px;
+      }
+
+      .hero {
+        padding: 38px 0 56px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .estimate-controls,
+      .estimate-summary,
+      .hours-card,
+      .faq-card {
+        padding: 22px 18px;
+      }
+
+      .timing-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar .header-call-btn {
+        display: none;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        background: var(--hero-bg);
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        padding: 10px 16px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .mobile-call-meta {
+        color: #ffffff;
+        font-size: 0.82rem;
+        line-height: 1.25;
+        min-width: 0;
+      }
+
+      .mobile-call-meta strong {
+        display: block;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.92rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .mobile-call-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--accent);
+        color: var(--accent-ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 10px 16px;
+        border-radius: 8px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-mark">Ace Plumbing, Heating &amp; Air Conditioning, Appliance</a>
+      <div class="topbar-meta">
+        <div class="status-pill" id="header-status-pill" aria-live="polite">
+          <span class="status-dot" id="header-status-dot"></span>
+          <span id="header-status-text">Checking Topeka hours...</span>
+        </div>
+        <a href="tel:7852343384" class="header-call-btn">Call (785) 234-3384</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Topeka, Kansas &bull; 908 N Kansas Ave</span>
+          <h1>Heating, Cooling &amp; Plumbing Service in Topeka</h1>
+          <p class="hero-lead">
+            Ace Plumbing, Heating &amp; Air Conditioning, Appliance serves Topeka homeowners and businesses with HVAC maintenance, furnace and AC repairs, plumbing work, and appliance hookups from our shop on North Kansas Avenue.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:7852343384" class="btn-primary">Call (785) 234-3384</a>
+            <a href="#service-estimate" class="btn-secondary-dark">Build a Service Request</a>
+          </div>
+        </div>
+
+        <aside class="hero-facts-card" aria-label="Business details">
+          <div class="fact-row">
+            <span class="fact-label">Location</span>
+            <span class="fact-value">908 N Kansas Ave, Topeka, KS 66608</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Phone &amp; Email</span>
+            <span class="fact-value">
+              <a href="tel:7852343384">(785) 234-3384</a> &bull;
+              <a href="mailto:ace@aceplumbingkansas.com">ace@aceplumbingkansas.com</a>
+            </span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Hours</span>
+            <span class="fact-value">Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM (Closed Sat &amp; Sun)</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Google Rating</span>
+            <span class="fact-value">3.9 / 5 across 111 Google reviews</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Bento Photo & Map Showcase -->
+    <section class="section section-tight-top bento-wrap" aria-label="Shop photos and map">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="bento-card bento-photo-main">
+            <img src="photo1.jpg" alt="Ace Plumbing, Heating &amp; Air Conditioning, Appliance service team and equipment in Topeka" class="bento-img">
+            <div class="bento-caption">
+              <span><strong>Local Field Team</strong> &mdash; Serving Topeka since 2002+</span>
+              <a href="#reviews" class="text-link">Read customer reviews</a>
+            </div>
+          </div>
+
+          <div class="bento-card bento-photo-side-a">
+            <img src="photo2.jpg" alt="HVAC and plumbing work performed by Ace technicians in Topeka, KS" class="bento-img">
+            <div class="bento-caption">
+              <span><strong>HVAC &amp; Plumbing</strong> &mdash; Clear diagnostics on site</span>
+            </div>
+          </div>
+
+          <div class="bento-card bento-photo-side-b">
+            <img src="photo3.jpg" alt="Heating and cooling service equipment at Ace Plumbing, Heating &amp; Air Conditioning, Appliance" class="bento-img">
+            <div class="bento-caption">
+              <span><strong>Seasonal Check-Ups</strong> &mdash; AC &amp; furnace care</span>
+            </div>
+          </div>
+
+          <div class="bento-card bento-map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=908+N+Kansas+Ave%2C+Topeka%2C+KS+66608%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                title="Business Location Map"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="bento-caption">
+              <span><strong>908 N Kansas Ave</strong>, Topeka, KS 66608</span>
+              <a href="https://maps.google.com/?cid=11700472729838472135&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="text-link">Open in Google Maps &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Service Estimate -->
+    <section class="section" id="service-estimate">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Quick Service Selector</span>
+            <h2 class="section-title">Tell Us What Your HVAC System Needs</h2>
+            <p class="section-sub">Select one or more HVAC services below, choose your timing, and call or email our Topeka office with your summary ready.</p>
+          </div>
+        </div>
+
+        <div class="estimate-shell">
+          <div class="estimate-controls">
+            <div class="control-group">
+              <span class="control-label">1. Select HVAC Services</span>
+              <div class="chip-grid" id="service-chips">
+                <button type="button" class="service-chip" data-service="AC Tune-Up" aria-pressed="true">AC Tune-Up</button>
+                <button type="button" class="service-chip" data-service="Furnace Repair" aria-pressed="false">Furnace Repair</button>
+                <button type="button" class="service-chip" data-service="No-Cool / No-Heat Emergency" aria-pressed="false">No-Cool / No-Heat Emergency</button>
+                <button type="button" class="service-chip" data-service="Thermostat Replacement" aria-pressed="false">Thermostat Replacement</button>
+                <button type="button" class="service-chip" data-service="Full System Quote" aria-pressed="false">Full System Quote</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">2. Preferred Timing</span>
+              <div class="timing-grid" id="timing-buttons">
+                <button type="button" class="timing-btn" data-timing="Today" aria-pressed="true">Today</button>
+                <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="false">This Week</button>
+                <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label for="service-note" class="control-label">3. Short Note (optional)</label>
+              <textarea
+                id="service-note"
+                class="note-input"
+                maxlength="300"
+                placeholder="Example: Upstairs isn't cooling well, or looking to schedule a seasonal check-up."></textarea>
+            </div>
+          </div>
+
+          <div class="estimate-summary">
+            <div>
+              <h3 class="summary-box-title">Your Service Summary</h3>
+              <ul class="summary-list">
+                <li>
+                  <span>Selected Services</span>
+                  <strong id="summary-services">AC Tune-Up</strong>
+                </li>
+                <li>
+                  <span>Timing</span>
+                  <strong id="summary-timing">Today</strong>
+                </li>
+                <li>
+                  <span>Office</span>
+                  <strong>Topeka (Mon&ndash;Fri, 8 AM &ndash; 5 PM)</strong>
+                </li>
+              </ul>
+              <div class="summary-note-preview" id="summary-note-preview">
+                Note: No extra notes added.
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a href="tel:7852343384" class="btn-primary" id="summary-call-btn">Call (785) 234-3384</a>
+              <a href="mailto:ace@aceplumbingkansas.com" class="btn-outline" id="summary-email-btn">Email Summary to Ace</a>
+              <button type="button" class="btn-outline" id="copy-summary-btn">Copy Summary to Clipboard</button>
+              <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Google Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Customer Feedback</span>
+            <h2 class="section-title">Google Reviews from Topeka Customers</h2>
+          </div>
+          <div class="rating-badge" aria-label="3.9 out of 5 stars based on 111 reviews">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+            <span>3.9 / 5 &bull; 111 Google Reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-author">Joyce Brode</span>
+                <span class="review-time">in the last week</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="review-text">
+              &ldquo;Kadon is very knowledgeable and friendly. He and his assistant did an excellent job unclogging my drains. I have always received same day service and fair price. Also want to give a shout out to Boomer, he is always on top of everything.&rdquo;
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-author">Amy Flowers</span>
+                <span class="review-time">4 weeks ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="review-text">
+              &ldquo;I highly recommend ACE Plumbing! Bob, Kayden, and Brian replaced the sewer line at my house, and I appreciated their thorough inspection and clear explanation of the replacement process. They were kind, professional, and considerate of my work-from-home schedule throughout the job. Their quality work and thoughtful customer service made a big project much less stressful. They&rsquo;ve earned a loyal customer!&rdquo;
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-author">Nicole Coffman</span>
+                <span class="review-time">a month ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="review-text">
+              &ldquo;Have had them come out twice in a week for separate unrelated issues. Fridge hookup and water valve check and drain backup. They are always timely, professional, and awesome to work with. Caden and Lee were the ones to fix both issues. Have been doing business with Ace since 2002 and they will always have my business.&rdquo;
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-author">Elissa Moore</span>
+                <span class="review-time">2 months ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="review-text">
+              &ldquo;We have been using Ace for our plumbing and HVAC concerns for several years now, and I get that it's difficult to call a new company, since you don't always know &quot;who&quot; is going to show up at your front door or how satisfied you're going to be with the final product, so I'll offer up our TOP CHOICES from Ace to hopefully make that scary phone call to get something fixed a little less daunting to make. If you need a skilled, knowledgeable plumber, Dave P. at Ace will ALWAYS get our vote for Best of Topeka, because he has an excellent attitude, explains everything in a way that doesn't make me feel inferior, and works steadily until my plumbing issues are resolved each time. For my HVAC issues and seasonal maintenance check-up, I ask for Kenny, because he is very thorough, explains what he's doing, and is happy to answer all of my questions each time. Both individuals are polite, professional, and clean up after themselves. I'm so glad Ace has such great techs out in the field. Topeka is fortunate to have Dave and Kenny at the same company!&rdquo;
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & FAQ -->
+    <section class="section" id="hours-faq">
+      <div class="container info-split">
+        <div class="hours-card">
+          <div class="hours-header">
+            <h2 class="section-title" style="font-size: 1.45rem;">Shop Hours</h2>
+            <span class="hours-badge-light" id="card-status-badge">
+              <span class="status-dot" id="card-status-dot"></span>
+              <span id="card-status-text">Checking status...</span>
+            </span>
+          </div>
+
+          <ul class="hours-list" id="hours-list"></ul>
+
+          <div class="address-block">
+            <div><strong>Address:</strong> 908 N Kansas Ave, Topeka, KS 66608, USA</div>
+            <div><strong>Phone:</strong> <a href="tel:7852343384" class="text-link">(785) 234-3384</a></div>
+            <div><strong>Email:</strong> <a href="mailto:ace@aceplumbingkansas.com" class="text-link">ace@aceplumbingkansas.com</a></div>
+          </div>
+        </div>
+
+        <div class="faq-card">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2 class="section-title" style="font-size: 1.45rem;">HVAC &amp; Service FAQ</h2>
+
+          <div class="faq-list" id="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+                <span>What HVAC and plumbing services do you handle in Topeka?</span>
+                <span class="faq-icon" aria-hidden="true">&minus;</span>
+              </button>
+              <div class="faq-panel is-open" id="faq-1">
+                Our technicians handle heating and air conditioning service&mdash;including seasonal HVAC maintenance check-ups, furnace and AC repairs, thermostat replacements, and system quotes&mdash;as well as residential plumbing, drain clearing, sewer line work, and appliance hookups.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>When is your Topeka office open for calls and scheduling?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-2">
+                Our office is open Monday through Friday from 8:00 AM to 5:00 PM Central Time, and closed on Saturday and Sunday. You can call (785) 234-3384 during business hours or email ace@aceplumbingkansas.com anytime with details on your heating, cooling, or plumbing issue.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>Can I schedule a seasonal AC or furnace maintenance check-up?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-3">
+                Yes. Seasonal maintenance check-ups help catch worn parts and airflow problems before Topeka&rsquo;s peak summer heat or winter cold. Select &ldquo;AC Tune-Up&rdquo; in our quick service selector above or call us to set up a weekday visit.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+                <span>Will the technician explain what is going on before doing work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-4">
+                Yes. Customers regularly note in their Google reviews that our technicians inspect the issue, explain what they are seeing in plain terms, answer questions, and clean up their workspace when the job is finished.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Ace Plumbing, Heating &amp; Air Conditioning, Appliance (Topeka)</strong> &bull; 908 N Kansas Ave, Topeka, KS 66608
+      </div>
+      <div>
+        <a href="tel:7852343384" class="text-link">(785) 234-3384</a> &bull;
+        <a href="mailto:ace@aceplumbingkansas.com" class="text-link">ace@aceplumbingkansas.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick call bar">
+    <div class="mobile-call-meta">
+      <strong>Ace Plumbing, Heating &amp; AC</strong>
+      <span id="mobile-status-label">Mon&ndash;Fri 8 AM&ndash;5 PM &bull; Topeka, KS</span>
+    </div>
+    <a href="tel:7852343384" class="mobile-call-cta">Call (785) 234-3384</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status in America/Chicago
+      var weekdayDescriptions = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function normalizeStr(s) {
+        return s.replace(/[\u202f\u2009\u00a0]/g, " ").replace(/[\u2013\u2014]/g, "-").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        var match = normalizeStr(timeStr).match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var mins = parseInt(match[2], 10);
+        var period = match[3].toUpperCase();
+        if (period === "PM" && hours !== 12) hours += 12;
+        if (period === "AM" && hours === 12) hours = 0;
+        return hours * 60 + mins;
+      }
+
+      function getChicagoTimeInfo() {
+        var now = new Date();
+        var parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(now);
+
+        var map = {};
+        parts.forEach(function (p) {
+          map[p.type] = p.value;
+        });
+
+        var hour = parseInt(map.hour, 10);
+        if (hour === 24) hour = 0;
+        var minute = parseInt(map.minute, 10);
+
+        return {
+          weekday: map.weekday,
+          minutesNow: hour * 60 + minute
+        };
+      }
+
+      function evaluateBusinessHours() {
+        var chicago = getChicagoTimeInfo();
+        var todayEntry = null;
+
+        weekdayDescriptions.forEach(function (line) {
+          var idx = line.indexOf(":");
+          if (idx > -1) {
+            var day = line.slice(0, idx).trim();
+            if (day.toLowerCase() === chicago.weekday.toLowerCase()) {
+              todayEntry = line.slice(idx + 1);
+            }
+          }
+        });
+
+        var isOpen = false;
+        var statusLabel = "Closed now";
+
+        if (todayEntry) {
+          var cleanVal = normalizeStr(todayEntry);
+          if (/open 24 hours/i.test(cleanVal)) {
+            isOpen = true;
+            statusLabel = "Open 24 hours";
+          } else if (/closed/i.test(cleanVal)) {
+            isOpen = false;
+            statusLabel = "Closed today (" + chicago.weekday + ")";
+          } else {
+            var rangeParts = cleanVal.split("-");
+            if (rangeParts.length === 2) {
+              var startMin = parseTimeToMinutes(rangeParts[0]);
+              var endMin = parseTimeToMinutes(rangeParts[1]);
+              if (startMin !== null && endMin !== null) {
+                if (endMin < startMin) {
+                  isOpen = chicago.minutesNow >= startMin || chicago.minutesNow < endMin;
+                } else {
+                  isOpen = chicago.minutesNow >= startMin && chicago.minutesNow < endMin;
+                }
+                statusLabel = isOpen
+                  ? "Open now \u2022 Closes " + rangeParts[1].trim()
+                  : "Closed now \u2022 " + cleanVal;
+              }
+            }
+          }
+        }
+
+        // Update UI status badges
+        var dots = [
+          document.getElementById("header-status-dot"),
+          document.getElementById("card-status-dot")
+        ];
+        dots.forEach(function (dot) {
+          if (!dot) return;
+          dot.classList.remove("is-open", "is-closed");
+          dot.classList.add(isOpen ? "is-open" : "is-closed");
+        });
+
+        var headerText = document.getElementById("header-status-text");
+        var cardText = document.getElementById("card-status-text");
+        var mobileText = document.getElementById("mobile-status-label");
+
+        if (headerText) headerText.textContent = statusLabel + " (Topeka)";
+        if (cardText) cardText.textContent = isOpen ? "Open Now" : "Closed";
+        if (mobileText) mobileText.textContent = statusLabel + " \u2022 Topeka, KS";
+
+        // Render Hours List
+        var hoursListEl = document.getElementById("hours-list");
+        if (hoursListEl) {
+          hoursListEl.innerHTML = "";
+          weekdayDescriptions.forEach(function (line) {
+            var idx = line.indexOf(":");
+            var day = line.slice(0, idx).trim();
+            var timeVal = normalizeStr(line.slice(idx + 1));
+            var li = document.createElement("li");
+            if (day.toLowerCase() === chicago.weekday.toLowerCase()) {
+              li.className = "is-today";
+            }
+            var daySpan = document.createElement("span");
+            daySpan.className = "hours-day";
+            daySpan.textContent = day + (day.toLowerCase() === chicago.weekday.toLowerCase() ? " (Today)" : "");
+
+            var timeSpan = document.createElement("span");
+            timeSpan.className = "hours-time";
+            timeSpan.textContent = timeVal;
+
+            li.appendChild(daySpan);
+            li.appendChild(timeSpan);
+            hoursListEl.appendChild(li);
+          });
+        }
+      }
+
+      evaluateBusinessHours();
+
+      // 2. Quick Estimate / Service Selector Widget
+      var selectedServices = ["AC Tune-Up"];
+      var selectedTiming = "Today";
+
+      var serviceChips = document.querySelectorAll("#service-chips .service-chip");
+      var timingBtns = document.querySelectorAll("#timing-buttons .timing-btn");
+      var noteInput = document.getElementById("service-note");
+
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note-preview");
+      var emailBtn = document.getElementById("summary-email-btn");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedback = document.getElementById("copy-feedback");
+
+      function buildSummaryPlainText() {
+        var servicesText = selectedServices.length > 0 ? selectedServices.join(", ") : "General HVAC Inquiry";
+        var noteText = noteInput && noteInput.value.trim() ? noteInput.value.trim() : "None";
+        return (
+          "HVAC Service Request - Ace Plumbing, Heating & Air Conditioning, Appliance (Topeka)\n" +
+          "Services: " + servicesText + "\n" +
+          "Preferred Timing: " + selectedTiming + "\n" +
+          "Notes: " + noteText
+        );
+      }
+
+      function updateEstimateSummary() {
+        var servicesText = selectedServices.length > 0 ? selectedServices.join(", ") : "General HVAC Inquiry";
+        var noteVal = noteInput ? noteInput.value.trim() : "";
+
+        if (summaryServicesEl) summaryServicesEl.textContent = servicesText;
+        if (summaryTimingEl) summaryTimingEl.textContent = selectedTiming;
+        if (summaryNoteEl) {
+          summaryNoteEl.textContent = noteVal ? "Note: " + noteVal : "Note: No extra notes added.";
+        }
+
+        if (emailBtn) {
+          var subject = encodeURIComponent("HVAC Service Request (" + selectedTiming + "): " + servicesText);
+          var body = encodeURIComponent(
+            "Hello Ace Plumbing, Heating & Air Conditioning,\n\n" +
+            "I would like to request service or an estimate in Topeka:\n" +
+            "- Services: " + servicesText + "\n" +
+            "- Preferred Timing: " + selectedTiming + "\n" +
+            "- Notes: " + (noteVal || "None") + "\n\n" +
+            "Thank you!"
+          );
+          emailBtn.href = "mailto:ace@aceplumbingkansas.com?subject=" + subject + "&body=" + body;
+        }
+      }
+
+      serviceChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var svc = chip.getAttribute("data-service");
+          var pressed = chip.getAttribute("aria-pressed") === "true";
+          if (pressed) {
+            selectedServices = selectedServices.filter(function (item) { return item !== svc; });
+            chip.setAttribute("aria-pressed", "false");
+          } else {
+            selectedServices.push(svc);
+            chip.setAttribute("aria-pressed", "true");
+          }
+          updateEstimateSummary();
+        });
+      });
+
+      timingBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectedTiming = btn.getAttribute("data-timing");
+          timingBtns.forEach(function (other) {
+            other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+          });
+          updateEstimateSummary();
+        });
+      });
+
+      if (noteInput) {
+        noteInput.addEventListener("input", updateEstimateSummary);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          var text = buildSummaryPlainText();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              copyFeedback.textContent = "Summary copied to clipboard.";
+              setTimeout(function () { copyFeedback.textContent = ""; }, 2600);
+            }).catch(function () {
+              copyFeedback.textContent = "Ready to share by phone or email.";
+            });
+          } else {
+            var temp = document.createElement("textarea");
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+              document.execCommand("copy");
+              copyFeedback.textContent = "Summary copied to clipboard.";
+              setTimeout(function () { copyFeedback.textContent = ""; }, 2600);
+            } catch (e) {
+              copyFeedback.textContent = "Please use Call or Email above.";
+            }
+            document.body.removeChild(temp);
+          }
+        });
+      }
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      var faqTriggers = document.querySelectorAll("#faq-list .faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var expanded = trigger.getAttribute("aria-expanded") === "true";
+          var panelId = trigger.getAttribute("aria-controls");
+          var panel = document.getElementById(panelId);
+          var icon = trigger.querySelector(".faq-icon");
+
+          trigger.setAttribute("aria-expanded", expanded ? "false" : "true");
+          if (panel) {
+            panel.classList.toggle("is-open", !expanded);
+          }
+          if (icon) {
+            icon.textContent = expanded ? "+" : "\u2212";
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
