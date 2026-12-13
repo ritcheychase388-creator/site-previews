@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrity Roofing | Roofing Contractor in Topeka, KS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #334155;
+      --accent: #dc2626;
+      --accent-hover: #b91c1c;
+      --accent-ink: #ffffff;
+      --hero-bg: #1e293b;
+      --border: #cbd5e1;
+      --open-green: #16a34a;
+      --closed-red: #dc2626;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Work Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Oswald', sans-serif;
+      margin: 0;
+      line-height: 1.15;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Top Live Status Strip */
+    .status-strip {
+      background-color: #0f172a;
+      color: #f8fafc;
+      border-bottom: 3px solid var(--accent);
+      font-size: 0.875rem;
+      padding: 9px 0;
+    }
+
+    .status-strip-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    .live-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--open-green);
+      flex-shrink: 0;
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.25);
+    }
+
+    .status-dot.is-closed {
+      background-color: var(--closed-red);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.25);
+    }
+
+    .strip-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+    }
+
+    .strip-meta a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .strip-meta a:hover {
+      text-decoration: underline;
+    }
+
+    /* Compact High-Contrast Action Hero */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 28px 0 36px;
+      border-bottom: 4px solid var(--border);
+    }
+
+    .hero-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 22px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .brand-badge {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 6px 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.12);
+      border-left: 4px solid var(--accent);
+      padding: 5px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      color: #f8fafc;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.4vw, 3.35rem);
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .hero-lead {
+      color: #e2e8f0;
+      font-size: 1.05rem;
+      margin: 0 0 22px;
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 13px 22px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: #ffffff;
+      border-color: #ffffff;
+    }
+
+    .btn-outline-light:hover {
+      background-color: #ffffff;
+      color: var(--ink);
+    }
+
+    .btn-outline-dark {
+      background-color: #ffffff;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .hero-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-facts strong {
+      color: #ffffff;
+    }
+
+    .hero-media {
+      position: relative;
+      border: 3px solid #ffffff;
+      background-color: #0f172a;
+      overflow: hidden;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .hero-media-caption {
+      background-color: #0f172a;
+      color: #f8fafc;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-top: 2px solid var(--accent);
+    }
+
+    /* Main Sections */
+    .section {
+      padding: 48px 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 2px solid var(--border);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 26px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--ink);
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      color: var(--ink);
+    }
+
+    .section-subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* Quick Estimate Selector */
+    .estimator-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .panel {
+      background-color: var(--surface);
+      border: 2px solid var(--ink);
+      padding: 22px;
+    }
+
+    .panel-title {
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-num {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.9rem;
+      padding: 2px 8px;
+    }
+
+    .service-chips {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .service-toggle {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      background-color: var(--bg);
+      border: 2px solid var(--border);
+      color: var(--ink);
+      padding: 12px 14px;
+      font-family: 'Work Sans', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .service-toggle:hover {
+      border-color: var(--ink);
+    }
+
+    .service-toggle[aria-pressed="true"] {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-color: var(--hero-bg);
+    }
+
+    .toggle-box {
+      width: 18px;
+      height: 18px;
+      border: 2px solid currentColor;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .urgency-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .urgency-btn {
+      flex: 1 1 110px;
+      background-color: var(--bg);
+      border: 2px solid var(--border);
+      color: var(--ink);
+      padding: 10px 12px;
+      font-family: 'Work Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .urgency-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .note-input {
+      width: 100%;
+      padding: 11px 12px;
+      border: 2px solid var(--border);
+      font-family: 'Work Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--ink);
+      background-color: #ffffff;
+      resize: vertical;
+      min-height: 78px;
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--ink);
+    }
+
+    .summary-panel {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border: 2px solid var(--ink);
+      padding: 22px;
+    }
+
+    .summary-panel h3 {
+      color: #ffffff;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .summary-block {
+      margin-bottom: 14px;
+      font-size: 0.94rem;
+    }
+
+    .summary-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .summary-value {
+      color: #f8fafc;
+      font-weight: 500;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .summary-actions .btn {
+      width: 100%;
+    }
+
+    .copy-feedback {
+      font-size: 0.85rem;
+      color: #86efac;
+      min-height: 1.2em;
+      text-align: center;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    /* Reviews */
+    .rating-badge {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stars {
+      color: #f59e0b;
+      letter-spacing: 0.05em;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .review-card {
+      background-color: var(--bg);
+      border: 2px solid var(--border);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-text {
+      margin: 0;
+      color: var(--ink);
+      font-size: 0.96rem;
+    }
+
+    .review-meta {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-time {
+      color: var(--muted);
+    }
+
+    /* Photo Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .gallery-card {
+      background-color: var(--surface);
+      border: 2px solid var(--ink);
+      overflow: hidden;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .gallery-caption {
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      border-top: 2px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gallery-info-card {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border: 2px solid var(--ink);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .gallery-info-card h3 {
+      font-size: 1.45rem;
+      color: #ffffff;
+    }
+
+    .gallery-info-card p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    .trade-list {
+      list-style: none;
+      padding: 0;
+      margin: 4px 0 8px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .trade-list li {
+      padding-left: 18px;
+      position: relative;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .trade-list li::before {
+      content: "■";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 0.75rem;
+      line-height: 1.8;
+    }
+
+    /* Hours, Map & FAQ */
+    .info-faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 18px;
+      font-size: 0.93rem;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table tr.is-today {
+      background-color: #fee2e2;
+      font-weight: 700;
+    }
+
+    .hours-table td {
+      padding: 8px 10px;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+    }
+
+    .map-frame-wrap {
+      border: 2px solid var(--ink);
+      background-color: var(--bg);
+      overflow: hidden;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 290px;
+      border: 0;
+      display: block;
+    }
+
+    .address-bar {
+      padding: 12px 14px;
+      background-color: var(--bg);
+      border-top: 2px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .address-bar a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .address-bar a:hover {
+      text-decoration: underline;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background-color: var(--bg);
+      border: 2px solid var(--border);
+    }
+
+    .faq-item.is-open {
+      border-color: var(--ink);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 15px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: 'Work Sans', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.25rem;
+      line-height: 1;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 16px 16px;
+      color: var(--muted);
+      font-size: 0.94rem;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+      padding: 28px 0;
+      font-size: 0.9rem;
+      border-top: 4px solid var(--accent);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .estimator-grid,
+      .info-faq-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 66px;
+      }
+
+      .hero {
+        padding: 20px 0 28px;
+      }
+
+      .hero-media img {
+        height: 230px;
+      }
+
+      .section {
+        padding: 36px 0;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 999;
+        background-color: var(--accent);
+        border-top: 3px solid #0f172a;
+      }
+
+      .mobile-call-bar a {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 14px 12px;
+        color: #ffffff;
+        text-decoration: none;
+        font-family: 'Oswald', sans-serif;
+        font-size: 1.05rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .mobile-call-bar a + a {
+        background-color: #0f172a;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Live Open/Closed Status Strip -->
+  <div class="status-strip">
+    <div class="container status-strip-inner">
+      <div class="live-status" id="live-status-badge" aria-live="polite">
+        <span class="status-dot" id="status-dot"></span>
+        <span id="status-text">Checking hours...</span>
+      </div>
+      <div class="strip-meta">
+        <span>1430 SW Woodhull St, Topeka, KS 66604</span>
+        <a href="tel:7852174334">(785) 217-4334</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compact High-Contrast Action Hero -->
+  <header class="hero">
+    <div class="container">
+      <nav class="hero-nav" aria-label="Primary Navigation">
+        <a href="#" class="brand-mark">
+          <span class="brand-badge">KS</span>
+          <span class="brand-name">Integrity Roofing</span>
+        </a>
+        <div class="nav-links">
+          <a href="#estimate">Quick Estimate</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#gallery">Project Photo</a>
+          <a href="#location-faq">Hours &amp; FAQ</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker">Roofing Contractor &bull; Topeka, KS</div>
+          <h1>Dependable Roofing &amp; Hail Replacement in Topeka</h1>
+          <p class="hero-lead">
+            Serving homeowners across Topeka from SW Woodhull St. Whether you need a roof leak checked, hail damage inspected, or a full shingle replacement completed with thorough cleanup, call us directly any hour.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:7852174334" class="btn btn-primary">Call (785) 217-4334</a>
+            <a href="#estimate" class="btn btn-outline-light">Request Quick Estimate</a>
+          </div>
+          <div class="hero-facts">
+            <span><strong>Hours:</strong> Open 24 Hours Daily</span>
+            <span><strong>Rating:</strong> 3.7 / 5 (9 Google Reviews)</span>
+            <span><strong>Email:</strong> info@integrityroofingkansas.com</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="photo1.jpg" alt="Integrity Roofing completed residential roofing work in Topeka, KS">
+          <div class="hero-media-caption">
+            <span>Topeka Residential Roofing</span>
+            <strong>(785) 217-4334</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Quick Estimate / Service Selector -->
+    <section class="section" id="estimate">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Quick Estimate &amp; Service Selector</h2>
+            <p class="section-subtitle">Pick what your roof needs, choose your timeline, and send or call with your summary ready.</p>
+          </div>
+        </div>
+
+        <div class="estimator-grid">
+          <div class="panel">
+            <h3 class="panel-title"><span class="step-num">1</span> Select Roofing Services</h3>
+            <div class="service-chips" id="service-chips">
+              <button type="button" class="service-toggle" data-service="Storm Damage Inspection" aria-pressed="true">
+                <span class="toggle-box">&#10003;</span>
+                <span>Storm Damage Inspection</span>
+              </button>
+              <button type="button" class="service-toggle" data-service="Roof Leak Repair" aria-pressed="false">
+                <span class="toggle-box"></span>
+                <span>Roof Leak Repair</span>
+              </button>
+              <button type="button" class="service-toggle" data-service="Shingle Replacement" aria-pressed="false">
+                <span class="toggle-box"></span>
+                <span>Shingle Replacement</span>
+              </button>
+              <button type="button" class="service-toggle" data-service="Gutter & Flashing Check" aria-pressed="false">
+                <span class="toggle-box"></span>
+                <span>Gutter &amp; Flashing Check</span>
+              </button>
+              <button type="button" class="service-toggle" data-service="Full Roof Replacement" aria-pressed="false">
+                <span class="toggle-box"></span>
+                <span>Full Roof Replacement</span>
+              </button>
+            </div>
+
+            <h3 class="panel-title"><span class="step-num">2</span> How Soon Do You Need Help?</h3>
+            <div class="urgency-row" id="urgency-row">
+              <button type="button" class="urgency-btn" data-urgency="Today" aria-pressed="true">Today</button>
+              <button type="button" class="urgency-btn" data-urgency="This Week" aria-pressed="false">This Week</button>
+              <button type="button" class="urgency-btn" data-urgency="Flexible" aria-pressed="false">Flexible</button>
+            </div>
+
+            <h3 class="panel-title"><span class="step-num">3</span> Short Note (Optional)</h3>
+            <label for="estimate-note" class="summary-label" style="color: var(--muted);">Describe leak location, recent hail, or Topeka neighborhood</label>
+            <textarea id="estimate-note" class="note-input" placeholder="Example: Missing shingles on west slope after hail storm, near SW Woodhull St..."></textarea>
+          </div>
+
+          <aside class="summary-panel" aria-live="polite">
+            <h3>Your Estimate Request</h3>
+            <div class="summary-block">
+              <span class="summary-label">Selected Services</span>
+              <div class="summary-value" id="summary-services">Storm Damage Inspection</div>
+            </div>
+            <div class="summary-block">
+              <span class="summary-label">Preferred Timing</span>
+              <div class="summary-value" id="summary-timing">Today</div>
+            </div>
+            <div class="summary-block">
+              <span class="summary-label">Project Notes</span>
+              <div class="summary-value" id="summary-note">None provided</div>
+            </div>
+
+            <div class="summary-actions">
+              <a href="tel:7852174334" class="btn btn-primary" id="summary-call-btn">Call (785) 217-4334 Now</a>
+              <a href="mailto:info@integrityroofingkansas.com" class="btn btn-outline-light" id="summary-email-btn">Email Estimate Summary</a>
+              <button type="button" class="btn btn-outline-dark" id="copy-summary-btn">Copy Summary Text</button>
+              <div class="copy-feedback" id="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Customer Reviews</h2>
+            <p class="section-subtitle">Feedback from Topeka homeowners on Google.</p>
+          </div>
+          <div class="rating-badge">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+            <span>3.7 Average &bull; 9 Google Reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text">
+                "Mark and his crew replaced my roof and it looks great. They finished the job in a day, cleaned up scraps and nails, just did a good job. I would recommend Integrity Roofing."
+              </p>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Brian Emmert</span>
+              <span class="review-time">2 years ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text">
+                "Caleb &amp; Mark have been absolutely amazing to work with. The replacement roof has been exceptional, and looks great. The gutters will be replaced by them next week. Totally recommend you will not be disappointed!!"
+              </p>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Dawn Ballou</span>
+              <span class="review-time">6 years ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text">
+                "I have had Integrity Roofing replace my roof in 2017 and then just this year due to hail. They did an excellent job both times, highly recommend!"
+              </p>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Dana Singleton</span>
+              <span class="review-time">2 years ago</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Roofing Work &amp; Services</h2>
+            <p class="section-subtitle">Practical roofing and gutter work for Topeka homes.</p>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card" style="margin: 0;">
+            <img src="photo1.jpg" alt="Integrity Roofing residential roof work in Topeka, Kansas">
+            <figcaption class="gallery-caption">
+              <span>Integrity Roofing &bull; Topeka, KS</span>
+              <strong>Residential Roofing</strong>
+            </figcaption>
+          </figure>
+
+          <div class="gallery-info-card">
+            <h3>What We Handle</h3>
+            <p>From single-day roof replacements with nail and scrap cleanup to hail storm checks and gutter work, we keep the job straightforward.</p>
+            <ul class="trade-list">
+              <li>Storm Damage Inspection</li>
+              <li>Roof Leak Repair</li>
+              <li>Shingle Replacement</li>
+              <li>Gutter &amp; Flashing Check</li>
+              <li>Full Roof Replacement</li>
+            </ul>
+            <a href="tel:7852174334" class="btn btn-primary">Call (785) 217-4334</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Embedded Map & FAQ -->
+    <section class="section section-alt" id="location-faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Hours, Location &amp; Common Questions</h2>
+            <p class="section-subtitle">1430 SW Woodhull St, Topeka, KS 66604</p>
+          </div>
+        </div>
+
+        <div class="info-faq-grid">
+          <div class="panel">
+            <h3 class="panel-title">Business Hours &amp; Map</h3>
+            <table class="hours-table" id="hours-table" aria-label="Business Hours">
+              <tbody>
+                <tr data-day="1"><td>Monday</td><td>Open 24 hours</td></tr>
+                <tr data-day="2"><td>Tuesday</td><td>Open 24 hours</td></tr>
+                <tr data-day="3"><td>Wednesday</td><td>Open 24 hours</td></tr>
+                <tr data-day="4"><td>Thursday</td><td>Open 24 hours</td></tr>
+                <tr data-day="5"><td>Friday</td><td>Open 24 hours</td></tr>
+                <tr data-day="6"><td>Saturday</td><td>Open 24 hours</td></tr>
+                <tr data-day="0"><td>Sunday</td><td>Open 24 hours</td></tr>
+              </tbody>
+            </table>
+
+            <div class="map-frame-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=1430+SW+Woodhull+St%2C+Topeka%2C+KS+66604%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                title="Business Location Map"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              <div class="address-bar">
+                <span>1430 SW Woodhull St, Topeka, KS 66604</span>
+                <a href="https://maps.google.com/?cid=16930080347216482312&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Topeka Roofing FAQ</h3>
+            <div class="faq-list" id="faq-list">
+              <div class="faq-item is-open">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>Do you handle hail and storm damage roof replacements in Topeka?</span>
+                  <span class="faq-icon" aria-hidden="true">-</span>
+                </button>
+                <div class="faq-panel">
+                  Yes. We regularly inspect roofs in Topeka after hail and wind storms and handle both storm damage inspections and full roof replacements.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How long does a standard residential roof replacement take?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Many residential shingle roofs can be replaced in a single day depending on roof size, pitch, and weather, including cleanup of old scraps and nails.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Can you also check or replace gutters alongside the roof?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Yes. We offer gutter and flashing checks as well as gutter replacement to coordinate with your roofing project.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>When can I call for an urgent roof leak or storm check?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Integrity Roofing is listed open 24 hours Monday through Sunday. Call <a href="tel:7852174334">(785) 217-4334</a> or email <a href="mailto:info@integrityroofingkansas.com">info@integrityroofingkansas.com</a> anytime.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Integrity Roofing</strong> &bull; 1430 SW Woodhull St, Topeka, KS 66604 &bull; <a href="tel:7852174334" style="color:#ffffff;">(785) 217-4334</a>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:info@integrityroofingkansas.com">info@integrityroofingkansas.com</a>
+        <a href="https://maps.google.com/?cid=16930080347216482312&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+        <a href="http://www.facebook.com/wix" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick Contact">
+    <a href="tel:7852174334">Call (785) 217-4334</a>
+    <a href="#estimate">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status in America/Chicago
+      var weekdayDescriptions = [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ];
+
+      function parseTimeToMinutes(timeStr) {
+        var match = timeStr.trim().match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var minutes = parseInt(match[2], 10);
+        var meridiem = match[3].toUpperCase();
+        if (meridiem === "PM" && hours !== 12) hours += 12;
+        if (meridiem === "AM" && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function updateLiveStatus() {
+        var statusDot = document.getElementById("status-dot");
+        var statusText = document.getElementById("status-text");
+
+        var now = new Date();
+        var chicagoParts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(now);
+
+        var dayName = "";
+        var curHour = 0;
+        var curMin = 0;
+        for (var i = 0; i < chicagoParts.length; i++) {
+          if (chicagoParts[i].type === "weekday") dayName = chicagoParts[i].value;
+          if (chicagoParts[i].type === "hour") curHour = parseInt(chicagoParts[i].value, 10) % 24;
+          if (chicagoParts[i].type === "minute") curMin = parseInt(chicagoParts[i].value, 10);
+        }
+        var nowMinutes = curHour * 60 + curMin;
+
+        var dayMap = {
+          "Sunday": 0, "Monday": 1, "Tuesday": 2, "Wednesday": 3,
+          "Thursday": 4, "Friday": 5, "Saturday": 6
+        };
+        var todayIndex = dayMap[dayName];
+        var rows = document.querySelectorAll("#hours-table tr");
+        for (var r = 0; r < rows.length; r++) {
+          if (parseInt(rows[r].getAttribute("data-day"), 10) === todayIndex) {
+            rows[r].classList.add("is-today");
+          } else {
+            rows[r].classList.remove("is-today");
+          }
+        }
+
+        var todayLine = "";
+        for (var j = 0; j < weekdayDescriptions.length; j++) {
+          if (weekdayDescriptions[j].indexOf(dayName + ":") === 0) {
+            todayLine = weekdayDescriptions[j];
+            break;
+          }
+        }
+
+        var hoursPart = todayLine.split(":").slice(1).join(":").trim();
+        var isOpen = false;
+        var label = "Closed Now";
+
+        if (/open 24 hours/i.test(hoursPart)) {
+          isOpen = true;
+          label = "Open Now \u2022 Open 24 Hours (" + dayName + ")";
+        } else if (/closed/i.test(hoursPart) || !hoursPart) {
+          isOpen = false;
+          label = "Closed Now (" + dayName + ")";
+        } else {
+          var ranges = hoursPart.split(",");
+          for (var k = 0; k < ranges.length; k++) {
+            var parts = ranges[k].split(/\u2013|\u2014|-/);
+            if (parts.length === 2) {
+              var startMin = parseTimeToMinutes(parts[0]);
+              var endMin = parseTimeToMinutes(parts[1]);
+              if (startMin !== null && endMin !== null) {
+                if (endMin < startMin) {
+                  if (nowMinutes >= startMin || nowMinutes < endMin) {
+                    isOpen = true;
+                  }
+                } else {
+                  if (nowMinutes >= startMin && nowMinutes < endMin) {
+                    isOpen = true;
+                  }
+                }
+              }
+            }
+          }
+          label = (isOpen ? "Open Now" : "Closed Now") + " \u2022 " + hoursPart;
+        }
+
+        statusText.textContent = label;
+        if (isOpen) {
+          statusDot.classList.remove("is-closed");
+        } else {
+          statusDot.classList.add("is-closed");
+        }
+      }
+
+      updateLiveStatus();
+      setInterval(updateLiveStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector Widget
+      var serviceButtons = document.querySelectorAll("#service-chips .service-toggle");
+      var urgencyButtons = document.querySelectorAll("#urgency-row .urgency-btn");
+      var noteField = document.getElementById("estimate-note");
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note");
+      var emailBtn = document.getElementById("summary-email-btn");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedback = document.getElementById("copy-feedback");
+
+      var selectedServices = ["Storm Damage Inspection"];
+      var selectedUrgency = "Today";
+
+      function buildSummaryText() {
+        var servicesText = selectedServices.length ? selectedServices.join(", ") : "General Roofing Inquiry";
+        var noteText = noteField.value.trim() || "None provided";
+        return (
+          "Estimate Request for Integrity Roofing (Topeka, KS)\n" +
+          "Services: " + servicesText + "\n" +
+          "Preferred Timing: " + selectedUrgency + "\n" +
+          "Notes: " + noteText
+        );
+      }
+
+      function refreshEstimateSummary() {
+        var servicesText = selectedServices.length ? selectedServices.join(", ") : "Select at least one service";
+        var noteText = noteField.value.trim() || "None provided";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedUrgency;
+        summaryNoteEl.textContent = noteText;
+
+        var subject = encodeURIComponent("Roofing Estimate Request - " + selectedUrgency);
+        var body = encodeURIComponent(buildSummaryText());
+        emailBtn.href = "mailto:info@integrityroofingkansas.com?subject=" + subject + "&body=" + body;
+      }
+
+      for (var s = 0; s < serviceButtons.length; s++) {
+        serviceButtons[s].addEventListener("click", function () {
+          var serviceName = this.getAttribute("data-service");
+          var pressed = this.getAttribute("aria-pressed") === "true";
+          var box = this.querySelector(".toggle-box");
+
+          if (pressed) {
+            this.setAttribute("aria-pressed", "false");
+            box.textContent = "";
+            selectedServices = selectedServices.filter(function (item) {
+              return item !== serviceName;
+            });
+          } else {
+            this.setAttribute("aria-pressed", "true");
+            box.innerHTML = "&#10003;";
+            if (selectedServices.indexOf(serviceName) === -1) {
+              selectedServices.push(serviceName);
+            }
+          }
+          refreshEstimateSummary();
+        });
+      }
+
+      for (var u = 0; u < urgencyButtons.length; u++) {
+        urgencyButtons[u].addEventListener("click", function () {
+          for (var x = 0; x < urgencyButtons.length; x++) {
+            urgencyButtons[x].setAttribute("aria-pressed", "false");
+          }
+          this.setAttribute("aria-pressed", "true");
+          selectedUrgency = this.getAttribute("data-urgency");
+          refreshEstimateSummary();
+        });
+      }
+
+      noteField.addEventListener("input", refreshEstimateSummary);
+
+      copyBtn.addEventListener("click", function () {
+        var text = buildSummaryText();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyFeedback.textContent = "Estimate summary copied to clipboard.";
+            setTimeout(function () { copyFeedback.textContent = ""; }, 3000);
+          });
+        } else {
+          var temp = document.createElement("textarea");
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand("copy");
+          document.body.removeChild(temp);
+          copyFeedback.textContent = "Estimate summary copied to clipboard.";
+          setTimeout(function () { copyFeedback.textContent = ""; }, 3000);
+        }
+      });
+
+      refreshEstimateSummary();
+
+      // 3. FAQ Accordion
+      var faqTriggers = document.querySelectorAll("#faq-list .faq-trigger");
+      for (var f = 0; f < faqTriggers.length; f++) {
+        faqTriggers[f].addEventListener("click", function () {
+          var item = this.parentElement;
+          var isOpen = item.classList.contains("is-open");
+          var icon = this.querySelector(".faq-icon");
+
+          if (isOpen) {
+            item.classList.remove("is-open");
+            this.setAttribute("aria-expanded", "false");
+            icon.textContent = "+";
+          } else {
+            item.classList.add("is-open");
+            this.setAttribute("aria-expanded", "true");
+            icon.textContent = "-";
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
