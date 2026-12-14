@@ -52,5 +52,35 @@
     "name": "Midwest Coating Inc.",
     "phone": "(785) 262-5147",
     "address": "3830 NW 16th St, Topeka, KS 66618, USA"
+  },
+  {
+    "place_id": "ChIJ0zl88LADv4cRoIVtaOkParE",
+    "name": "Custom Sheetmetal & Roofing Inc.",
+    "phone": "(785) 357-6200",
+    "address": "828 NW Buchanan St, Topeka, KS 66608, USA"
+  },
+  {
+    "place_id": "ChIJq6qaJuEDv4cRSAPXWYXJWaY",
+    "name": "Trak Roofing & Construction",
+    "phone": "(785) 640-3107",
+    "address": "3113 SW Van Buren St, Topeka, KS 66611, USA"
+  },
+  {
+    "place_id": "ChIJhdNFJ5wCv4cRsCbaY1srPHM",
+    "name": "Shawnee County Roofing Services",
+    "phone": "(785) 669-8111",
+    "address": "4001 SW Drury Ln, Topeka, KS 66604, USA"
+  },
+  {
+    "place_id": "ChIJCadTrikFv4cRPLlO6HuBFio",
+    "name": "Iwig Plumbing",
+    "phone": "(785) 608-1233",
+    "address": "123 SW 6th Ave, Topeka, KS 66603, USA"
+  },
+  {
+    "place_id": "ChIJw_vKAtX_vocR5iv6KlQCE3I",
+    "name": "Jenson Plumbing",
+    "phone": "(785) 286-2497",
+    "address": "4701 NW 54th St, Topeka, KS 66618, USA"
   }
 ]
