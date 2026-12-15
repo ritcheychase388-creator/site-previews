@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Tree Care | Tree Service in Topeka, KS</title>
+  <meta name="description" content="Family Tree Care provides tree trimming, pruning, tree removal, stump grinding, storm cleanup, and lot clearing in Topeka, KS. Call (785) 251-3535 for an estimate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-ink: #ffffff;
+      --hero-bg: #18181b;
+      --border: #e4e4e7;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.03em;
+      line-height: 1.02;
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar / Navigation */
+    .site-header {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-bottom: 1px solid #27272a;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      gap: 16px;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      color: #ffffff;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #a1a1aa;
+      margin-top: 2px;
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #d4d4d8;
+    }
+
+    .header-nav a {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: #ffffff;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 16px;
+      border-radius: 4px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Split-Screen Hero */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 44px 0 56px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      color: #f4f4f5;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background-color: #22c55e;
+    }
+
+    .status-dot.is-closed {
+      background-color: #ef4444;
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      color: #f4f4f5;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    .rating-star {
+      color: var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(46px, 8vw, 74px);
+      color: #ffffff;
+      margin-bottom: 14px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-lead {
+      color: #d4d4d8;
+      font-size: 17px;
+      max-width: 540px;
+      margin: 0 0 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 16px;
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: transparent;
+      color: #ffffff;
+      border: 1px solid #52525b;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 4px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-secondary-dark:hover {
+      border-color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.06);
+    }
+
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid #27272a;
+      font-size: 13px;
+      color: #a1a1aa;
+    }
+
+    .hero-spec-item strong {
+      display: block;
+      color: #ffffff;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .hero-photo-card {
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      border-radius: 6px;
+      padding: 10px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-photo-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 4px;
+      aspect-ratio: 4 / 3;
+      background-color: #09090b;
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-photo-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 6px 4px;
+      font-size: 13px;
+      color: #d4d4d8;
+    }
+
+    .hero-photo-tag {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    /* Section Base */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background-color: #f4f4f5;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(34px, 5vw, 48px);
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0;
+      font-size: 16px;
+    }
+
+    /* Quick Estimate Selector */
+    .estimate-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .step-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      background-color: var(--ink);
+      color: #ffffff;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+
+    .service-chips {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .service-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      background-color: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 4px;
+      padding: 13px 16px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .service-btn:hover {
+      border-color: #a1a1aa;
+    }
+
+    .service-btn[aria-pressed="true"] {
+      border-color: var(--accent);
+      background-color: #fffbeb;
+    }
+
+    .service-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 3px;
+      border: 1.5px solid #a1a1aa;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: transparent;
+      background-color: #ffffff;
+    }
+
+    .service-btn[aria-pressed="true"] .service-check {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .timing-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .timing-btn {
+      background-color: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 4px;
+      padding: 10px 8px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background-color: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .note-input {
+      width: 100%;
+      font-family: inherit;
+      font-size: 15px;
+      color: var(--ink);
+      background-color: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 4px;
+      padding: 12px 14px;
+      resize: vertical;
+      min-height: 86px;
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      background-color: #ffffff;
+    }
+
+    .summary-card {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border: 1px solid #27272a;
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .summary-header {
+      border-bottom: 1px solid #27272a;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .summary-header h3 {
+      font-size: 28px;
+      color: #ffffff;
+    }
+
+    .summary-header p {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: #a1a1aa;
+    }
+
+    .summary-block {
+      margin-bottom: 16px;
+    }
+
+    .summary-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #a1a1aa;
+      margin-bottom: 6px;
+    }
+
+    .summary-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .summary-tag {
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      color: #f4f4f5;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+
+    .summary-value {
+      font-size: 15px;
+      color: #f4f4f5;
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: grid;
+      gap: 10px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid #27272a;
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background-color: #27272a;
+      color: #ffffff;
+      border: 1px solid #3f3f46;
+      border-radius: 4px;
+      padding: 12px 16px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-outline-light:hover {
+      background-color: #3f3f46;
+    }
+
+    /* Photo Gallery & Reviews */
+    .work-reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .gallery-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .gallery-img-wrap {
+      aspect-ratio: 16 / 10;
+      background-color: #18181b;
+      overflow: hidden;
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-caption {
+      padding: 18px 20px;
+    }
+
+    .gallery-caption h3 {
+      font-size: 24px;
+      margin-bottom: 6px;
+    }
+
+    .gallery-caption p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .reviews-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+
+    .rating-big {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .rating-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 38px;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .rating-stars {
+      color: var(--accent);
+      font-size: 16px;
+      letter-spacing: 2px;
+    }
+
+    .rating-count {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .review-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      padding: 18px 20px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .review-author {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .review-time {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .review-stars {
+      color: var(--accent);
+      font-size: 14px;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 14px;
+      color: #27272a;
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+
+    /* Location, Hours & Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .info-row {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:first-child {
+      padding-top: 0;
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .info-link {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1.5px solid var(--accent);
+    }
+
+    .info-link:hover {
+      color: var(--accent-hover);
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 6px 0 0;
+      padding: 0;
+      font-size: 14px;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 5px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .map-frame-wrap {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      flex: 1;
+      min-height: 320px;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 12px 16px;
+      background-color: var(--bg);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+      max-width: 840px;
+    }
+
+    .faq-item {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 18px 20px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-trigger:hover {
+      background-color: #fafaf9;
+    }
+
+    .faq-icon {
+      font-size: 20px;
+      line-height: 1;
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .faq-panel.is-open {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--hero-bg);
+      color: #a1a1aa;
+      padding: 36px 0 96px;
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      color: #ffffff;
+      letter-spacing: 0.04em;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      background-color: var(--hero-bg);
+      border-top: 2px solid var(--accent);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    .mobile-call-btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 14px;
+      border-radius: 4px;
+    }
+
+    .mobile-est-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #27272a;
+      color: #ffffff;
+      border: 1px solid #3f3f46;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 14px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 740px) {
+      .mobile-call-bar {
+        display: none;
+      }
+
+      .site-footer {
+        padding-bottom: 36px;
+      }
+
+      .header-nav {
+        display: flex;
+      }
+
+      .service-chips {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 64px 0 72px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 44px;
+      }
+
+      .estimate-grid {
+        grid-template-columns: 1.25fr 0.9fr;
+      }
+
+      .work-reviews-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+
+      .location-grid {
+        grid-template-columns: 0.9fr 1.1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-badge" aria-hidden="true">FTC</span>
+        <span class="brand-text">
+          <span class="brand-name">Family Tree Care</span>
+          <span class="brand-sub">Topeka, KS &bull; Tree Service</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location">Location &amp; Map</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="tel:7852513535" class="header-cta">
+        <span>Call (785) 251-3535</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Split-Screen Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta-row">
+            <div class="status-pill" id="live-status-pill" aria-live="polite">
+              <span class="status-dot" id="live-status-dot"></span>
+              <span id="live-status-text">Checking status...</span>
+            </div>
+            <div class="rating-pill">
+              <span class="rating-star" aria-hidden="true">&#9733;</span>
+              <span>4.8 Rating (62 Google Reviews)</span>
+            </div>
+          </div>
+
+          <h1>Tree Care &amp; Removal Built for Topeka Yards</h1>
+          <p class="hero-lead">
+            Straightforward tree trimming, complete removals, stump grinding, and yard cleanup around Topeka, Kansas. Clear estimates, scheduled around your day, and a clean yard when the crew leaves.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:7852513535" class="btn-primary">
+              <span>Call (785) 251-3535</span>
+            </a>
+            <a href="#estimate" class="btn-secondary-dark">
+              <span>Build Quick Estimate</span>
+            </a>
+          </div>
+
+          <div class="hero-specs">
+            <div class="hero-spec-item">
+              <strong>Service Area</strong>
+              <span>11830 NW 4th St, Topeka, KS</span>
+            </div>
+            <div class="hero-spec-item">
+              <strong>Core Work</strong>
+              <span>Trimming, Removal &amp; Cleanup</span>
+            </div>
+            <div class="hero-spec-item">
+              <strong>Direct Email</strong>
+              <span>htswoodchuck@yahoo.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-photo-card">
+          <div class="hero-photo-frame">
+            <img src="photo1.jpg" alt="Family Tree Care crew and tree service work in Topeka, KS" loading="eager">
+          </div>
+          <div class="hero-photo-caption">
+            <span>Family Tree Care &bull; Topeka, Kansas</span>
+            <span class="hero-photo-tag">4.8 &#9733; Local Crew</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Selector -->
+    <section class="section" id="estimate">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Interactive Job Builder</span>
+          <h2 class="section-title">Quick Estimate Selector</h2>
+          <p class="section-desc">
+            Select the work you need done, choose your timing, and add a quick note about your yard or trees. Send your summary directly by phone or email.
+          </p>
+        </div>
+
+        <div class="estimate-grid">
+          <div class="card">
+            <div class="step-label">
+              <span class="step-num">1</span>
+              <span>Select One or More Services</span>
+            </div>
+            <div class="service-chips" id="service-selector">
+              <button type="button" class="service-btn" data-service="Tree Trimming &amp; Pruning" aria-pressed="true">
+                <span>Tree Trimming &amp; Pruning</span>
+                <span class="service-check" aria-hidden="true">&#10003;</span>
+              </button>
+              <button type="button" class="service-btn" data-service="Tree Removal" aria-pressed="false">
+                <span>Tree Removal</span>
+                <span class="service-check" aria-hidden="true">&#10003;</span>
+              </button>
+              <button type="button" class="service-btn" data-service="Stump Grinding" aria-pressed="false">
+                <span>Stump Grinding</span>
+                <span class="service-check" aria-hidden="true">&#10003;</span>
+              </button>
+              <button type="button" class="service-btn" data-service="Storm Cleanup" aria-pressed="false">
+                <span>Storm Cleanup</span>
+                <span class="service-check" aria-hidden="true">&#10003;</span>
+              </button>
+              <button type="button" class="service-btn" data-service="Lot Clearing" aria-pressed="false">
+                <span>Lot Clearing</span>
+                <span class="service-check" aria-hidden="true">&#10003;</span>
+              </button>
+            </div>
+
+            <div class="step-label">
+              <span class="step-num">2</span>
+              <span>How Soon Do You Need Work Done?</span>
+            </div>
+            <div class="timing-group" id="timing-selector">
+              <button type="button" class="timing-btn" data-timing="Today / Urgent" aria-pressed="false">Today / Urgent</button>
+              <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+              <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+            </div>
+
+            <div class="step-label">
+              <span class="step-num">3</span>
+              <span>Short Note (Tree Location, Access, or Wood)</span>
+            </div>
+            <textarea id="estimate-note" class="note-input" placeholder="Example: Branch hanging over driveway and one backyard tree to remove. Want to keep the firewood stacked."></textarea>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <div class="summary-header">
+              <h3>Your Estimate Request</h3>
+              <p>Ready to send to Family Tree Care in Topeka</p>
+            </div>
+
+            <div class="summary-block">
+              <div class="summary-label">Selected Services</div>
+              <div class="summary-tags" id="summary-services"></div>
+            </div>
+
+            <div class="summary-block">
+              <div class="summary-label">Preferred Timing</div>
+              <div class="summary-value" id="summary-timing">This Week</div>
+            </div>
+
+            <div class="summary-block">
+              <div class="summary-label">Job Notes</div>
+              <div class="summary-value" id="summary-note">No extra notes added yet.</div>
+            </div>
+
+            <div class="summary-actions">
+              <a href="tel:7852513535" class="btn-primary" id="estimate-call-btn">
+                <span>Call (785) 251-3535 Now</span>
+              </a>
+              <a href="mailto:htswoodchuck@yahoo.com" class="btn-outline-light" id="estimate-email-btn">
+                <span>Email Request to htswoodchuck@yahoo.com</span>
+              </a>
+              <button type="button" class="btn-outline-light" id="copy-summary-btn">
+                <span>Copy Summary to Clipboard</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery & Real Reviews -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Topeka Feedback</span>
+          <h2 class="section-title">Project Photo &amp; Customer Reviews</h2>
+          <p class="section-desc">
+            Rated 4.8 stars across 62 Google reviews from Topeka homeowners. Here is what local customers say about communication, scheduling, and debris cleanup.
+          </p>
+        </div>
+
+        <div class="work-reviews-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="photo1.jpg" alt="Family Tree Care tree trimming and removal work in Topeka, KS" loading="lazy">
+            </div>
+            <div class="gallery-caption">
+              <h3>Family Tree Care &bull; Topeka, KS</h3>
+              <p>
+                From clearing branches back over driveways and roofs to complete removals and organized firewood stacking, the crew handles every step cleanly.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="reviews-summary-bar">
+              <div class="rating-big">
+                <span class="rating-num">4.8</span>
+                <div>
+                  <div class="rating-stars" aria-label="4.8 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <div class="rating-count">Based on 62 Google reviews</div>
+                </div>
+              </div>
+              <a href="https://maps.google.com/?cid=3248196402879208345&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="info-link" style="font-size: 14px; font-weight: 600;">
+                View on Google Maps
+              </a>
+            </div>
+
+            <div class="review-list">
+              <article class="review-card">
+                <div class="review-top">
+                  <span class="review-author">Shawn Graves</span>
+                  <span class="review-time">7 months ago</span>
+                </div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="review-text">Very impressed by the crews work on the trees. We had one tree trimmed back from over the driveway and another trimmed back from the house. One tree we had completely removed. When the crews were all said and done, the cleanup of the debris and yard was awesome.
+Very responsive to calls and other communications. Very reasonable pricing.</p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-top">
+                  <span class="review-author">Jules</span>
+                  <span class="review-time">a year ago</span>
+                </div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="review-text">Excellent service - completed the job exactly as asked but went above and beyond to keep it organized and easy to manage for us since we are keeping the wood. Very well priced - we got quotes from 3 other competitors and Family Tree care was the best, extremely responsive, and professional. We will definitely be using them again and would recommend them to anyone needing tree care.</p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-top">
+                  <span class="review-author">Corinna Hammon</span>
+                  <span class="review-time">a year ago</span>
+                </div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="review-text">They did an amazing job coming out giving us an estimate. They worked with us and around our work schedule. When they came out to complete the job, they did not disappoint. They did exactly as promised and everything looks great. They cleaned everything up. I really appreciate the work they did for us. Would definitely recommend.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Address & Map -->
+    <section class="section" id="location">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Location &amp; Contact</span>
+          <h2 class="section-title">Hours, Address &amp; Map</h2>
+          <p class="section-desc">
+            Located in Topeka, Kansas. Call or email to schedule an on-site estimate around your work schedule.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="card">
+            <div class="info-row">
+              <div class="info-label">Business Name</div>
+              <div class="info-value">Family Tree Care</div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-label">Phone</div>
+              <div class="info-value">
+                <a href="tel:7852513535" class="info-link">(785) 251-3535</a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-label">Email</div>
+              <div class="info-value">
+                <a href="mailto:htswoodchuck@yahoo.com" class="info-link">htswoodchuck@yahoo.com</a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-label">Address</div>
+              <div class="info-value">11830 NW 4th St, Topeka, KS 66615, USA</div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-label">Hours (Central Time &bull; America/Chicago)</div>
+              <div id="hours-container" class="info-value" style="font-weight: 500;"></div>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=11830+NW+4th+St%2C+Topeka%2C+KS+66615%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              title="Business Location Map"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-footer">
+              <span>11830 NW 4th St, Topeka, KS 66615</span>
+              <a href="https://maps.google.com/?cid=3248196402879208345&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="info-link" style="font-weight: 600;">
+                Open Directions in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Common Questions</span>
+          <h2 class="section-title">Topeka Tree Service FAQ</h2>
+          <p class="section-desc">
+            Practical answers before you book an estimate for trimming, removal, or yard cleanup.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>How do I schedule an estimate around my work hours?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel is-open">
+              Call <a href="tel:7852513535" class="info-link">(785) 251-3535</a> or email <a href="mailto:htswoodchuck@yahoo.com" class="info-link">htswoodchuck@yahoo.com</a> with your address and what needs work. Let us know your work schedule so we can coordinate a good time to look at the trees and walk through the job with you.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I keep the wood if I burn firewood?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Just mention in your estimate request or on-site walkthrough that you want to keep the wood. The crew can leave the cut wood organized and manageable for your yard while clearing out the brush and smaller debris.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you clean up branches and debris after trimming or removal?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Cleanup is part of the job—whether we are trimming branches back from a house or driveway, removing a whole tree, or handling storm cleanup in Topeka.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What types of tree work can you quote?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Family Tree Care handles tree trimming and pruning, full tree removal, stump grinding, storm cleanup, and lot clearing in and around Topeka, KS.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Family Tree Care</div>
+        <div>11830 NW 4th St, Topeka, KS 66615, USA</div>
+      </div>
+      <div>
+        <a href="tel:7852513535" style="color: #ffffff; text-decoration: none; font-weight: 600;">(785) 251-3535</a>
+        &nbsp;&bull;&nbsp;
+        <a href="mailto:htswoodchuck@yahoo.com" style="color: #d4d4d8; text-decoration: none;">htswoodchuck@yahoo.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" role="region" aria-label="Quick Contact Bar">
+    <a href="tel:7852513535" class="mobile-call-btn">Call (785) 251-3535</a>
+    <a href="#estimate" class="mobile-est-btn">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // Verified business hours array from Google data
+      const weekdayDescriptions = [];
+      const phoneDisplay = "(785) 251-3535";
+      const businessEmail = "htswoodchuck@yahoo.com";
+
+      // 1. Live Open / Closed Status Indicator (America/Chicago)
+      function parseTimeToMinutes(timeStr) {
+        const clean = timeStr.trim().replace(/\u202f/g, " ");
+        const match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const minutes = parseInt(match[2], 10);
+        const period = match[3].toUpperCase();
+        if (period === "PM" && hours !== 12) hours += 12;
+        if (period === "AM" && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function updateOpenClosedStatus() {
+        const dotEl = document.getElementById("live-status-dot");
+        const textEl = document.getElementById("live-status-text");
+        const hoursContainer = document.getElementById("hours-container");
+
+        if (!Array.isArray(weekdayDescriptions) || weekdayDescriptions.length === 0) {
+          dotEl.className = "status-dot";
+          textEl.textContent = "Call for Hours \u2022 Topeka, KS";
+          hoursContainer.innerHTML =
+            '<span>Hours not listed online &mdash; call <a href="tel:7852513535" class="info-link">' +
+            phoneDisplay +
+            "</a> for today's availability.</span>";
+          return;
+        }
+
+        const now = new Date();
+        const chicagoParts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(now);
+
+        const partMap = {};
+        chicagoParts.forEach(function (p) {
+          partMap[p.type] = p.value;
+        });
+
+        const currentDay = partMap.weekday;
+        const currentHour = parseInt(partMap.hour, 10) % 24;
+        const currentMinute = parseInt(partMap.minute, 10);
+        const nowMinutes = currentHour * 60 + currentMinute;
+
+        // Render full weekdayDescriptions list
+        const listHtml = ['<ul class="hours-list">'];
+        let todayEntry = null;
+
+        weekdayDescriptions.forEach(function (line) {
+          const colonIdx = line.indexOf(":");
+          const dayLabel = colonIdx !== -1 ? line.slice(0, colonIdx).trim() : line;
+          const timeLabel = colonIdx !== -1 ? line.slice(colonIdx + 1).trim() : "";
+          const isToday = dayLabel.toLowerCase() === currentDay.toLowerCase();
+          if (isToday) {
+            todayEntry = timeLabel;
+          }
+          listHtml.push(
+            '<li style="' +
+              (isToday ? "font-weight:700;color:#18181b;" : "") +
+              '"><span>' +
+              dayLabel +
+              "</span><span>" +
+              timeLabel +
+              "</span></li>"
+          );
+        });
+        listHtml.push("</ul>");
+        hoursContainer.innerHTML = listHtml.join("");
+
+        if (!todayEntry) {
+          dotEl.className = "status-dot";
+          textEl.textContent = "Call for Current Hours";
+          return;
+        }
+
+        if (/open 24 hours/i.test(todayEntry)) {
+          dotEl.className = "status-dot is-open";
+          textEl.textContent = "Open Now \u2022 Open 24 Hours";
+          return;
+        }
+
+        if (/closed/i.test(todayEntry)) {
+          dotEl.className = "status-dot is-closed";
+          textEl.textContent = "Closed Today (" + currentDay + ")";
+          return;
+        }
+
+        const ranges = todayEntry.split(",");
+        let isOpenNow = false;
+
+        for (let i = 0; i < ranges.length; i++) {
+          const parts = ranges[i].split(/\u2013|\u2014|-/);
+          if (parts.length === 2) {
+            const startMin = parseTimeToMinutes(parts[0]);
+            const endMin = parseTimeToMinutes(parts[1]);
+            if (startMin !== null && endMin !== null) {
+              if (endMin >= startMin) {
+                if (nowMinutes >= startMin && nowMinutes < endMin) {
+                  isOpenNow = true;
+                  break;
+                }
+              } else {
+                if (nowMinutes >= startMin || nowMinutes < endMin) {
+                  isOpenNow = true;
+                  break;
+                }
+              }
+            }
+          }
+        }
+
+        if (isOpenNow) {
+          dotEl.className = "status-dot is-open";
+          textEl.textContent = "Open Now \u2022 " + todayEntry;
+        } else {
+          dotEl.className = "status-dot is-closed";
+          textEl.textContent = "Closed Now \u2022 Today: " + todayEntry;
+        }
+      }
+
+      updateOpenClosedStatus();
+
+      // 2. Interactive Quick Estimate / Service Selector
+      const serviceButtons = document.querySelectorAll("#service-selector .service-btn");
+      const timingButtons = document.querySelectorAll("#timing-selector .timing-btn");
+      const noteInput = document.getElementById("estimate-note");
+
+      const summaryServicesEl = document.getElementById("summary-services");
+      const summaryTimingEl = document.getElementById("summary-timing");
+      const summaryNoteEl = document.getElementById("summary-note");
+      const emailBtn = document.getElementById("estimate-email-btn");
+      const copyBtn = document.getElementById("copy-summary-btn");
+
+      function getEstimateState() {
+        const selectedServices = [];
+        serviceButtons.forEach(function (btn) {
+          if (btn.getAttribute("aria-pressed") === "true") {
+            selectedServices.push(btn.getAttribute("data-service"));
+          }
+        });
+
+        let selectedTiming = "Flexible";
+        timingButtons.forEach(function (btn) {
+          if (btn.getAttribute("aria-pressed") === "true") {
+            selectedTiming = btn.getAttribute("data-timing");
+          }
+        });
+
+        const noteText = noteInput.value.trim();
+        return {
+          services: selectedServices,
+          timing: selectedTiming,
+          note: noteText
+        };
+      }
+
+      function renderEstimateSummary() {
+        const state = getEstimateState();
+
+        summaryServicesEl.innerHTML = "";
+        if (state.services.length === 0) {
+          const emptySpan = document.createElement("span");
+          emptySpan.className = "summary-tag";
+          emptySpan.textContent = "General Tree Service Inquiry";
+          summaryServicesEl.appendChild(emptySpan);
+        } else {
+          state.services.forEach(function (svc) {
+            const tag = document.createElement("span");
+            tag.className = "summary-tag";
+            tag.textContent = svc;
+            summaryServicesEl.appendChild(tag);
+          });
+        }
+
+        summaryTimingEl.textContent = state.timing;
+        summaryNoteEl.textContent = state.note ? state.note : "No extra notes added yet.";
+
+        const serviceListText =
+          state.services.length > 0 ? state.services.join(", ") : "General Tree Service Inquiry";
+        const subject = encodeURIComponent("Tree Care Estimate Request - " + serviceListText);
+        const bodyLines = [
+          "Hello Family Tree Care,",
+          "",
+          "I would like an estimate for the following:",
+          "Services: " + serviceListText,
+          "Timing: " + state.timing,
+          "Notes: " + (state.note || "None"),
+          "",
+          "Please reach back out when available."
+        ];
+        emailBtn.href =
+          "mailto:" +
+          businessEmail +
+          "?subject=" +
+          subject +
+          "&body=" +
+          encodeURIComponent(bodyLines.join("\n"));
+      }
+
+      serviceButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const pressed = btn.getAttribute("aria-pressed") === "true";
+          btn.setAttribute("aria-pressed", pressed ? "false" : "true");
+          renderEstimateSummary();
+        });
+      });
+
+      timingButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          timingButtons.forEach(function (b) {
+            b.setAttribute("aria-pressed", "false");
+          });
+          btn.setAttribute("aria-pressed", "true");
+          renderEstimateSummary();
+        });
+      });
+
+      noteInput.addEventListener("input", renderEstimateSummary);
+
+      copyBtn.addEventListener("click", function () {
+        const state = getEstimateState();
+        const serviceListText =
+          state.services.length > 0 ? state.services.join(", ") : "General Tree Service Inquiry";
+        const textToCopy =
+          "Family Tree Care Estimate Request\n" +
+          "Services: " + serviceListText + "\n" +
+          "Timing: " + state.timing + "\n" +
+          "Notes: " + (state.note || "None") + "\n" +
+          "Phone: " + phoneDisplay;
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            copyBtn.textContent = "Copied to Clipboard";
+            setTimeout(function () {
+              copyBtn.textContent = "Copy Summary to Clipboard";
+            }, 2200);
+          });
+        } else {
+          const temp = document.createElement("textarea");
+          temp.value = textToCopy;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand("copy");
+          document.body.removeChild(temp);
+          copyBtn.textContent = "Copied to Clipboard";
+          setTimeout(function () {
+            copyBtn.textContent = "Copy Summary to Clipboard";
+          }, 2200);
+        }
+      });
+
+      renderEstimateSummary();
+
+      // 3. FAQ Accordion
+      const faqTriggers = document.querySelectorAll("#faq-accordion .faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          const isExpanded = trigger.getAttribute("aria-expanded") === "true";
+          const panel = trigger.nextElementSibling;
+
+          faqTriggers.forEach(function (other) {
+            other.setAttribute("aria-expanded", "false");
+            if (other.nextElementSibling) {
+              other.nextElementSibling.classList.remove("is-open");
+            }
+          });
+
+          if (!isExpanded) {
+            trigger.setAttribute("aria-expanded", "true");
+            if (panel) {
+              panel.classList.add("is-open");
+            }
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

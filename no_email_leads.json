@@ -82,5 +82,23 @@
     "name": "Jenson Plumbing",
     "phone": "(785) 286-2497",
     "address": "4701 NW 54th St, Topeka, KS 66618, USA"
+  },
+  {
+    "place_id": "ChIJy-tAiHYFv4cRZpq7gTSSTq0",
+    "name": "Matrix commercial roofing and sheet metal llc",
+    "phone": "(785) 207-4465",
+    "address": "802 SE Eastgate Dr, Topeka, KS 66607, USA"
+  },
+  {
+    "place_id": "ChIJdSFUZCT7vocR60ZENw5QWX4",
+    "name": "Potts Plumbing & Appliance Repair",
+    "phone": "(785) 633-6361",
+    "address": "9820 KS-4, Topeka, KS 66614, USA"
+  },
+  {
+    "place_id": "ChIJGbJTHS39vocRqnkvIr68WA0",
+    "name": "Wellnitz Tree Care",
+    "phone": "(785) 379-1302",
+    "address": "2330 SE Lakewood Blvd, Topeka, KS 66605, USA"
   }
 ]

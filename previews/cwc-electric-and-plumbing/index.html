@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CWC Electric and Plumbing | Topeka, KS</title>
+  <meta name="description" content="CWC Electric and Plumbing in Topeka, KS. Rated 4.9 stars across 882 Google reviews. Call (785) 215-8775 for drain cleaning, water heater repair, leak detection, and electrical service.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-ink: #ffffff;
+      --hero-bg: #0f172a;
+      --border: #e2e8f0;
+      --open-bg: #dcfce7;
+      --open-ink: #166534;
+      --closed-bg: #fee2e2;
+      --closed-ink: #991b1b;
+      --radius: 12px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.08);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Utility Bar */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .status-pill.is-open {
+      background: var(--open-bg);
+      color: var(--open-ink);
+      border-color: #bbf7d0;
+    }
+
+    .status-pill.is-closed {
+      background: var(--closed-bg);
+      color: var(--closed-ink);
+      border-color: #fecaca;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .header-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .header-call:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      padding: 72px 20px;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.88) 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #f8fafc;
+      margin-bottom: 24px;
+    }
+
+    .stars {
+      color: #fbbf24;
+      letter-spacing: 1px;
+      font-size: 0.95rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 2.2vw, 1.18rem);
+      color: #e2e8f0;
+      max-width: 620px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 26px;
+      border-radius: 10px;
+      border: 2px solid var(--accent);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 26px;
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-secondary-hero:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: #ffffff;
+    }
+
+    .hero-meta {
+      margin-top: 22px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    /* Section Shell */
+    .section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Trust Snapshot Strip */
+    .snapshot-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .snapshot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .snapshot-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .snapshot-label {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Reviews Grid */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .review-stars {
+      color: #f59e0b;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+
+    .review-time {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .review-author {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Quick Estimate Widget */
+    .estimate-shell {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .estimate-controls,
+    .estimate-summary {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .estimate-summary {
+      background: var(--surface);
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 88px;
+    }
+
+    .widget-step-label {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .service-chip {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip.is-selected {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .urgency-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .urgency-btn {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 10px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .urgency-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .urgency-btn.is-selected {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+      font-weight: 700;
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 92px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--ink);
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      border-color: var(--accent);
+    }
+
+    .summary-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .summary-header h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .summary-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 18px;
+      font-size: 0.93rem;
+    }
+
+    .summary-row {
+      margin-bottom: 10px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-key {
+      font-weight: 700;
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .summary-val {
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 12px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: var(--open-ink);
+      font-weight: 700;
+      min-height: 1.2em;
+      text-align: center;
+    }
+
+    /* Hours & Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.25fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hours-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hours-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+
+    .hours-item:last-child {
+      border-bottom: none;
+    }
+
+    .hours-item.is-today {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .contact-details {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .contact-details a {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent);
+    }
+
+    .map-frame-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-height: 360px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      flex: 1;
+    }
+
+    /* Photo Strip & FAQ */
+    .photo-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 56px;
+    }
+
+    .photo-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .faq-list {
+      max-width: 820px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 18px 22px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      line-height: 1;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 22px 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: #cbd5e1;
+      padding: 40px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .footer-brand {
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .snapshot-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .reviews-grid,
+      .estimate-shell,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .estimate-summary {
+        position: static;
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 74px;
+      }
+
+      .header-call {
+        display: none;
+      }
+
+      .photo-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .urgency-group {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 10px 16px;
+        gap: 10px;
+        box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+      }
+
+      .mobile-call-bar a {
+        flex: 1;
+        text-align: center;
+        padding: 12px 14px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 0.95rem;
+      }
+
+      .mobile-bar-call {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+
+      .mobile-bar-map {
+        background: var(--bg);
+        color: var(--ink);
+        border: 1px solid var(--border);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .snapshot-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 56px 16px;
+      }
+
+      .hero-cta-row {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-cta-row a {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-name">CWC Electric and Plumbing</span>
+        <span class="brand-sub">4100 SW Topeka Blvd, Topeka, KS</span>
+      </div>
+      <div class="header-actions">
+        <span id="header-status-pill" class="status-pill" aria-live="polite">
+          <span class="status-dot"></span>
+          <span id="header-status-text">Checking hours...</span>
+        </span>
+        <a class="header-call" href="tel:7852158775">Call (785) 215-8775</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <img class="hero-bg-img" src="photo1.jpg" alt="CWC Electric and Plumbing service in Topeka, Kansas">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="trust-badge">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><strong>4.9</strong> Google Rating · <strong>882</strong> Reviews · Topeka, KS</span>
+        </div>
+        <h1>CWC Electric and Plumbing</h1>
+        <p class="hero-subtitle">
+          Dependable plumbing and electrical service for Topeka homeowners—from drain cleaning and water heater repair to troubleshooting wiring and fixture installation.
+        </p>
+        <div class="hero-cta-row">
+          <a class="btn-primary" href="tel:7852158775">Call (785) 215-8775</a>
+          <a class="btn-secondary-hero" href="https://maps.google.com/?cid=6342822018681227710&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+        <div class="hero-meta">
+          4100 SW Topeka Blvd, Topeka, KS 66609 · Monday–Friday, 8:00 AM – 5:00 PM
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Trust Snapshot & Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="snapshot-grid">
+          <div class="snapshot-card">
+            <div class="snapshot-value">4.9 / 5.0</div>
+            <div class="snapshot-label">Average Google Rating</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-value">882</div>
+            <div class="snapshot-label">Verified Google Reviews</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-value">Mon–Fri</div>
+            <div class="snapshot-label">8:00 AM – 5:00 PM Hours</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-value">Topeka, KS</div>
+            <div class="snapshot-label">4100 SW Topeka Blvd</div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <span class="eyebrow">Customer Feedback</span>
+          <h2>What Topeka Homeowners Say</h2>
+          <p>Recent reviews from customers who hired CWC Electric and Plumbing for plumbing and electrical work.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">3 weeks ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 12px;">
+                "Their team has been extraordinarily professional, knowledgeable, responsive, and genuinely pleasant to work with. We've been particularly impressed with the plumbing services provided under Nick's leadership and the electrical work coordinated by Joel and his team. Both have demonstrated remarkable attention to detail, a thoughtful approach to problem-solving, and a clear commitment to doing things correctly rather than simply getting them done."
+              </p>
+            </div>
+            <div class="review-author">Stephanie Vietor</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">3 weeks ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 12px;">
+                "CWC gave us a reasonable and honest estimate up front but assured us they could fix our issues that we’d been neglecting fixing for 2+ years. Rene and his apprentice came in and troubleshooted the problems very quickly before installing our light fixtures and confirming they were fully operational... They got everything done in approximately 6.5-7 hours, were $500 under the budget they quoted and were extremely professional, descriptive and friendly."
+              </p>
+            </div>
+            <div class="review-author">Zach Mumford</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">a month ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 12px;">
+                "Rene was extremely knowledgeable, professional, and efficient. He quickly resolved an additional issue and made the entire process seamless. I’m very impressed with the quality of service and attention to detail. I highly recommend Rene and his team and will definitely be using their services for all my future projects. Excellent experience from start to finish!"
+              </p>
+            </div>
+            <div class="review-author">mechanized Alien</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">6 months ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 12px;">
+                "This review was solicited. Is the job done? I have an Invoice for the work, but no one contacted me about it... *edit: Nick reached out immediately. The alleyway is the City’s responsibility and CWC will take care of the fence as soon as the street is fixed."
+              </p>
+            </div>
+            <div class="review-author">Fritz T</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Quick Estimate Widget -->
+    <section class="section section-alt" id="estimate">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Request a Quote</span>
+          <h2>Quick Plumbing Service Selector</h2>
+          <p>Select what you need help with, choose your preferred timing, and add a brief note. Then call or email your summary directly to our office.</p>
+        </div>
+
+        <div class="estimate-shell">
+          <div class="estimate-controls">
+            <span class="widget-step-label">1. Select one or more plumbing services</span>
+            <div class="service-chips" id="service-chips">
+              <button type="button" class="service-chip is-selected" data-service="Drain Cleaning" aria-pressed="true">Drain Cleaning</button>
+              <button type="button" class="service-chip" data-service="Water Heater Repair" aria-pressed="false">Water Heater Repair</button>
+              <button type="button" class="service-chip" data-service="Leak Detection" aria-pressed="false">Leak Detection</button>
+              <button type="button" class="service-chip" data-service="Pipe &amp; Faucet Repair" aria-pressed="false">Pipe &amp; Faucet Repair</button>
+              <button type="button" class="service-chip" data-service="Sewer Line Inspection" aria-pressed="false">Sewer Line Inspection</button>
+            </div>
+
+            <span class="widget-step-label">2. When do you need service?</span>
+            <div class="urgency-group" id="urgency-group">
+              <button type="button" class="urgency-btn is-selected" data-urgency="Today" aria-pressed="true">Today</button>
+              <button type="button" class="urgency-btn" data-urgency="This Week" aria-pressed="false">This Week</button>
+              <button type="button" class="urgency-btn" data-urgency="Flexible" aria-pressed="false">Flexible</button>
+            </div>
+
+            <label class="widget-step-label" for="estimate-note">3. Brief description of the issue (optional)</label>
+            <textarea id="estimate-note" class="note-input" placeholder="Example: Kitchen sink draining slowly or water heater leaking from bottom valve..."></textarea>
+          </div>
+
+          <aside class="estimate-summary" aria-live="polite">
+            <div class="summary-header">
+              <h3>Your Request Summary</h3>
+            </div>
+            <div class="summary-box">
+              <div class="summary-row">
+                <span class="summary-key">Selected Services</span>
+                <span class="summary-val" id="summary-services">Drain Cleaning</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Preferred Timing</span>
+                <span class="summary-val" id="summary-urgency">Today</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Notes</span>
+                <span class="summary-val" id="summary-note">No additional notes entered.</span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a class="btn-primary" id="summary-call-btn" href="tel:7852158775">Call (785) 215-8775</a>
+              <a class="btn-outline" id="summary-email-btn" href="mailto:office@cwcelectric.com">Email Request to office@cwcelectric.com</a>
+              <button type="button" class="btn-outline" id="copy-summary-btn">Copy Summary to Clipboard</button>
+              <div class="copy-feedback" id="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Hours & Embedded Map -->
+    <section class="section" id="hours-location">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Visit or Call</span>
+          <h2>Hours &amp; Topeka Location</h2>
+          <p>Located on SW Topeka Blvd in Topeka, KS 66609. Live status below reflects current Central Time.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="hours-card">
+            <div>
+              <div class="hours-top">
+                <h3 style="font-size: 1.2rem;">Business Hours</h3>
+                <span id="card-status-pill" class="status-pill" aria-live="polite">
+                  <span class="status-dot"></span>
+                  <span id="card-status-text">Checking...</span>
+                </span>
+              </div>
+              <ul class="hours-list" id="hours-list">
+                <!-- Populated & highlighted by JS using verified hours -->
+              </ul>
+            </div>
+
+            <div class="contact-details">
+              <div><strong>Address:</strong> 4100 SW Topeka Blvd, Topeka, KS 66609, USA</div>
+              <div><strong>Phone:</strong> <a href="tel:7852158775">(785) 215-8775</a></div>
+              <div><strong>Email:</strong> <a href="mailto:office@cwcelectric.com">office@cwcelectric.com</a></div>
+              <div><strong>Facebook:</strong> <a href="https://www.facebook.com/CWCElectricPlumbing" target="_blank" rel="noopener noreferrer">CWCElectricPlumbing</a></div>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              class="map-frame"
+              src="https://maps.google.com/maps?q=4100+SW+Topeka+Blvd%2C+Topeka%2C+KS+66609%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              title="Business Location Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Photo Strip & FAQ -->
+    <section class="section section-alt" id="photos-faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Our Work &amp; Team</span>
+          <h2>Photos from CWC Electric and Plumbing</h2>
+        </div>
+
+        <div class="photo-strip">
+          <div class="photo-card">
+            <img src="photo1.jpg" alt="CWC Electric and Plumbing service photo 1">
+          </div>
+          <div class="photo-card">
+            <img src="photo2.jpg" alt="CWC Electric and Plumbing service photo 2">
+          </div>
+          <div class="photo-card">
+            <img src="photo3.jpg" alt="CWC Electric and Plumbing service photo 3">
+          </div>
+        </div>
+
+        <div class="section-header">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What plumbing services can I schedule with CWC Electric and Plumbing?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              You can call (785) 215-8775 for drain cleaning, water heater repair, leak detection, pipe and faucet repair, and sewer line inspections in the Topeka area.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you handle both plumbing and electrical work?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Our team handles both plumbing services and electrical work, making it straightforward for Topeka homeowners to coordinate multiple home repairs with one local company.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What are your regular hours in Topeka, KS?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Our office hours are Monday through Friday from 8:00 AM to 5:00 PM. We are closed on Saturday and Sunday.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I request an estimate before work begins?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Use the Quick Plumbing Service Selector above to organize your request and email office@cwcelectric.com, or call (785) 215-8775 during business hours to speak with our team directly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">CWC Electric and Plumbing</div>
+        <div>4100 SW Topeka Blvd, Topeka, KS 66609, USA</div>
+        <div>(785) 215-8775 · office@cwcelectric.com</div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:7852158775">Call Now</a>
+        <a href="mailto:office@cwcelectric.com">Email Office</a>
+        <a href="https://maps.google.com/?cid=6342822018681227710&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+        <a href="https://www.facebook.com/CWCElectricPlumbing" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick Contact Actions">
+    <a class="mobile-bar-call" href="tel:7852158775">Call (785) 215-8775</a>
+    <a class="mobile-bar-map" href="https://maps.google.com/?cid=6342822018681227710&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Directions</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status in America/Chicago
+      const HOURS = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+      function normalizeText(str) {
+        return str.replace(/[\u202f\u2009\u00a0]/g, " ").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        const clean = normalizeText(timeStr).toUpperCase();
+        const match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const minutes = parseInt(match[2], 10);
+        const meridiem = match[3];
+        if (meridiem === "AM" && hours === 12) hours = 0;
+        if (meridiem === "PM" && hours !== 12) hours += 12;
+        return hours * 60 + minutes;
+      }
+
+      function parseHoursEntry(entry) {
+        const idx = entry.indexOf(":");
+        const day = entry.slice(0, idx).trim();
+        const rawRange = normalizeText(entry.slice(idx + 1));
+        if (/^closed$/i.test(rawRange)) {
+          return { day, rawRange, type: "closed" };
+        }
+        if (/open 24 hours/i.test(rawRange)) {
+          return { day, rawRange, type: "open24" };
+        }
+        const parts = rawRange.split(/\s*[\u2013\u2014-]\s*/);
+        if (parts.length === 2) {
+          const start = parseTimeToMinutes(parts[0]);
+          const end = parseTimeToMinutes(parts[1]);
+          if (start !== null && end !== null) {
+            return { day, rawRange, type: "range", start, end, startLabel: parts[0], endLabel: parts[1] };
+          }
+        }
+        return { day, rawRange, type: "unknown" };
+      }
+
+      function getChicagoNow() {
+        const formatter = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "numeric",
+          hour12: false
+        });
+        const parts = formatter.formatToParts(new Date());
+        const map = {};
+        parts.forEach(function (p) { map[p.type] = p.value; });
+        const weekday = map.weekday;
+        let hour = parseInt(map.hour, 10);
+        if (hour === 24) hour = 0;
+        const minute = parseInt(map.minute, 10);
+        return { weekday, minutesNow: hour * 60 + minute };
+      }
+
+      function renderHoursAndStatus() {
+        const parsed = HOURS.map(parseHoursEntry);
+        const now = getChicagoNow();
+        const todayEntry = parsed.find(function (item) { return item.day === now.weekday; });
+
+        const listEl = document.getElementById("hours-list");
+        if (listEl) {
+          listEl.innerHTML = "";
+          parsed.forEach(function (item) {
+            const li = document.createElement("li");
+            li.className = "hours-item" + (item.day === now.weekday ? " is-today" : "");
+            const daySpan = document.createElement("span");
+            daySpan.textContent = item.day + (item.day === now.weekday ? " (Today)" : "");
+            const timeSpan = document.createElement("span");
+            timeSpan.textContent = item.rawRange;
+            li.appendChild(daySpan);
+            li.appendChild(timeSpan);
+            listEl.appendChild(li);
+          });
+        }
+
+        let isOpen = false;
+        let statusLabel = "Closed Now";
+
+        if (todayEntry) {
+          if (todayEntry.type === "open24") {
+            isOpen = true;
+            statusLabel = "Open 24 Hours";
+          } else if (todayEntry.type === "range") {
+            if (now.minutesNow >= todayEntry.start && now.minutesNow < todayEntry.end) {
+              isOpen = true;
+              statusLabel = "Open Now · Closes " + todayEntry.endLabel;
+            } else if (now.minutesNow < todayEntry.start) {
+              isOpen = false;
+              statusLabel = "Closed · Opens " + todayEntry.startLabel;
+            }
+          }
+        }
+
+        if (!isOpen && statusLabel === "Closed Now") {
+          const todayIdx = DAY_NAMES.indexOf(now.weekday);
+          for (let offset = 1; offset <= 7; offset++) {
+            const nextDayName = DAY_NAMES[(todayIdx + offset) % 7];
+            const nextEntry = parsed.find(function (item) { return item.day === nextDayName; });
+            if (nextEntry && nextEntry.type === "range") {
+              statusLabel = "Closed · Opens " + nextDayName.slice(0, 3) + " " + nextEntry.startLabel;
+              break;
+            }
+            if (nextEntry && nextEntry.type === "open24") {
+              statusLabel = "Closed · Opens " + nextDayName.slice(0, 3);
+              break;
+            }
+          }
+        }
+
+        [
+          ["header-status-pill", "header-status-text"],
+          ["card-status-pill", "card-status-text"]
+        ].forEach(function (ids) {
+          const pill = document.getElementById(ids[0]);
+          const text = document.getElementById(ids[1]);
+          if (!pill || !text) return;
+          pill.classList.remove("is-open", "is-closed");
+          pill.classList.add(isOpen ? "is-open" : "is-closed");
+          text.textContent = statusLabel;
+        });
+      }
+
+      renderHoursAndStatus();
+
+      // 2. Quick Plumbing Estimate / Service Selector Widget
+      const selectedServices = new Set(["Drain Cleaning"]);
+      let selectedUrgency = "Today";
+
+      const chipButtons = document.querySelectorAll(".service-chip");
+      const urgencyButtons = document.querySelectorAll(".urgency-btn");
+      const noteInput = document.getElementById("estimate-note");
+      const summaryServicesEl = document.getElementById("summary-services");
+      const summaryUrgencyEl = document.getElementById("summary-urgency");
+      const summaryNoteEl = document.getElementById("summary-note");
+      const summaryEmailBtn = document.getElementById("summary-email-btn");
+      const copySummaryBtn = document.getElementById("copy-summary-btn");
+      const copyFeedbackEl = document.getElementById("copy-feedback");
+
+      function updateEstimateSummary() {
+        const servicesList = Array.from(selectedServices);
+        const servicesText = servicesList.length > 0 ? servicesList.join(", ") : "General Plumbing Inquiry";
+        const noteRaw = noteInput ? noteInput.value.trim() : "";
+        const noteText = noteRaw.length > 0 ? noteRaw : "No additional notes entered.";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryUrgencyEl.textContent = selectedUrgency;
+        summaryNoteEl.textContent = noteText;
+
+        const emailSubject = "Service Request (" + selectedUrgency + "): " + servicesText;
+        const emailBody = [
+          "Hello CWC Electric and Plumbing,",
+          "",
+          "I would like to request an estimate / appointment:",
+          "Services: " + servicesText,
+          "Preferred Timing: " + selectedUrgency,
+          "Notes: " + noteText,
+          "",
+          "Thank you!"
+        ].join("\n");
+
+        summaryEmailBtn.href =
+          "mailto:office@cwcelectric.com?subject=" +
+          encodeURIComponent(emailSubject) +
+          "&body=" +
+          encodeURIComponent(emailBody);
+      }
+
+      chipButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const service = btn.getAttribute("data-service");
+          if (selectedServices.has(service)) {
+            if (selectedServices.size > 1) {
+              selectedServices.delete(service);
+              btn.classList.remove("is-selected");
+              btn.setAttribute("aria-pressed", "false");
+            }
+          } else {
+            selectedServices.add(service);
+            btn.classList.add("is-selected");
+            btn.setAttribute("aria-pressed", "true");
+          }
+          updateEstimateSummary();
+        });
+      });
+
+      urgencyButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          urgencyButtons.forEach(function (b) {
+            b.classList.remove("is-selected");
+            b.setAttribute("aria-pressed", "false");
+          });
+          btn.classList.add("is-selected");
+          btn.setAttribute("aria-pressed", "true");
+          selectedUrgency = btn.getAttribute("data-urgency");
+          updateEstimateSummary();
+        });
+      });
+
+      if (noteInput) {
+        noteInput.addEventListener("input", updateEstimateSummary);
+      }
+
+      if (copySummaryBtn) {
+        copySummaryBtn.addEventListener("click", function () {
+          const textToCopy =
+            "CWC Electric and Plumbing Request\n" +
+            "Services: " + summaryServicesEl.textContent + "\n" +
+            "Timing: " + summaryUrgencyEl.textContent + "\n" +
+            "Notes: " + summaryNoteEl.textContent;
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).then(function () {
+              copyFeedbackEl.textContent = "Summary copied to clipboard.";
+              setTimeout(function () { copyFeedbackEl.textContent = ""; }, 3000);
+            }).catch(function () {
+              copyFeedbackEl.textContent = "Press Ctrl+C to copy your summary.";
+            });
+          } else {
+            copyFeedbackEl.textContent = "Summary ready above.";
+          }
+        });
+      }
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      const faqTriggers = document.querySelectorAll(".faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          const item = trigger.closest(".faq-item");
+          const isOpen = item.classList.contains("is-open");
+          item.classList.toggle("is-open", !isOpen);
+          trigger.setAttribute("aria-expanded", String(!isOpen));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
