@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRED AUTO REPAIR | Car Repair &amp; Maintenance in Topeka, KS</title>
+  <meta name="description" content="FRED AUTO REPAIR at 2941 SE Fremont St B, Topeka, KS 66605. Honest car repair and maintenance service. Rated 4.6 stars across 37 Google reviews. Call (785) 581-5524.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-ink: #ffffff;
+      --hero-bg: #18181b;
+      --border: #e4e4e7;
+      --dark-border: #27272a;
+      --open-bg: #14532d;
+      --open-text: #bbf7d0;
+      --open-dot: #22c55e;
+      --closed-bg: #450a0a;
+      --closed-text: #fecaca;
+      --closed-dot: #ef4444;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.04em;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Navigation */
+    .site-header {
+      background-color: var(--hero-bg);
+      border-bottom: 1px solid var(--dark-border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      display: grid;
+      place-items: center;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.55rem;
+      letter-spacing: 0.06em;
+      line-height: 1;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: #d4d4d8;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 4px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-hover);
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    /* Hero Section - Split Screen Workshop Industrial */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-bottom: 4px solid var(--accent);
+      padding: 44px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 64px 0 72px;
+      }
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 48px;
+      }
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      background-color: #27272a;
+      color: #e4e4e7;
+    }
+
+    .status-pill.is-open {
+      background-color: var(--open-bg);
+      color: var(--open-text);
+    }
+
+    .status-pill.is-closed {
+      background-color: var(--closed-bg);
+      color: var(--closed-text);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: currentColor;
+      flex-shrink: 0;
+    }
+
+    .status-pill.is-open .status-dot {
+      background-color: var(--open-dot);
+    }
+
+    .status-pill.is-closed .status-dot {
+      background-color: var(--closed-dot);
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background-color: #27272a;
+      color: #f4f4f5;
+      border: 1px solid #3f3f46;
+    }
+
+    .rating-star {
+      color: #f59e0b;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 4.75rem);
+      color: #ffffff;
+      letter-spacing: 0.03em;
+      margin-bottom: 12px;
+    }
+
+    .hero-kicker {
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fbbf24;
+      margin-bottom: 8px;
+    }
+
+    .hero-lead {
+      color: #d4d4d8;
+      font-size: 1.05rem;
+      max-width: 54ch;
+      margin: 0 0 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 24px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: transparent;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 13px 20px;
+      border-radius: 4px;
+      border: 1px solid #52525b;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-secondary-dark:hover {
+      border-color: #a1a1aa;
+      background-color: #27272a;
+    }
+
+    .hero-address-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-top: 18px;
+      border-top: 1px solid var(--dark-border);
+      font-size: 0.9rem;
+      color: #a1a1aa;
+    }
+
+    .hero-address-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-photo-card {
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      border-radius: 6px;
+      padding: 10px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-photo-frame {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background-color: #09090b;
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-photo-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 4px 2px;
+      font-size: 0.85rem;
+      color: #d4d4d8;
+    }
+
+    .hero-photo-tag {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.08em;
+      font-size: 1rem;
+      color: #fbbf24;
+    }
+
+    /* Section Base */
+    .section {
+      padding: 56px 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+    }
+
+    .section-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.5vw, 2.75rem);
+      color: var(--ink);
+    }
+
+    .section-subtitle {
+      margin: 8px 0 0;
+      color: var(--muted);
+      max-width: 62ch;
+      font-size: 0.98rem;
+    }
+
+    /* Quick Estimate Selector */
+    .estimate-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 860px) {
+      .estimate-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: start;
+      }
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .step-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .service-chip {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 10px 14px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--ink);
+    }
+
+    .service-chip[aria-pressed="true"] {
+      background-color: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .chip-check {
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      border: 1px solid currentColor;
+      display: inline-grid;
+      place-items: center;
+      font-size: 11px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .service-chip[aria-pressed="true"] .chip-check {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .timing-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .note-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+      background-color: var(--bg);
+      resize: vertical;
+      min-height: 84px;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background-color: #ffffff;
+    }
+
+    .summary-card {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 24px;
+      border-top: 4px solid var(--accent);
+    }
+
+    .summary-card h3 {
+      font-size: 1.7rem;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .summary-box {
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      border-radius: 4px;
+      padding: 16px;
+      font-size: 0.92rem;
+      color: #e4e4e7;
+      margin-bottom: 18px;
+    }
+
+    .summary-row {
+      margin-bottom: 10px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #a1a1aa;
+      margin-bottom: 2px;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-block {
+      width: 100%;
+      text-align: center;
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 4px;
+      border: 1px solid #52525b;
+      background-color: transparent;
+      color: #ffffff;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-outline-light:hover {
+      background-color: #27272a;
+      border-color: #a1a1aa;
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: #fbbf24;
+      min-height: 18px;
+      margin-top: 4px;
+      text-align: center;
+    }
+
+    /* Photo Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .gallery-item {
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      aspect-ratio: 4 / 3;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Reviews */
+    .reviews-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    .reviews-score {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .score-number {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .score-stars {
+      color: #d97706;
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+    }
+
+    .score-count {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .maps-text-link {
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .maps-text-link:hover {
+      color: var(--accent);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 0.98rem;
+    }
+
+    .review-time {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .review-stars {
+      color: #d97706;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      margin-top: 2px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.93rem;
+      color: #27272a;
+      white-space: pre-line;
+    }
+
+    /* Hours, Address & Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 860px) {
+      .location-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        align-items: stretch;
+      }
+    }
+
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .contact-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a.contact-value:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .hours-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .hours-title {
+      font-size: 1.4rem;
+      color: var(--ink);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .hours-table td {
+      padding: 9px 4px;
+      color: var(--muted);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .hours-table tr.is-today td {
+      color: var(--ink);
+      font-weight: 700;
+      background-color: #fef3c7;
+    }
+
+    .hours-table tr.is-today td:first-child {
+      padding-left: 8px;
+    }
+
+    .hours-table tr.is-today td:last-child {
+      padding-right: 8px;
+    }
+
+    .map-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 360px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      flex: 1;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 12px 16px;
+      background-color: var(--bg);
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 18px 20px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-trigger:hover {
+      background-color: var(--bg);
+    }
+
+    .faq-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      display: inline-grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .faq-panel {
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--hero-bg);
+      color: #a1a1aa;
+      padding: 36px 0;
+      border-top: 4px solid var(--accent);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      color: #ffffff;
+      letter-spacing: 0.06em;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 72px;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background-color: var(--hero-bg);
+        border-top: 2px solid var(--accent);
+        padding: 10px 16px;
+        box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.25);
+      }
+
+      .mobile-bar-info {
+        min-width: 0;
+      }
+
+      .mobile-bar-title {
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 1.15rem;
+        color: #ffffff;
+        letter-spacing: 0.04em;
+        line-height: 1.1;
+      }
+
+      .mobile-bar-sub {
+        font-size: 0.75rem;
+        color: #d4d4d8;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .mobile-bar-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background-color: var(--accent);
+        color: var(--accent-ink);
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.92rem;
+        padding: 11px 16px;
+        border-radius: 4px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </span>
+        <span class="brand-text">FRED AUTO REPAIR</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#reviews">Photos &amp; Reviews</a>
+        <a href="#hours-map">Hours &amp; Map</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="tel:7855815524" class="header-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>(785) 581-5524</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Split-Screen Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta">
+            <span id="live-status-pill" class="status-pill" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="live-status-text">Checking shop hours...</span>
+            </span>
+            <span class="rating-pill">
+              <span class="rating-star" aria-hidden="true">&#9733;</span>
+              <span>4.6 Rating &middot; 37 Google Reviews</span>
+            </span>
+          </div>
+
+          <p class="hero-kicker">Car Repair &amp; Maintenance Service &middot; Topeka, KS</p>
+          <h1>FRED AUTO REPAIR</h1>
+          <p class="hero-lead">
+            Straightforward diagnostics, mechanical work, and routine maintenance for drivers in Topeka and travelers passing through. Located on SE Fremont St with Saturday morning hours available.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:7855815524" class="btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call (785) 581-5524</span>
+            </a>
+            <a href="#estimate" class="btn-secondary-dark">Quick Service Estimate</a>
+          </div>
+
+          <div class="hero-address-bar">
+            <span class="hero-address-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>2941 SE Fremont St B, Topeka, KS 66605</span>
+            </span>
+            <span class="hero-address-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>Mon&ndash;Fri 8 AM&ndash;5 PM &middot; Sat 8 AM&ndash;12 PM</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-photo-card">
+          <div class="hero-photo-frame">
+            <img src="photo1.jpg" alt="FRED AUTO REPAIR shop bay and service area in Topeka, Kansas">
+          </div>
+          <div class="hero-photo-caption">
+            <span class="hero-photo-tag">SE FREMONT ST SHOP</span>
+            <span>Topeka, KS 66605</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Selector -->
+    <section id="estimate" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Service Request Builder</p>
+          <h2 class="section-title">Quick Estimate &amp; Service Selector</h2>
+          <p class="section-subtitle">
+            Pick the services your vehicle needs, choose your preferred timing, and add a short note. Your request summary updates automatically so you can call or email the shop directly.
+          </p>
+        </div>
+
+        <div class="estimate-grid">
+          <div class="card">
+            <span class="step-label">1. Select One or More Services</span>
+            <div class="service-chips" id="service-chips" role="group" aria-label="Auto repair services">
+              <button type="button" class="service-chip" data-service="Brake Inspection" aria-pressed="true">
+                <span class="chip-check" aria-hidden="true">&#10003;</span>
+                <span>Brake Inspection</span>
+              </button>
+              <button type="button" class="service-chip" data-service="Oil & Filter Change" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                <span>Oil &amp; Filter Change</span>
+              </button>
+              <button type="button" class="service-chip" data-service="Check Engine Diagnostics" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                <span>Check Engine Diagnostics</span>
+              </button>
+              <button type="button" class="service-chip" data-service="A/C & Heating Repair" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                <span>A/C &amp; Heating Repair</span>
+              </button>
+              <button type="button" class="service-chip" data-service="Suspension & Alignment" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                <span>Suspension &amp; Alignment</span>
+              </button>
+            </div>
+
+            <span class="step-label">2. Timing / Urgency</span>
+            <div class="timing-group" id="timing-group" role="group" aria-label="Preferred timing">
+              <button type="button" class="timing-btn" data-timing="Today" aria-pressed="false">Today</button>
+              <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+              <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+            </div>
+
+            <label for="estimate-note" class="step-label">3. Vehicle &amp; Issue Note (Optional)</label>
+            <textarea
+              id="estimate-note"
+              class="note-input"
+              placeholder="Example: 2016 Ford F-150 — squeaking front brakes or warning light on dashboard"
+            ></textarea>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Service Summary</h3>
+            <div class="summary-box">
+              <div class="summary-row">
+                <span class="summary-label">Selected Services</span>
+                <div id="summary-services">Brake Inspection</div>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Preferred Timing</span>
+                <div id="summary-timing">This Week</div>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Vehicle / Notes</span>
+                <div id="summary-note">None added yet</div>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a href="tel:7855815524" class="btn-primary btn-block">
+                Call (785) 581-5524 to Discuss
+              </a>
+              <a id="mailto-estimate-btn" href="mailto:snadella@microsoft.com" class="btn-outline-light">
+                Email Summary to Shop
+              </a>
+              <button type="button" id="copy-summary-btn" class="btn-outline-light">
+                Copy Summary to Clipboard
+              </button>
+              <div id="copy-feedback" class="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery & Real Reviews -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Shop Photos &amp; Customer Feedback</p>
+          <h2 class="section-title">Inside the Shop &amp; Real Reviews</h2>
+          <p class="section-subtitle">
+            Photos from FRED AUTO REPAIR alongside verified customer reviews posted on Google.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="photo1.jpg" alt="FRED AUTO REPAIR shop exterior and service entrance">
+          </div>
+          <div class="gallery-item">
+            <img src="photo2.jpg" alt="Vehicle repair work in progress at FRED AUTO REPAIR">
+          </div>
+          <div class="gallery-item">
+            <img src="photo3.jpg" alt="Maintenance and diagnostic bay at FRED AUTO REPAIR in Topeka">
+          </div>
+        </div>
+
+        <div class="reviews-summary-bar">
+          <div class="reviews-score">
+            <span class="score-number">4.6</span>
+            <span class="score-stars" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="score-count">Based on 37 Google reviews</span>
+          </div>
+          <a
+            href="https://maps.google.com/?cid=2313453910426585690&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="maps-text-link"
+          >
+            View on Google Maps &rarr;
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div>
+                  <div class="review-author">Aaron F</div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+                <span class="review-time">5 months ago</span>
+              </div>
+            </div>
+            <p class="review-text">Very kind and affordable. He did a great job replacing my actuator and took great care of my car. He also held a great conversation right after greeting me.</p>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div>
+                  <div class="review-author">Sunny Shadwick</div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+                <span class="review-time">9 months ago</span>
+              </div>
+            </div>
+            <p class="review-text">This shop was so helpful. I’m traveling a long distance. Got me truck squared away in 3 hours and back on the road. Thanks so much!</p>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div>
+                  <div class="review-author">Elizabeth Easler</div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+                <span class="review-time">4 years ago</span>
+              </div>
+            </div>
+            <p class="review-text">My husband and I are travel nurses who happened to be driving across country from South Carolina to Colorado for our next assignment—which just so happened to also be 6 days after our wedding! We were stranded near Topeka with our broken down E-250 adventure van, on a Friday afternoon, needing to begin work in CO that Monday. Fred (after a very quick google search and skim of reviews) was able to recommend a towing company (Suarez) and take a look at the van Friday evening. He and his guy then spent all day Saturday working on our van, allowing us to leave Topeka at 5pm Saturday. It ended up being electrical which we know can be a nightmare. He spent time really figuring out where the problem was, and solving it.
+
+Fred Auto, you didn’t just fix our van, you made an impact on our livelihood. Thank you thank you thank you. From one woman who had to quickly pick an auto repair shop, in an unfamiliar place, off of just google reviews, I’m telling you that you can trust this man and his work.</p>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div>
+                  <div class="review-author">Bob Taylor</div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+                <span class="review-time">4 years ago</span>
+              </div>
+            </div>
+            <p class="review-text">I was replacing both rear wheel bearings on my car and needed someone with a shop press to get the new ones in the drums.  My bearing driver kit was not up to the task.  Fred was very nice when I asked if he'd be willing to help.  He stopped what he was doing and got the bearings seated in the drums for me in just a few minutes.  He also took care of installing new wheel studs for me.  All of this for a very reasonable fee.  He was very outgoing and we had a good chat while this was going on.  I wouldn't hesitate to tell my friends about Fred's Auto Repair if they needed some work done.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Address & Map -->
+    <section id="hours-map" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Visit or Call the Shop</p>
+          <h2 class="section-title">Hours, Address &amp; Directions</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="card">
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-label">Shop Address</span>
+                <span class="contact-value">2941 SE Fremont St B, Topeka, KS 66605, USA</span>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">Phone</span>
+                <a href="tel:7855815524" class="contact-value">(785) 581-5524</a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:snadella@microsoft.com" class="contact-value">snadella@microsoft.com</a>
+              </li>
+            </ul>
+
+            <div class="hours-header-row">
+              <h3 class="hours-title">Shop Hours (Central Time)</h3>
+              <span id="hours-inline-status" class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="hours-inline-text">Checking...</span>
+              </span>
+            </div>
+
+            <table class="hours-table" id="hours-table" aria-label="Weekly Shop Hours">
+              <tbody>
+                <tr data-day="Monday"><td>Monday</td><td>8:00 AM &ndash; 5:00 PM</td></tr>
+                <tr data-day="Tuesday"><td>Tuesday</td><td>8:00 AM &ndash; 5:00 PM</td></tr>
+                <tr data-day="Wednesday"><td>Wednesday</td><td>8:00 AM &ndash; 5:00 PM</td></tr>
+                <tr data-day="Thursday"><td>Thursday</td><td>8:00 AM &ndash; 5:00 PM</td></tr>
+                <tr data-day="Friday"><td>Friday</td><td>8:00 AM &ndash; 5:00 PM</td></tr>
+                <tr data-day="Saturday"><td>Saturday</td><td>8:00 AM &ndash; 12:00 PM</td></tr>
+                <tr data-day="Sunday"><td>Sunday</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              src="https://maps.google.com/maps?q=2941+SE+Fremont+St+B%2C+Topeka%2C+KS+66605%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Business Location Map"
+            ></iframe>
+            <div class="map-footer">
+              <span>2941 SE Fremont St B, Topeka, KS 66605</span>
+              <a
+                href="https://maps.google.com/?cid=2313453910426585690&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="maps-text-link"
+              >
+                Open in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Common Questions</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Quick answers for Topeka drivers and travelers needing auto repair or maintenance.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1">
+              <span>What hours is FRED AUTO REPAIR open in Topeka?</span>
+              <span class="faq-icon" aria-hidden="true">&minus;</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel">
+              The shop is open Monday through Friday from 8:00 AM to 5:00 PM, and Saturday from 8:00 AM to 12:00 PM. We are closed on Sundays.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Should I call before bringing my car or truck in?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              Yes. Calling <a href="tel:7855815524">(785) 581-5524</a> ahead of time lets us check bay availability, discuss the symptoms your vehicle is showing, and give you a realistic idea of turnaround time.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Can you help if my vehicle breaks down while traveling through Topeka?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              Call us as soon as you pull over safely. Based on customer reviews, we regularly assist long-distance travelers passing through the Topeka area and can help coordinate local towing recommendations if your vehicle is not drivable.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>What kinds of car repair and maintenance work do you handle?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden>
+              We handle everyday car repair and maintenance services including brake inspections, oil and filter changes, check engine and electrical diagnostics, A/C and heating repair, suspension and alignment work, and mechanical press jobs like wheel bearings and studs.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">FRED AUTO REPAIR</div>
+        <div>2941 SE Fremont St B, Topeka, KS 66605, USA</div>
+      </div>
+      <div>
+        <div>Phone: <a href="tel:7855815524" style="color:#ffffff;">(785) 581-5524</a></div>
+        <div>Mon&ndash;Fri 8:00 AM &ndash; 5:00 PM &middot; Sat 8:00 AM &ndash; 12:00 PM &middot; Sun Closed</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick Call Bar">
+    <div class="mobile-bar-info">
+      <div class="mobile-bar-title">FRED AUTO REPAIR</div>
+      <div class="mobile-bar-sub" id="mobile-bar-status">Topeka, KS &middot; (785) 581-5524</div>
+    </div>
+    <a href="tel:7855815524" class="mobile-bar-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Call Now</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status in America/Chicago
+      const HOURS_DATA = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: 8:00\u202fAM\u2009\u2013\u200912:00\u202fPM",
+        "Sunday: Closed"
+      ];
+
+      function parseTimeToMinutes(timeStr) {
+        const cleaned = timeStr.replace(/[\u202f\u2009\u00a0]/g, ' ').trim();
+        const match = cleaned.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const mins = parseInt(match[2], 10);
+        const period = match[3].toUpperCase();
+        if (period === 'PM' && hours !== 12) hours += 12;
+        if (period === 'AM' && hours === 12) hours = 0;
+        return hours * 60 + mins;
+      }
+
+      function getChicagoNow() {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/Chicago',
+          weekday: 'long',
+          hour: 'numeric',
+          minute: '2-digit',
+          hour12: false
+        });
+        const parts = formatter.formatToParts(now);
+        const map = {};
+        parts.forEach(function (p) { map[p.type] = p.value; });
+        const weekday = map.weekday;
+        let hour = parseInt(map.hour, 10);
+        if (hour === 24) hour = 0;
+        const minute = parseInt(map.minute, 10);
+        return { weekday: weekday, minutes: hour * 60 + minute };
+      }
+
+      function updateOpenStatus() {
+        const chicago = getChicagoNow();
+        const entry = HOURS_DATA.find(function (line) {
+          return line.toLowerCase().startsWith(chicago.weekday.toLowerCase() + ':');
+        });
+
+        let isOpen = false;
+        let statusMessage = 'Closed now';
+
+        if (entry) {
+          const schedule = entry.slice(entry.indexOf(':') + 1).replace(/[\u202f\u2009\u00a0]/g, ' ').trim();
+          if (/open 24 hours/i.test(schedule)) {
+            isOpen = true;
+            statusMessage = 'Open 24 hours';
+          } else if (/closed/i.test(schedule)) {
+            isOpen = false;
+            statusMessage = 'Closed today (' + chicago.weekday + ')';
+          } else {
+            const rangeParts = schedule.split(/[\u2013\u2014\-]/);
+            if (rangeParts.length === 2) {
+              const startMins = parseTimeToMinutes(rangeParts[0]);
+              const endMins = parseTimeToMinutes(rangeParts[1]);
+              if (startMins !== null && endMins !== null) {
+                if (chicago.minutes >= startMins && chicago.minutes < endMins) {
+                  isOpen = true;
+                  statusMessage = 'Open now \u00b7 Closes ' + rangeParts[1].trim();
+                } else if (chicago.minutes < startMins) {
+                  isOpen = false;
+                  statusMessage = 'Closed now \u00b7 Opens ' + rangeParts[0].trim();
+                } else {
+                  isOpen = false;
+                  statusMessage = 'Closed now';
+                }
+              }
+            }
+          }
+        }
+
+        const heroPill = document.getElementById('live-status-pill');
+        const heroText = document.getElementById('live-status-text');
+        const inlinePill = document.getElementById('hours-inline-status');
+        const inlineText = document.getElementById('hours-inline-text');
+        const mobileStatus = document.getElementById('mobile-bar-status');
+
+        [heroPill, inlinePill].forEach(function (pill) {
+          if (!pill) return;
+          pill.classList.remove('is-open', 'is-closed');
+          pill.classList.add(isOpen ? 'is-open' : 'is-closed');
+        });
+
+        if (heroText) heroText.textContent = statusMessage + ' (Topeka Time)';
+        if (inlineText) inlineText.textContent = isOpen ? 'Open Now' : 'Closed Now';
+        if (mobileStatus) mobileStatus.textContent = statusMessage + ' \u00b7 (785) 581-5524';
+
+        // Highlight today's row in hours table
+        const rows = document.querySelectorAll('#hours-table tr[data-day]');
+        rows.forEach(function (row) {
+          if (row.getAttribute('data-day') === chicago.weekday) {
+            row.classList.add('is-today');
+          } else {
+            row.classList.remove('is-today');
+          }
+        });
+      }
+
+      updateOpenStatus();
+      setInterval(updateOpenStatus, 60000);
+
+      // 2. Interactive Quick Estimate Selector
+      const serviceChips = document.querySelectorAll('#service-chips .service-chip');
+      const timingButtons = document.querySelectorAll('#timing-group .timing-btn');
+      const noteInput = document.getElementById('estimate-note');
+      const summaryServicesEl = document.getElementById('summary-services');
+      const summaryTimingEl = document.getElementById('summary-timing');
+      const summaryNoteEl = document.getElementById('summary-note');
+      const mailtoBtn = document.getElementById('mailto-estimate-btn');
+      const copyBtn = document.getElementById('copy-summary-btn');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      let selectedServices = ['Brake Inspection'];
+      let selectedTiming = 'This Week';
+
+      function updateEstimateSummary() {
+        const servicesText = selectedServices.length > 0
+          ? selectedServices.join(', ')
+          : 'General inspection / not specified';
+        const noteText = noteInput.value.trim();
+        const displayNote = noteText || 'None added yet';
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = displayNote;
+
+        const emailSubject = 'Service Estimate Request - FRED AUTO REPAIR';
+        const emailBody =
+          'Hello FRED AUTO REPAIR,\n\n' +
+          'I would like to ask about an estimate/appointment:\n' +
+          '- Services: ' + servicesText + '\n' +
+          '- Preferred Timing: ' + selectedTiming + '\n' +
+          '- Vehicle / Note: ' + (noteText || 'N/A') + '\n\n' +
+          'Thank you!';
+
+        mailtoBtn.href =
+          'mailto:snadella@microsoft.com?subject=' +
+          encodeURIComponent(emailSubject) +
+          '&body=' +
+          encodeURIComponent(emailBody);
+      }
+
+      serviceChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const serviceName = chip.getAttribute('data-service');
+          const currentlyPressed = chip.getAttribute('aria-pressed') === 'true';
+          const nextPressed = !currentlyPressed;
+          chip.setAttribute('aria-pressed', String(nextPressed));
+          const checkBox = chip.querySelector('.chip-check');
+          if (checkBox) checkBox.innerHTML = nextPressed ? '&#10003;' : '';
+
+          if (nextPressed) {
+            if (!selectedServices.includes(serviceName)) {
+              selectedServices.push(serviceName);
+            }
+          } else {
+            selectedServices = selectedServices.filter(function (s) { return s !== serviceName; });
+          }
+          updateEstimateSummary();
+        });
+      });
+
+      timingButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          timingButtons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+          btn.setAttribute('aria-pressed', 'true');
+          selectedTiming = btn.getAttribute('data-timing');
+          updateEstimateSummary();
+        });
+      });
+
+      noteInput.addEventListener('input', updateEstimateSummary);
+
+      copyBtn.addEventListener('click', function () {
+        const servicesText = selectedServices.length > 0
+          ? selectedServices.join(', ')
+          : 'General inspection';
+        const noteText = noteInput.value.trim() || 'None';
+        const textToCopy =
+          'FRED AUTO REPAIR - Service Summary\n' +
+          'Services: ' + servicesText + '\n' +
+          'Timing: ' + selectedTiming + '\n' +
+          'Note: ' + noteText + '\n' +
+          'Shop Phone: (785) 581-5524';
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            copyFeedback.textContent = 'Summary copied to clipboard.';
+            setTimeout(function () { copyFeedback.textContent = ''; }, 3000);
+          }).catch(function () {
+            copyFeedback.textContent = 'Could not copy automatically.';
+          });
+        } else {
+          const temp = document.createElement('textarea');
+          temp.value = textToCopy;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand('copy');
+            copyFeedback.textContent = 'Summary copied to clipboard.';
+            setTimeout(function () { copyFeedback.textContent = ''; }, 3000);
+          } catch (e) {
+            copyFeedback.textContent = 'Could not copy automatically.';
+          }
+          document.body.removeChild(temp);
+        }
+      });
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      const faqTriggers = document.querySelectorAll('#faq-list .faq-trigger');
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const expanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panelId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(panelId);
+          const icon = trigger.querySelector('.faq-icon');
+
+          trigger.setAttribute('aria-expanded', String(!expanded));
+          if (panel) panel.hidden = expanded;
+          if (icon) icon.innerHTML = expanded ? '+' : '&minus;';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```

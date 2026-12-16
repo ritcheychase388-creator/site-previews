@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lentz Plumbing Company | Plumber in Topeka, KS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --accent-ink: #ffffff;
+      --hero-bg: #0f172a;
+      --border: #e2e8f0;
+      --radius: 12px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Editorial Header */
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--hero-bg);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .header-phone:hover {
+      background: var(--accent-dark);
+    }
+
+    /* Full-Bleed Hero with Dark Navy Gradient Overlay & Inline Architectural SVG */
+    .hero {
+      position: relative;
+      background: var(--hero-bg);
+      color: #ffffff;
+      overflow: hidden;
+      padding: 72px 0 80px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-bg-layer {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(2, 132, 199, 0.28) 0%, transparent 52%),
+        radial-gradient(circle at 82% 75%, rgba(14, 165, 233, 0.18) 0%, transparent 48%),
+        linear-gradient(160deg, #0b1324 0%, #0f172a 55%, #17253e 100%);
+      z-index: 0;
+    }
+
+    .hero-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.14;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .badge-stars {
+      color: #fbbf24;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      color: #ffffff;
+      font-size: clamp(2.1rem, 5vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 2.2vw, 1.2rem);
+      color: #cbd5e1;
+      max-width: 620px;
+      margin: 0 auto 30px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      transition: background 0.15s ease;
+    }
+
+    .btn-secondary-hero:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-meta-bar {
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .status-pill.is-open {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .status-pill.is-closed {
+      background: rgba(248, 113, 113, 0.16);
+      color: #fca5a5;
+      border: 1px solid rgba(248, 113, 113, 0.35);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    /* Section Base */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    /* Section 1: Trust Snapshot & Customer Reviews */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .trust-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .trust-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .trust-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .review-stars {
+      color: #d97706;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+
+    .review-time {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .review-quote {
+      font-size: 0.96rem;
+      color: var(--ink);
+      line-height: 1.65;
+      margin: 0 0 18px;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    .author-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      color: var(--accent-dark);
+      display: grid;
+      place-items: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    /* Section 2: Interactive Quick Estimate Widget */
+    .estimate-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .estimate-layout {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .estimate-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .field-group {
+      margin-bottom: 24px;
+    }
+
+    .field-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip.active {
+      background: #e0f2fe;
+      border-color: var(--accent);
+      color: #075985;
+      font-weight: 700;
+    }
+
+    .chip-check {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      border: 1.5px solid var(--muted);
+      display: grid;
+      place-items: center;
+      font-size: 0.72rem;
+      line-height: 1;
+    }
+
+    .service-chip.active .chip-check {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .timing-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .timing-btn {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 86px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--ink);
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .summary-card {
+      background: var(--hero-bg);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-card h3 {
+      color: #ffffff;
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .summary-sub {
+      color: #cbd5e1;
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+    }
+
+    .summary-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+
+    .summary-row {
+      margin-bottom: 10px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-label {
+      color: #94a3b8;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      display: block;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-block {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      transition: background 0.15s ease;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: #6ee7b7;
+      text-align: center;
+      min-height: 18px;
+      margin-top: 6px;
+    }
+
+    /* Section 3: Hours & Embedded Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.25fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .hours-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hours-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .status-badge-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .status-badge-light.is-open {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .status-badge-light.is-closed {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .hours-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-list li.today-row {
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+
+    .address-block {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .address-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .address-text {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .directions-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .directions-link:hover {
+      text-decoration: underline;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      min-height: 360px;
+      display: flex;
+    }
+
+    .map-card iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    /* Section 4: Craft & Service Highlights Strip (No <img> tags) + FAQ */
+    .highlights-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-bottom: 56px;
+    }
+
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .highlight-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #e0f2fe;
+      color: var(--accent-dark);
+      display: grid;
+      place-items: center;
+    }
+
+    .highlight-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .highlight-card p {
+      font-size: 0.87rem;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 820px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 20px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 22px 20px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .faq-item.open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--hero-bg);
+      color: #cbd5e1;
+      padding: 40px 0 56px;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      color: #ffffff;
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (min-width: 860px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .trust-strip,
+      .reviews-grid,
+      .estimate-layout,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .highlights-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 74px;
+      }
+
+      .header-phone {
+        display: none;
+      }
+
+      .hero {
+        padding: 52px 0 56px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-actions a {
+        width: 100%;
+      }
+
+      .timing-options {
+        grid-template-columns: 1fr;
+      }
+
+      .highlights-strip {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 46px 0;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 60;
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 10px 14px;
+        gap: 10px;
+        box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.1);
+      }
+
+      .mobile-call-btn {
+        flex: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-weight: 700;
+        font-size: 0.96rem;
+        padding: 12px 16px;
+        border-radius: 10px;
+      }
+
+      .mobile-dir-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        color: var(--ink);
+        font-weight: 700;
+        font-size: 0.9rem;
+        padding: 12px 14px;
+        border-radius: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Lentz Plumbing Company</span>
+          <span class="brand-sub">Topeka, KS &bull; Plumber</span>
+        </span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Primary Navigation">
+        <div class="nav-links">
+          <a href="#reviews">Reviews</a>
+          <a href="#estimate">Quick Estimate</a>
+          <a href="#hours-map">Hours &amp; Map</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <a href="tel:7853574124" class="header-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          (785) 357-4124
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg-layer" aria-hidden="true"></div>
+    <svg class="hero-pattern" width="100%" height="100%" aria-hidden="true">
+      <defs>
+        <pattern id="grid-lines" width="64" height="64" patternUnits="userSpaceOnUse">
+          <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#94a3b8" stroke-width="0.7" />
+          <circle cx="0" cy="0" r="2" fill="#38bdf8" />
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#grid-lines)" />
+    </svg>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span>3.6 Rating from 15 Google Reviews &bull; Topeka, KS</span>
+      </div>
+
+      <h1>Straightforward Plumbing Work in Topeka, Kansas</h1>
+      <p class="hero-lead">
+        Lentz Plumbing Company serves homeowners and properties from our shop at 605 SW Lindenwood Ave in Topeka. Honest quotes, clear scheduling, and dependable repairs for older and newer homes alike.
+      </p>
+
+      <div class="hero-actions">
+        <a href="tel:7853574124" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call (785) 357-4124
+        </a>
+        <a href="https://maps.google.com/?cid=8031060538954047961&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn-secondary-hero">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Get Directions
+        </a>
+      </div>
+
+      <div class="hero-meta-bar">
+        <div class="hero-meta-item">
+          <span id="hero-status-pill" class="status-pill is-closed">
+            <span class="status-dot"></span>
+            <span id="hero-status-text">Checking hours...</span>
+          </span>
+        </div>
+        <div class="hero-meta-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+          Mon&ndash;Fri: 8:00 AM &ndash; 5:00 PM
+        </div>
+        <div class="hero-meta-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          605 SW Lindenwood Ave, Topeka, KS 66606
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Snapshot & Customer Reviews -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Local Track Record</div>
+        <h2 class="section-title">What Topeka Neighbors Say</h2>
+        <p class="section-desc">Verified customer feedback from Google reviews highlighting fair estimates, punctuality, and repairs on older Topeka homes.</p>
+      </div>
+
+      <div class="trust-strip">
+        <div class="trust-card">
+          <div class="trust-label">Google Rating</div>
+          <div class="trust-value">3.6 / 5.0</div>
+          <div class="trust-sub">Based on 15 Google reviews</div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-label">Shop Location</div>
+          <div class="trust-value">SW Lindenwood Ave</div>
+          <div class="trust-sub">Topeka, KS 66606</div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-label">Business Hours</div>
+          <div class="trust-value">Mon &ndash; Fri, 8 to 5</div>
+          <div class="trust-sub">Closed Saturday &amp; Sunday</div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-time">a year ago</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;Had a leaking roof vent, they came out the day I called, gave a quote I was more than happy with. Scheduled the work, arrived when they said they would. I'm satisfied with the quality of the work, and even when there was an unexpected complication (our house was built in the 40's, the pipes are old), They came back out to our rescue. I would call them again and won't hesitate to suggest them.&rdquo;
+            </p>
+          </div>
+          <div class="review-author">
+            <span class="author-avatar" aria-hidden="true">PS</span>
+            <span>Pierre Sandoval</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-time">2 years ago</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;Bob is very good at what he does. He replaced a toilet that some other company had broken. He was right on the amount he had quoted the day before, so no big surprises there. He will be the one I call from now on, and I will highly recommend him to anyone.&rdquo;
+            </p>
+          </div>
+          <div class="review-author">
+            <span class="author-avatar" aria-hidden="true">DS</span>
+            <span>Denise Stevens</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-time">5 years ago</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;They gave me a fair estimate and time line. They were kind and professional on the phone. Bob came over and did a great job. He replaced my main from the house to the city connection. They were friendly, tighty, and professional. I will definitely use them again and I highly recommend them.&rdquo;
+            </p>
+          </div>
+          <div class="review-author">
+            <span class="author-avatar" aria-hidden="true">JJ</span>
+            <span>jason &ldquo;Jay&rdquo;</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quick Estimate Widget -->
+  <section id="estimate" class="estimate-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Quick Estimate Request</div>
+        <h2 class="section-title">Tell Us What Needs Attention</h2>
+        <p class="section-desc">Select the plumbing work you need and your preferred timing to prepare a clean summary you can call in, email, or copy.</p>
+      </div>
+
+      <div class="estimate-layout">
+        <div class="estimate-panel">
+          <div class="field-group">
+            <span class="field-label">1. Select one or more services</span>
+            <div class="service-chips" id="service-chips">
+              <button type="button" class="service-chip active" data-service="Drain Cleaning" aria-pressed="true">
+                <span class="chip-check" aria-hidden="true">&#10003;</span>
+                Drain Cleaning
+              </button>
+              <button type="button" class="service-chip" data-service="Water Heater Repair" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Water Heater Repair
+              </button>
+              <button type="button" class="service-chip" data-service="Leak Detection" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Leak Detection
+              </button>
+              <button type="button" class="service-chip" data-service="Pipe & Faucet Repair" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Pipe &amp; Faucet Repair
+              </button>
+              <button type="button" class="service-chip" data-service="Sewer Line Inspection" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Sewer Line Inspection
+              </button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">2. When do you need service?</span>
+            <div class="timing-options" id="timing-options">
+              <button type="button" class="timing-btn active" data-timing="Today">Today</button>
+              <button type="button" class="timing-btn" data-timing="This Week">This Week</button>
+              <button type="button" class="timing-btn" data-timing="Flexible">Flexible</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="estimate-note" class="field-label">3. Brief note (location in home, age of pipes, or symptoms)</label>
+            <textarea id="estimate-note" class="note-input" placeholder="Example: Slow basement floor drain, or dripping shutoff valve under kitchen sink."></textarea>
+          </div>
+        </div>
+
+        <aside class="summary-card" aria-live="polite">
+          <h3>Your Service Summary</h3>
+          <p class="summary-sub">Ready to share with Lentz Plumbing Company</p>
+
+          <div class="summary-box">
+            <div class="summary-row">
+              <span class="summary-label">Selected Services</span>
+              <span id="summary-services">Drain Cleaning</span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-label">Preferred Timing</span>
+              <span id="summary-timing">Today</span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-label">Notes</span>
+              <span id="summary-note">No extra notes added yet.</span>
+            </div>
+          </div>
+
+          <div class="summary-actions">
+            <a href="tel:7853574124" class="btn-primary btn-block">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call (785) 357-4124
+            </a>
+            <a id="summary-mailto" href="mailto:snadella@microsoft.com" class="btn-outline-light">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+              Email Estimate Request
+            </a>
+            <button type="button" id="copy-summary-btn" class="btn-outline-light">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              Copy Summary to Clipboard
+            </button>
+          </div>
+          <div id="copy-feedback" class="copy-feedback" role="status"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Embedded Map -->
+  <section id="hours-map">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Hours &amp; Location</div>
+        <h2 class="section-title">Visit or Call Our Topeka Shop</h2>
+        <p class="section-desc">Live local Central Time status and weekly weekday schedule for Lentz Plumbing Company.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="hours-card">
+          <div>
+            <div class="hours-header">
+              <h3>Weekly Hours</h3>
+              <span id="card-status-badge" class="status-badge-light is-closed">
+                <span class="status-dot"></span>
+                <span id="card-status-text">Checking...</span>
+              </span>
+            </div>
+
+            <ul class="hours-list" id="hours-list">
+              <li data-day="1"><span>Monday</span><span>8:00 AM &ndash; 5:00 PM</span></li>
+              <li data-day="2"><span>Tuesday</span><span>8:00 AM &ndash; 5:00 PM</span></li>
+              <li data-day="3"><span>Wednesday</span><span>8:00 AM &ndash; 5:00 PM</span></li>
+              <li data-day="4"><span>Thursday</span><span>8:00 AM &ndash; 5:00 PM</span></li>
+              <li data-day="5"><span>Friday</span><span>8:00 AM &ndash; 5:00 PM</span></li>
+              <li data-day="6"><span>Saturday</span><span>Closed</span></li>
+              <li data-day="0"><span>Sunday</span><span>Closed</span></li>
+            </ul>
+          </div>
+
+          <div class="address-block">
+            <div class="address-title">Street Address</div>
+            <div class="address-text">605 SW Lindenwood Ave, Topeka, KS 66606, USA</div>
+            <a href="https://maps.google.com/?cid=8031060538954047961&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="directions-link">
+              Open in Google Maps
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            src="https://maps.google.com/maps?q=605+SW+Lindenwood+Ave%2C+Topeka%2C+KS+66606%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            title="Business Location Map"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Highlights Strip (CSS Cards + Inline SVGs) & FAQ -->
+  <section id="faq" style="background: var(--surface); border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Core Plumbing Services</div>
+        <h2 class="section-title">Practical Help for Common Plumbing Issues</h2>
+        <p class="section-desc">Focused residential and light property repairs across Topeka.</p>
+      </div>
+
+      <div class="highlights-strip">
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+            </svg>
+          </div>
+          <h3>Drain Cleaning</h3>
+          <p>Clearing slow kitchen, bath, and floor drains before backups occur.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+            </svg>
+          </div>
+          <h3>Water Heater Repair</h3>
+          <p>Troubleshooting pilot lights, thermostats, leaks, and inconsistent hot water.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <h3>Leak Detection</h3>
+          <p>Locating hidden drips around roof vents, supply lines, and basement piping.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <h3>Pipe &amp; Faucet Repair</h3>
+          <p>Fixing toilets, faucets, shutoff valves, and aging residential pipes.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>Sewer Line Inspection</h3>
+          <p>Checking main lines from the house out to the city connection.</p>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div class="section-kicker">Common Questions</div>
+        <h2 class="section-title">Plumbing FAQ for Topeka Homeowners</h2>
+      </div>
+
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-trigger" aria-expanded="true">
+            <span>Do you work on older Topeka homes with cast-iron or galvanized pipes?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            Yes. Many neighborhoods around Topeka have homes built in the 1940s and mid-century decades. As noted by local reviewers, we handle repairs and unexpected pipe complications in older houses carefully and clearly explain your options before proceeding.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>How do quotes and scheduling work when I call?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            Call us at (785) 357-4124 during weekday hours (Monday through Friday, 8:00 AM to 5:00 PM). We will discuss the issue, set a time to look at the job, give you a clear quote before work begins, and stick to the agreed schedule.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Can you replace a main water or sewer line from the house to the city connection?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            Yes. Along with everyday fixture, toilet, faucet, and water heater repairs, we also inspect and replace main lines connecting your home to the city service.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>What should I do before a plumber arrives for a leak?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            If water is actively dripping or pooling, turn off the local shutoff valve behind the fixture or your home's main water shutoff valve, clear items out from under the sink or around the water heater, and give us a call with what you see.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Lentz Plumbing Company</div>
+        <div>605 SW Lindenwood Ave, Topeka, KS 66606, USA &bull; <a href="tel:7853574124" style="text-decoration: underline;">(785) 357-4124</a></div>
+      </div>
+      <div>
+        Monday &ndash; Friday: 8:00 AM &ndash; 5:00 PM &bull; Saturday &amp; Sunday: Closed
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick Contact Actions">
+    <a href="tel:7853574124" class="mobile-call-btn">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Call (785) 357-4124
+    </a>
+    <a href="https://maps.google.com/?cid=8031060538954047961&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="mobile-dir-btn">
+      Directions
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed status in America/Chicago timezone
+      const weekdayDescriptions = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      const dayIndexMap = {
+        Sunday: 0,
+        Monday: 1,
+        Tuesday: 2,
+        Wednesday: 3,
+        Thursday: 4,
+        Friday: 5,
+        Saturday: 6
+      };
+
+      function toMinutes(timeStr) {
+        const cleaned = timeStr.replace(/\u202f|\u00a0/g, " ").trim();
+        const match = cleaned.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        let hour = parseInt(match[1], 10);
+        const minute = parseInt(match[2], 10);
+        const period = match[3].toUpperCase();
+        if (period === "PM" && hour !== 12) hour += 12;
+        if (period === "AM" && hour === 12) hour = 0;
+        return hour * 60 + minute;
+      }
+
+      function evaluateChicagoStatus() {
+        const now = new Date();
+        const parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "numeric",
+          hour12: false
+        }).formatToParts(now);
+
+        let weekdayName = "";
+        let hourNum = 0;
+        let minuteNum = 0;
+        for (const p of parts) {
+          if (p.type === "weekday") weekdayName = p.value;
+          if (p.type === "hour") hourNum = parseInt(p.value, 10) % 24;
+          if (p.type === "minute") minuteNum = parseInt(p.value, 10);
+        }
+
+        const currentMinutes = hourNum * 60 + minuteNum;
+        const todayLine = weekdayDescriptions.find((line) => line.startsWith(weekdayName + ":")) || "";
+        const schedulePart = todayLine.split(/:\s*/).slice(1).join(":").trim();
+
+        let isOpen = false;
+        let statusLabel = "Closed Now";
+
+        if (/open 24 hours/i.test(schedulePart)) {
+          isOpen = true;
+          statusLabel = "Open 24 Hours";
+        } else if (/closed/i.test(schedulePart) || !schedulePart) {
+          isOpen = false;
+          statusLabel = "Closed Today";
+        } else {
+          const ranges = schedulePart.split(",");
+          for (const range of ranges) {
+            const pieces = range.split(/\u2013|-/).map((s) => s.trim());
+            if (pieces.length === 2) {
+              const startMin = toMinutes(pieces[0]);
+              const endMin = toMinutes(pieces[1]);
+              if (startMin !== null && endMin !== null) {
+                const fits = endMin >= startMin
+                  ? currentMinutes >= startMin && currentMinutes < endMin
+                  : currentMinutes >= startMin || currentMinutes < endMin;
+                if (fits) {
+                  isOpen = true;
+                  statusLabel = "Open Now \u2022 Closes " + pieces[1].replace(/\u202f/g, " ");
+                  break;
+                } else if (currentMinutes < startMin) {
+                  statusLabel = "Closed \u2022 Opens " + pieces[0].replace(/\u202f/g, " ");
+                } else {
+                  statusLabel = "Closed Now";
+                }
+              }
+            }
+          }
+        }
+
+        const heroPill = document.getElementById("hero-status-pill");
+        const heroText = document.getElementById("hero-status-text");
+        const cardBadge = document.getElementById("card-status-badge");
+        const cardText = document.getElementById("card-status-text");
+
+        if (heroPill && heroText) {
+          heroPill.classList.toggle("is-open", isOpen);
+          heroPill.classList.toggle("is-closed", !isOpen);
+          heroText.textContent = statusLabel;
+        }
+        if (cardBadge && cardText) {
+          cardBadge.classList.toggle("is-open", isOpen);
+          cardBadge.classList.toggle("is-closed", !isOpen);
+          cardText.textContent = isOpen ? "Open Now (CT)" : "Closed (CT)";
+        }
+
+        const todayIdx = dayIndexMap[weekdayName];
+        const rows = document.querySelectorAll("#hours-list li");
+        rows.forEach((row) => {
+          const rowDay = parseInt(row.getAttribute("data-day"), 10);
+          row.classList.toggle("today-row", rowDay === todayIdx);
+        });
+      }
+
+      evaluateChicagoStatus();
+      setInterval(evaluateChicagoStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector Widget
+      const selectedServices = new Set(["Drain Cleaning"]);
+      let selectedTiming = "Today";
+
+      const chipsContainer = document.getElementById("service-chips");
+      const timingContainer = document.getElementById("timing-options");
+      const noteInput = document.getElementById("estimate-note");
+      const summaryServicesEl = document.getElementById("summary-services");
+      const summaryTimingEl = document.getElementById("summary-timing");
+      const summaryNoteEl = document.getElementById("summary-note");
+      const summaryMailto = document.getElementById("summary-mailto");
+      const copyBtn = document.getElementById("copy-summary-btn");
+      const copyFeedback = document.getElementById("copy-feedback");
+
+      function updateSummary() {
+        const servicesText = selectedServices.size > 0
+          ? Array.from(selectedServices).join(", ")
+          : "General Plumbing Inquiry";
+        const noteText = noteInput.value.trim() || "No extra notes added yet.";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteText;
+
+        const subject = encodeURIComponent("Plumbing Estimate Request - " + servicesText);
+        const bodyLines = [
+          "Hello Lentz Plumbing Company,",
+          "",
+          "I would like to request an estimate:",
+          "- Services: " + servicesText,
+          "- Timing: " + selectedTiming,
+          "- Notes: " + (noteInput.value.trim() || "N/A"),
+          "",
+          "Thank you!"
+        ].join("\n");
+        summaryMailto.href = "mailto:snadella@microsoft.com?subject=" + subject + "&body=" + encodeURIComponent(bodyLines);
+      }
+
+      chipsContainer.addEventListener("click", function (e) {
+        const btn = e.target.closest(".service-chip");
+        if (!btn) return;
+        const service = btn.getAttribute("data-service");
+        const check = btn.querySelector(".chip-check");
+
+        if (selectedServices.has(service)) {
+          selectedServices.delete(service);
+          btn.classList.remove("active");
+          btn.setAttribute("aria-pressed", "false");
+          if (check) check.textContent = "";
+        } else {
+          selectedServices.add(service);
+          btn.classList.add("active");
+          btn.setAttribute("aria-pressed", "true");
+          if (check) check.textContent = "\u2713";
+        }
+        updateSummary();
+      });
+
+      timingContainer.addEventListener("click", function (e) {
+        const btn = e.target.closest(".timing-btn");
+        if (!btn) return;
+        selectedTiming = btn.getAttribute("data-timing");
+        timingContainer.querySelectorAll(".timing-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        updateSummary();
+      });
+
+      noteInput.addEventListener("input", updateSummary);
+
+      copyBtn.addEventListener("click", function () {
+        const servicesText = selectedServices.size > 0
+          ? Array.from(selectedServices).join(", ")
+          : "General Plumbing Inquiry";
+        const summaryText =
+          "Lentz Plumbing Company Estimate Summary\n" +
+          "Services: " + servicesText + "\n" +
+          "Timing: " + selectedTiming + "\n" +
+          "Notes: " + (noteInput.value.trim() || "None");
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summaryText).then(function () {
+            copyFeedback.textContent = "Summary copied to clipboard.";
+            setTimeout(() => { copyFeedback.textContent = ""; }, 3000);
+          }).catch(function () {
+            copyFeedback.textContent = "Select and copy the summary above.";
+          });
+        } else {
+          copyFeedback.textContent = "Clipboard unavailable in this browser.";
+        }
+      });
+
+      updateSummary();
+
+      // 3. FAQ Accordion
+      const faqList = document.getElementById("faq-list");
+      faqList.addEventListener("click", function (e) {
+        const trigger = e.target.closest(".faq-trigger");
+        if (!trigger) return;
+        const item = trigger.closest(".faq-item");
+        const isOpen = item.classList.contains("open");
+        item.classList.toggle("open", !isOpen);
+        trigger.setAttribute("aria-expanded", String(!isOpen));
+      });
+    })();
+  </script>
+</body>
+</html>
+```

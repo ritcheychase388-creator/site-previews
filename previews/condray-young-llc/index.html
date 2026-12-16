@@ -1,0 +1,1872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Condray &amp; Young LLC | Landscaping &amp; Lawn Care in Topeka, KS</title>
+  <meta name="description" content="Condray & Young LLC provides lawn maintenance, seeding, mulch & bed cleanup, retaining walls, seasonal yard cleanup, and irrigation services in Topeka, KS. Call (785) 286-1563.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcfbf7;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #15803d;
+      --accent-hover: #166534;
+      --accent-ink: #ffffff;
+      --hero-bg: #14532d;
+      --border: #e7e5e4;
+      --soft-sage: #f0f5f1;
+      --warm-tint: #f5f2eb;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);
+      --shadow-md: 0 10px 28px rgba(28, 25, 23, 0.08);
+      --shadow-lg: 0 18px 42px rgba(20, 83, 45, 0.16);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Utility & Header */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-emblem {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--hero-bg);
+      color: var(--accent-ink);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .brand-loc {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-nav a.nav-link {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a.nav-link:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--muted);
+      background: var(--warm-tint);
+    }
+
+    .btn-light {
+      background: var(--bg);
+      color: var(--hero-bg);
+    }
+
+    .btn-light:hover {
+      background: #ffffff;
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.38);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* Section 1: Asymmetric Overlapping Grid Hero */
+    .hero-section {
+      padding: 36px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      align-items: center;
+    }
+
+    .hero-panel {
+      background: var(--hero-bg);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 48px 88px 48px 48px;
+      position: relative;
+      z-index: 1;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #bbf7d0;
+      margin-bottom: 14px;
+    }
+
+    .hero-panel h1 {
+      color: #ffffff;
+      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: #e7f3eb;
+      margin: 0 0 24px;
+      max-width: 52ch;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      padding: 14px 0;
+      margin-bottom: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.95rem;
+      color: #f0fdf4;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-collage {
+      margin-left: -52px;
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 220px 175px;
+      gap: 14px;
+      padding: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .collage-card {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+      background: var(--warm-tint);
+    }
+
+    .collage-card.featured {
+      grid-column: 1 / -1;
+    }
+
+    .collage-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .collage-badge {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(28, 25, 23, 0.82);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Common Section Styling */
+    .section-block {
+      padding: 52px 0;
+    }
+
+    .section-block.tinted {
+      background: var(--warm-tint);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+      max-width: 680px;
+    }
+
+    .section-kicker {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Section 2: Live Hours & Neighborhood Coverage */
+    .hours-coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .status-pill.is-open {
+      background: #ecfdf3;
+      border-color: #bbf7d0;
+      color: #166534;
+    }
+
+    .status-pill.is-closed {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #991b1b;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .status-subtext {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: -8px 0 16px;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+      border-radius: 6px;
+    }
+
+    .hours-row:last-child {
+      border-bottom: none;
+    }
+
+    .hours-row.today {
+      background: var(--soft-sage);
+      font-weight: 700;
+      color: var(--hero-bg);
+    }
+
+    .hours-day {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .today-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .coverage-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 18px 0 22px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .coverage-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .check-icon {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-mini-box {
+      background: var(--soft-sage);
+      border: 1px solid #d7e6da;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.95rem;
+    }
+
+    .contact-mini-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .contact-mini-row a {
+      font-weight: 700;
+      color: var(--hero-bg);
+      text-decoration: none;
+    }
+
+    .contact-mini-row a:hover {
+      text-decoration: underline;
+    }
+
+    /* Section 3: Quick Estimate Builder */
+    .estimate-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .step-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--accent);
+      background: var(--soft-sage);
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background: var(--hero-bg);
+      color: #ffffff;
+      border-color: var(--hero-bg);
+    }
+
+    .timing-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .timing-btn {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .note-textarea {
+      width: 100%;
+      min-height: 92px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.96rem;
+      resize: vertical;
+    }
+
+    .note-textarea:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background: #ffffff;
+    }
+
+    .summary-card {
+      background: var(--hero-bg);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-card h3 {
+      color: #ffffff;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+
+    .summary-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 18px;
+      font-size: 0.95rem;
+      line-height: 1.55;
+      color: #f0fdf4;
+    }
+
+    .summary-row {
+      margin-bottom: 8px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-row strong {
+      color: #bbf7d0;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .copy-feedback {
+      font-size: 0.86rem;
+      color: #bbf7d0;
+      min-height: 1.2em;
+      text-align: center;
+      margin-top: 4px;
+    }
+
+    /* Section 4: Reviews & Photo Showcase */
+    .rating-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    .rating-score-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .rating-big {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1;
+    }
+
+    .stars-row {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      color: #d97706;
+      margin-bottom: 2px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .review-footer {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-time {
+      color: var(--muted);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-figure {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gallery-img-wrap {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--warm-tint);
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-figure:hover .gallery-img-wrap img {
+      transform: scale(1.03);
+    }
+
+    .gallery-caption {
+      padding: 12px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* Section 5: Embedded Map & FAQ */
+    .map-faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-frame-wrap {
+      width: 100%;
+      height: 330px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .map-card-body {
+      padding: 20px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 16px 18px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .faq-trigger:hover {
+      background: var(--bg);
+    }
+
+    .faq-chevron {
+      flex-shrink: 0;
+      color: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      padding: 0 18px 16px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: #e7e5e4;
+      padding: 40px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .footer-muted {
+      color: #a8a29e;
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.94rem;
+    }
+
+    .footer-links a {
+      color: #e7e5e4;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: #bbf7d0;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: #a8a29e;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .header-nav {
+        display: none;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .hero-panel {
+        padding: 36px 28px;
+      }
+
+      .hero-collage {
+        margin-left: 0;
+        grid-template-rows: 210px 155px;
+      }
+
+      .hours-coverage-grid,
+      .estimate-grid,
+      .map-faq-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 76px;
+      }
+
+      .header-actions .btn-secondary {
+        display: none;
+      }
+
+      .hero-section {
+        padding: 20px 0 36px;
+      }
+
+      .hero-panel {
+        padding: 28px 20px;
+      }
+
+      .hero-collage {
+        grid-template-rows: 190px 130px;
+        gap: 10px;
+        padding: 10px;
+      }
+
+      .section-block {
+        padding: 38px 0;
+      }
+
+      .card,
+      .summary-card {
+        padding: 20px;
+      }
+
+      .coverage-list {
+        grid-template-columns: 1fr;
+      }
+
+      .timing-group {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid,
+      .gallery-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 10px 14px;
+        gap: 10px;
+        box-shadow: 0 -4px 16px rgba(28, 25, 23, 0.1);
+      }
+
+      .mobile-call-bar .btn {
+        flex: 1;
+        padding: 12px 10px;
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">Condray &amp; Young LLC</span>
+          <span class="brand-loc">840 US-24, Topeka, KS</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="#hours">Hours &amp; Area</a>
+        <a class="nav-link" href="#estimate">Quick Estimate</a>
+        <a class="nav-link" href="#reviews">Reviews &amp; Work</a>
+        <a class="nav-link" href="#location-faq">Map &amp; FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#estimate" class="btn btn-secondary">Request Estimate</a>
+        <a href="tel:7852861563" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (785) 286-1563
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Asymmetric Overlapping Grid Hero -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-panel">
+            <div class="hero-eyebrow">
+              <span>Topeka, Kansas &middot; Landscaping &amp; Lawn Care</span>
+            </div>
+            <h1>Dependable Lawn, Landscape &amp; Irrigation Work in Topeka</h1>
+            <p class="hero-lead">
+              From routine lawn maintenance, seeding, and mulch beds to retaining walls, seasonal cleanups, and in-ground irrigation service, Condray &amp; Young LLC takes the time to look over your yard and walk you through clear options.
+            </p>
+
+            <div class="hero-meta-strip">
+              <div class="hero-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span><strong>4.5</strong> Rating (69 Google Reviews)</span>
+              </div>
+              <div class="hero-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>840 US-24, Topeka, KS 66608</span>
+              </div>
+              <div class="hero-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri 8:00 AM – 4:00 PM</span>
+              </div>
+            </div>
+
+            <div class="hero-cta-row">
+              <a href="tel:7852861563" class="btn btn-light">Call (785) 286-1563</a>
+              <a href="#estimate" class="btn btn-outline-light">Build a Quick Estimate</a>
+            </div>
+          </div>
+
+          <div class="hero-collage">
+            <div class="collage-card featured">
+              <img src="photo1.jpg" alt="Condray & Young LLC landscaping and turf care in Topeka">
+              <span class="collage-badge">Condray &amp; Young LLC &middot; Topeka, KS</span>
+            </div>
+            <div class="collage-card">
+              <img src="photo2.jpg" alt="Garden bed cleanup, mulching, and lawn maintenance work">
+            </div>
+            <div class="collage-card">
+              <img src="photo3.jpg" alt="Residential lawn seeding, pavers, and outdoor property work">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Live Hours & Neighborhood Coverage -->
+    <section id="hours" class="section-block tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Hours &amp; Local Dispatch</div>
+          <h2>Shop Hours &amp; Topeka Service Area</h2>
+          <p>Located right on US-24 in North Topeka. Check our live Central Time status before calling the office.</p>
+        </div>
+
+        <div class="hours-coverage-grid">
+          <div class="card">
+            <div class="card-top-row">
+              <h3>Business Hours</h3>
+              <div id="live-status-pill" class="status-pill" aria-live="polite">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="live-status-label">Checking hours...</span>
+              </div>
+            </div>
+            <p id="live-status-subtext" class="status-subtext">Central Time (America/Chicago)</p>
+            <ul id="hours-list" class="hours-list"></ul>
+          </div>
+
+          <div class="card">
+            <div class="card-top-row">
+              <h3>Topeka &amp; Shawnee County Coverage</h3>
+            </div>
+            <p style="margin: 0 0 10px; color: var(--muted);">
+              Our crews work across residential neighborhoods and commercial properties throughout Topeka and surrounding communities:
+            </p>
+            <ul class="coverage-list">
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                North Topeka &amp; US-24 Corridor
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                West Topeka &amp; Wanamaker
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Potwin &amp; Central Topeka
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Lake Shawnee &amp; South Topeka
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Silver Lake &amp; Rossville Area
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Tecumseh &amp; Grantville Area
+              </li>
+            </ul>
+
+            <div class="contact-mini-box">
+              <div class="contact-mini-row">
+                <strong>Phone:</strong>
+                <a href="tel:7852861563">(785) 286-1563</a>
+              </div>
+              <div class="contact-mini-row">
+                <strong>Email:</strong>
+                <a href="mailto:office@condrayandyoungllc.com">office@condrayandyoungllc.com</a>
+              </div>
+              <div class="contact-mini-row">
+                <strong>Shop Address:</strong>
+                <span>840 US-24, Topeka, KS 66608, USA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Quick Estimate Builder -->
+    <section id="estimate" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Quick Estimate Builder</div>
+          <h2>Select What Your Yard Needs</h2>
+          <p>Pick one or more services, choose your preferred timing, and send your request directly to our Topeka office by phone or email.</p>
+        </div>
+
+        <div class="estimate-grid">
+          <div class="card">
+            <span class="step-label">1. Choose Services (select one or more)</span>
+            <div id="service-chips" class="service-chips" role="group" aria-label="Landscaping Services">
+              <button type="button" class="chip-btn" data-service="Lawn Maintenance" aria-pressed="true">
+                <span>Lawn Maintenance</span>
+              </button>
+              <button type="button" class="chip-btn" data-service="Mulch & Bed Cleanup" aria-pressed="false">
+                <span>Mulch &amp; Bed Cleanup</span>
+              </button>
+              <button type="button" class="chip-btn" data-service="Sod & Seeding" aria-pressed="false">
+                <span>Sod &amp; Seeding</span>
+              </button>
+              <button type="button" class="chip-btn" data-service="Retaining Wall / Pavers" aria-pressed="false">
+                <span>Retaining Wall / Pavers</span>
+              </button>
+              <button type="button" class="chip-btn" data-service="Seasonal Yard Cleanup" aria-pressed="false">
+                <span>Seasonal Yard Cleanup</span>
+              </button>
+              <button type="button" class="chip-btn" data-service="Irrigation & Backflow Service" aria-pressed="false">
+                <span>Irrigation &amp; Backflow Service</span>
+              </button>
+            </div>
+
+            <span class="step-label">2. Preferred Timing</span>
+            <div id="timing-group" class="timing-group" role="group" aria-label="Preferred Timing">
+              <button type="button" class="timing-btn" data-timing="Today / ASAP" aria-pressed="false">Today / ASAP</button>
+              <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+              <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+            </div>
+
+            <label for="estimate-note" class="step-label">3. Property Address or Yard Notes (optional)</label>
+            <textarea id="estimate-note" class="note-textarea" placeholder="Example: Front and backyard lawn maintenance near Potwin, plus spring sprinkler check and mulch around front beds."></textarea>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Estimate Request</h3>
+            <div id="estimate-summary" class="summary-box">
+              <div class="summary-row"><strong>Services:</strong> <span id="sum-services">Lawn Maintenance</span></div>
+              <div class="summary-row"><strong>Timing:</strong> <span id="sum-timing">This Week</span></div>
+              <div class="summary-row"><strong>Notes:</strong> <span id="sum-note">No extra notes added.</span></div>
+            </div>
+
+            <div class="summary-actions">
+              <a id="estimate-call-btn" href="tel:7852861563" class="btn btn-light">
+                Call Office: (785) 286-1563
+              </a>
+              <a id="estimate-email-btn" href="mailto:office@condrayandyoungllc.com" class="btn btn-outline-light">
+                Email This Request
+              </a>
+              <button id="copy-summary-btn" type="button" class="btn btn-outline-light">
+                Copy Summary to Clipboard
+              </button>
+              <div id="copy-feedback" class="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Reviews & Photo Showcase -->
+    <section id="reviews" class="section-block tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Local Customer Reviews &amp; Gallery</div>
+          <h2>What Topeka Homeowners Say</h2>
+          <p>Verified feedback from local residential customers who rely on Condray &amp; Young LLC for lawn care, seeding, and irrigation maintenance.</p>
+        </div>
+
+        <div class="rating-summary-bar">
+          <div class="rating-score-wrap">
+            <span class="rating-big">4.5</span>
+            <div>
+              <div class="stars-row" aria-label="4.5 out of 5 stars">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" opacity="0.45" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div style="font-size: 0.94rem; color: var(--muted);">Based on <strong>69 Google reviews</strong> for Condray &amp; Young LLC</div>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com/?cid=9795041634100471295&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Read Reviews on Google Maps
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="stars-row" aria-label="5 out of 5 stars" style="margin-bottom: 10px;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-text">
+                "We contacted Condray &amp; Young over a year ago for services on our lawn. We use them for our irrigation system as well as seeding and lawn care services. They came to the residence and looked over the situation we had with our lawn care issues. They took the time to recommend different solutions to our issues and explain the whole process and procedures that would take place and gave us several options to choose from. They have great employees that are friendly and knowledgeable of what they are doing to make your lawn look the best it can look."
+              </p>
+            </div>
+            <div class="review-footer">
+              <span class="review-author">Doug Fehr</span>
+              <span class="review-time">8 months ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars-row" aria-label="5 out of 5 stars" style="margin-bottom: 10px;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-text">
+                "I recently changed my lawn irrigation service provider to Condray &amp; Young LLC due to my previous maintenance provider going out of business. Their service techs have been great to work with on a few issues I had with my system. They are very professional, knowledgeable, and have provided solutions to problems I'd been having with my in-ground system. Condray &amp; Young takes care of my spring start-up, fall winterizing, and annual backflow testing and have my irrigation system running better than ever."
+              </p>
+            </div>
+            <div class="review-footer">
+              <span class="review-author">Danny Hafenstine</span>
+              <span class="review-time">a year ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars-row" aria-label="5 out of 5 stars" style="margin-bottom: 10px;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-text">
+                "We have used Condray &amp; Young for a number of different things and they have always been timely, professional, and reasonably priced for the quality of work that they do."
+              </p>
+            </div>
+            <div class="review-footer">
+              <span class="review-author">Ryan Juhnke</span>
+              <span class="review-time">10 months ago</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-figure">
+            <div class="gallery-img-wrap">
+              <img src="photo1.jpg" alt="Lawn care and landscape work by Condray & Young LLC">
+            </div>
+            <figcaption class="gallery-caption">Lawn Care &amp; Turf Maintenance</figcaption>
+          </figure>
+          <figure class="gallery-figure">
+            <div class="gallery-img-wrap">
+              <img src="photo2.jpg" alt="Mulch and planting bed maintenance in Topeka, KS">
+            </div>
+            <figcaption class="gallery-caption">Mulch, Planting &amp; Bed Cleanup</figcaption>
+          </figure>
+          <figure class="gallery-figure">
+            <div class="gallery-img-wrap">
+              <img src="photo3.jpg" alt="Residential landscaping, pavers, and seasonal yard upkeep">
+            </div>
+            <figcaption class="gallery-caption">Landscape Upgrades &amp; Seasonal Care</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Embedded Map & FAQ -->
+    <section id="location-faq" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Location &amp; Common Questions</div>
+          <h2>Visit Our Topeka Location &amp; FAQ</h2>
+          <p>Find us at 840 US-24 in Topeka or review answers to common questions from local homeowners.</p>
+        </div>
+
+        <div class="map-faq-grid">
+          <div class="map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=840+US-24%2C+Topeka%2C+KS+66608%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                title="Business Location Map"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div class="map-card-body">
+              <div>
+                <div style="font-weight: 700; font-size: 1.02rem;">Condray &amp; Young LLC</div>
+                <div style="color: var(--muted); font-size: 0.94rem;">840 US-24, Topeka, KS 66608, USA</div>
+              </div>
+              <a href="https://maps.google.com/?cid=9795041634100471295&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Open in Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faq-accordion">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+                <span>How does an estimate visit work for landscaping or lawn issues?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-1" class="faq-panel">
+                Call (785) 286-1563 or email office@condrayandyoungllc.com with your address and what you want looked at. Our team visits the property, reviews the yard conditions in person, explains practical options, and walks through the recommended steps before work begins.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>When is the best time in Topeka for sod, seeding, and bed cleanup?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-2" class="faq-panel" hidden>
+                In Northeast Kansas, cool-season grass seeding performs best in late summer through early fall or during mild spring windows, while mulch refresh, bed cleanup, and retaining wall or paver projects can be scheduled throughout the growing season.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>Do you handle sprinkler start-ups, winterizing, and backflow testing?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-3" class="faq-panel" hidden>
+                Yes. In addition to lawn maintenance and landscape work, our technicians service residential in-ground irrigation systems—including spring start-ups, troubleshooting and repairs, annual backflow testing, and fall winterizing ahead of freezing Kansas temperatures.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+                <span>What days and hours can I reach your office?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-4" class="faq-panel" hidden>
+                Our office and crews operate Monday through Friday from 8:00 AM to 4:00 PM (closed Saturday and Sunday). You can call (785) 286-1563 during business hours or email office@condrayandyoungllc.com anytime.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Condray &amp; Young LLC</div>
+          <p class="footer-muted">
+            Landscaping, lawn care, hardscaping, seasonal cleanups, and irrigation maintenance serving Topeka, KS and nearby communities.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title" style="font-size: 1.05rem;">Contact</div>
+          <ul class="footer-links">
+            <li>840 US-24, Topeka, KS 66608, USA</li>
+            <li><a href="tel:7852861563">(785) 286-1563</a></li>
+            <li><a href="mailto:office@condrayandyoungllc.com">office@condrayandyoungllc.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title" style="font-size: 1.05rem;">Links</div>
+          <ul class="footer-links">
+            <li><a href="https://www.facebook.com/Condray-Young-Landscape-LLC-160670570624584/" target="_blank" rel="noopener noreferrer">Facebook Page</a></li>
+            <li><a href="https://maps.google.com/?cid=9795041634100471295&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps Profile</a></li>
+            <li><a href="#estimate">Quick Estimate Builder</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year"></span> Condray &amp; Young LLC. All rights reserved.</span>
+        <span>Mon–Fri 8:00 AM – 4:00 PM &middot; Topeka, Kansas</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick Contact Actions">
+    <a href="tel:7852861563" class="btn btn-primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call (785) 286-1563
+    </a>
+    <a href="#estimate" class="btn btn-secondary">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Set footer year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // 1. Live Open / Closed Hours Parser (America/Chicago)
+      const BUSINESS_HOURS = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function normalizeSpaces(str) {
+        return str.replace(/[\u2000-\u200B\u202F\u00A0]/g, ' ').replace(/\s+/g, ' ').trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        const clean = normalizeSpaces(timeStr).toUpperCase();
+        const match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const mins = parseInt(match[2], 10);
+        const period = match[3];
+        if (period === 'AM' && hours === 12) hours = 0;
+        if (period === 'PM' && hours !== 12) hours += 12;
+        return hours * 60 + mins;
+      }
+
+      function formatMinutes(totalMins) {
+        const h24 = Math.floor(totalMins / 60) % 24;
+        const m = totalMins % 60;
+        const period = h24 >= 12 ? 'PM' : 'AM';
+        let h12 = h24 % 12;
+        if (h12 === 0) h12 = 12;
+        return h12 + ':' + String(m).padStart(2, '0') + ' ' + period;
+      }
+
+      function parseHoursSchedule(lines) {
+        const dayOrder = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+        const map = {};
+        lines.forEach(function (line) {
+          const normalized = normalizeSpaces(line);
+          const colonIdx = normalized.indexOf(':');
+          if (colonIdx === -1) return;
+          const day = normalized.slice(0, colonIdx).trim();
+          const rest = normalized.slice(colonIdx + 1).trim();
+
+          if (/^open 24 hours$/i.test(rest)) {
+            map[day] = { day: day, label: 'Open 24 hours', is24: true, isClosed: false, ranges: [{ start: 0, end: 1440 }] };
+            return;
+          }
+          if (/^closed$/i.test(rest)) {
+            map[day] = { day: day, label: 'Closed', is24: false, isClosed: true, ranges: [] };
+            return;
+          }
+
+          const segments = rest.split(',').map(function (s) { return s.trim(); });
+          const ranges = [];
+          segments.forEach(function (seg) {
+            const parts = seg.split(/[\u2013\u2014-]/);
+            if (parts.length === 2) {
+              const start = parseTimeToMinutes(parts[0]);
+              const end = parseTimeToMinutes(parts[1]);
+              if (start !== null && end !== null) {
+                ranges.push({ start: start, end: end });
+              }
+            }
+          });
+          map[day] = {
+            day: day,
+            label: rest,
+            is24: false,
+            isClosed: ranges.length === 0,
+            ranges: ranges
+          };
+        });
+        return { map: map, dayOrder: dayOrder };
+      }
+
+      function getChicagoNow() {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/Chicago',
+          weekday: 'long',
+          hour: 'numeric',
+          minute: '2-digit',
+          hourCycle: 'h23'
+        });
+        const parts = formatter.formatToParts(now);
+        let weekday = 'Monday';
+        let hour = 0;
+        let minute = 0;
+        parts.forEach(function (p) {
+          if (p.type === 'weekday') weekday = p.value;
+          if (p.type === 'hour') hour = parseInt(p.value, 10);
+          if (p.type === 'minute') minute = parseInt(p.value, 10);
+        });
+        return {
+          weekday: weekday,
+          minutes: hour * 60 + minute,
+          formattedTime: formatMinutes(hour * 60 + minute)
+        };
+      }
+
+      function renderHoursWidget() {
+        const parsed = parseHoursSchedule(BUSINESS_HOURS);
+        const chicago = getChicagoNow();
+        const todaySchedule = parsed.map[chicago.weekday];
+        const statusPill = document.getElementById('live-status-pill');
+        const statusLabel = document.getElementById('live-status-label');
+        const statusSubtext = document.getElementById('live-status-subtext');
+        const hoursListEl = document.getElementById('hours-list');
+
+        let isOpenNow = false;
+        let activeRangeEnd = null;
+
+        if (todaySchedule && !todaySchedule.isClosed) {
+          if (todaySchedule.is24) {
+            isOpenNow = true;
+          } else {
+            for (let i = 0; i < todaySchedule.ranges.length; i++) {
+              const r = todaySchedule.ranges[i];
+              if (chicago.minutes >= r.start && chicago.minutes < r.end) {
+                isOpenNow = true;
+                activeRangeEnd = r.end;
+                break;
+              }
+            }
+          }
+        }
+
+        if (statusPill && statusLabel && statusSubtext) {
+          statusPill.classList.remove('is-open', 'is-closed');
+          if (isOpenNow) {
+            statusPill.classList.add('is-open');
+            statusLabel.textContent = 'Open Now';
+            statusSubtext.textContent = todaySchedule.is24
+              ? 'Open 24 hours · Topeka local time: ' + chicago.formattedTime
+              : 'Closes at ' + formatMinutes(activeRangeEnd) + ' · Topeka time: ' + chicago.formattedTime;
+          } else {
+            statusPill.classList.add('is-closed');
+            statusLabel.textContent = 'Closed Now';
+
+            // Find next opening time
+            let nextOpenText = 'Call or email to leave a message.';
+            if (todaySchedule && !todaySchedule.isClosed) {
+              for (let i = 0; i < todaySchedule.ranges.length; i++) {
+                if (chicago.minutes < todaySchedule.ranges[i].start) {
+                  nextOpenText = 'Opens today at ' + formatMinutes(todaySchedule.ranges[i].start) + ' · Topeka time: ' + chicago.formattedTime;
+                  break;
+                }
+              }
+            }
+            if (nextOpenText === 'Call or email to leave a message.') {
+              const startIdx = parsed.dayOrder.indexOf(chicago.weekday);
+              for (let offset = 1; offset <= 7; offset++) {
+                const candidateDay = parsed.dayOrder[(startIdx + offset) % 7];
+                const sched = parsed.map[candidateDay];
+                if (sched && !sched.isClosed && sched.ranges.length > 0) {
+                  const whenLabel = offset === 1 ? 'tomorrow' : candidateDay;
+                  nextOpenText = 'Opens ' + whenLabel + ' at ' + formatMinutes(sched.ranges[0].start) + ' · Topeka time: ' + chicago.formattedTime;
+                  break;
+                }
+              }
+            }
+            statusSubtext.textContent = nextOpenText;
+          }
+        }
+
+        if (hoursListEl) {
+          hoursListEl.innerHTML = '';
+          const displayOrder = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+          displayOrder.forEach(function (dayName) {
+            const info = parsed.map[dayName];
+            if (!info) return;
+            const li = document.createElement('li');
+            li.className = 'hours-row' + (dayName === chicago.weekday ? ' today' : '');
+
+            const daySpan = document.createElement('span');
+            daySpan.className = 'hours-day';
+            daySpan.textContent = dayName;
+
+            if (dayName === chicago.weekday) {
+              const badge = document.createElement('span');
+              badge.className = 'today-tag';
+              badge.textContent = 'Today';
+              daySpan.appendChild(badge);
+            }
+
+            const timeSpan = document.createElement('span');
+            timeSpan.textContent = info.label;
+
+            li.appendChild(daySpan);
+            li.appendChild(timeSpan);
+            hoursListEl.appendChild(li);
+          });
+        }
+      }
+
+      renderHoursWidget();
+      setInterval(renderHoursWidget, 60000);
+
+      // 2. Quick Estimate Builder
+      const chipContainer = document.getElementById('service-chips');
+      const timingContainer = document.getElementById('timing-group');
+      const noteInput = document.getElementById('estimate-note');
+      const sumServicesEl = document.getElementById('sum-services');
+      const sumTimingEl = document.getElementById('sum-timing');
+      const sumNoteEl = document.getElementById('sum-note');
+      const emailBtn = document.getElementById('estimate-email-btn');
+      const copyBtn = document.getElementById('copy-summary-btn');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      let selectedServices = ['Lawn Maintenance'];
+      let selectedTiming = 'This Week';
+
+      function buildSummaryText() {
+        const servicesText = selectedServices.length > 0 ? selectedServices.join(', ') : 'General Landscaping Inquiry';
+        const noteVal = noteInput ? noteInput.value.trim() : '';
+        return [
+          'Estimate Request for Condray & Young LLC',
+          'Services: ' + servicesText,
+          'Preferred Timing: ' + selectedTiming,
+          'Property / Notes: ' + (noteVal || 'No extra notes added.')
+        ].join('\n');
+      }
+
+      function updateEstimateSummary() {
+        const servicesText = selectedServices.length > 0 ? selectedServices.join(', ') : 'Select at least one service';
+        const noteVal = noteInput ? noteInput.value.trim() : '';
+
+        if (sumServicesEl) sumServicesEl.textContent = servicesText;
+        if (sumTimingEl) sumTimingEl.textContent = selectedTiming;
+        if (sumNoteEl) sumNoteEl.textContent = noteVal || 'No extra notes added.';
+
+        if (emailBtn) {
+          const subject = encodeURIComponent('Landscaping Estimate Request - ' + (selectedServices[0] || 'Topeka Property'));
+          const body = encodeURIComponent(
+            buildSummaryText() + '\n\nSent from the Condray & Young LLC website.'
+          );
+          emailBtn.setAttribute('href', 'mailto:office@condrayandyoungllc.com?subject=' + subject + '&body=' + body);
+        }
+      }
+
+      if (chipContainer) {
+        chipContainer.addEventListener('click', function (e) {
+          const btn = e.target.closest('.chip-btn');
+          if (!btn) return;
+          const service = btn.getAttribute('data-service');
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+
+          if (pressed) {
+            selectedServices = selectedServices.filter(function (item) { return item !== service; });
+            btn.setAttribute('aria-pressed', 'false');
+          } else {
+            if (selectedServices.indexOf(service) === -1) {
+              selectedServices.push(service);
+            }
+            btn.setAttribute('aria-pressed', 'true');
+          }
+          updateEstimateSummary();
+        });
+      }
+
+      if (timingContainer) {
+        timingContainer.addEventListener('click', function (e) {
+          const btn = e.target.closest('.timing-btn');
+          if (!btn) return;
+          const timing = btn.getAttribute('data-timing');
+          selectedTiming = timing;
+          const allBtns = timingContainer.querySelectorAll('.timing-btn');
+          allBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          updateEstimateSummary();
+        });
+      }
+
+      if (noteInput) {
+        noteInput.addEventListener('input', updateEstimateSummary);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          const text = buildSummaryText();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Estimate summary copied to clipboard.';
+              setTimeout(function () {
+                if (copyFeedback) copyFeedback.textContent = '';
+              }, 3000);
+            }).catch(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Copy unavailable — use Email or Call above.';
+            });
+          } else {
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+              document.execCommand('copy');
+              if (copyFeedback) copyFeedback.textContent = 'Estimate summary copied to clipboard.';
+            } catch (err) {
+              if (copyFeedback) copyFeedback.textContent = 'Copy unavailable — use Email or Call above.';
+            }
+            document.body.removeChild(temp);
+            setTimeout(function () {
+              if (copyFeedback) copyFeedback.textContent = '';
+            }, 3000);
+          }
+        });
+      }
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      const faqContainer = document.getElementById('faq-accordion');
+      if (faqContainer) {
+        faqContainer.addEventListener('click', function (e) {
+          const trigger = e.target.closest('.faq-trigger');
+          if (!trigger) return;
+          const expanded = trigger.getAttribute('aria-expanded') === 'true';
+          const targetId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(targetId);
+
+          // Close other open items
+          const allTriggers = faqContainer.querySelectorAll('.faq-trigger');
+          allTriggers.forEach(function (other) {
+            if (other !== trigger) {
+              other.setAttribute('aria-expanded', 'false');
+              const otherPanel = document.getElementById(other.getAttribute('aria-controls'));
+              if (otherPanel) otherPanel.hidden = true;
+            }
+          });
+
+          trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          if (panel) panel.hidden = expanded;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
