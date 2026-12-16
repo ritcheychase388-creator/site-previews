@@ -100,5 +100,17 @@
     "name": "Wellnitz Tree Care",
     "phone": "(785) 379-1302",
     "address": "2330 SE Lakewood Blvd, Topeka, KS 66605, USA"
+  },
+  {
+    "place_id": "ChIJGwOnIP4bv4cRIxK5CXSaHSc",
+    "name": "Wilson Tree care",
+    "phone": "(785) 925-9256",
+    "address": "2831 SE 61st St, Berryton, KS 66409, USA"
+  },
+  {
+    "place_id": "ChIJLeK_7xYFv4cRMl7TWCEN8OI",
+    "name": "Champion Tree Care",
+    "phone": "(785) 640-0610",
+    "address": "316 NE Gordon ST, Topeka, KS 66606, Topeka, KS 66608, USA"
   }
 ]

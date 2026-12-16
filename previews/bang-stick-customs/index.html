@@ -1,0 +1,1847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bang Stick Customs | Tree Service in Topeka, KS</title>
+  <meta name="description" content="Bang Stick Customs provides tree service in Topeka, KS at 1827 SW Hope St. Open 24 hours for tree trimming, removal, stump grinding, storm cleanup, and lot clearing. Call (785) 249-5032.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-ink: #ffffff;
+      --hero-bg: #0f172a;
+      --border: #e2e8f0;
+      --success-bg: #ecfdf5;
+      --success-ink: #065f46;
+      --success-border: #a7f3d0;
+      --warn-bg: #fef2f2;
+      --warn-ink: #991b1b;
+      --warn-border: #fecaca;
+      --radius: 14px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .site-header {
+      background: rgba(15, 23, 42, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #ffffff;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.4);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-loc {
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-nav a.nav-link {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #cbd5e1;
+      transition: color 0.18s ease;
+    }
+
+    .header-nav a.nav-link:hover {
+      color: #ffffff;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 10px;
+      transition: background 0.18s ease, transform 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 84px 0 92px;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-backdrop {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 25%, rgba(2, 132, 199, 0.28) 0%, transparent 52%),
+        radial-gradient(circle at 82% 70%, rgba(14, 165, 233, 0.18) 0%, transparent 48%),
+        linear-gradient(180deg, rgba(15, 23, 42, 0.86) 0%, rgba(15, 23, 42, 0.98) 100%);
+      pointer-events: none;
+    }
+
+    .hero-grid-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #f1f5f9;
+      margin-bottom: 24px;
+      backdrop-filter: blur(6px);
+    }
+
+    .trust-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      color: #fbbf24;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 5vw, 3.5rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.03rem, 2vw, 1.2rem);
+      color: #cbd5e1;
+      max-width: 640px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-meta-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px 20px;
+      margin-bottom: 32px;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      background: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      border: 1px solid rgba(110, 231, 183, 0.35);
+    }
+
+    .status-pill.is-closed {
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      border-color: rgba(252, 165, 165, 0.35);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 15px 26px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 8px 20px -4px rgba(2, 132, 199, 0.5);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 15px 24px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* Sections */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Trust Snapshot & Reviews */
+    .snapshot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .snapshot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .snapshot-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .snapshot-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .snapshot-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .review-stars {
+      display: inline-flex;
+      gap: 3px;
+      color: #f59e0b;
+    }
+
+    .review-date {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .review-quote {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .author-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .author-source {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Interactive Quick Estimate Widget */
+    .estimate-shell {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .estimate-form-card,
+    .estimate-summary-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .estimate-summary-card {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 90px;
+    }
+
+    .form-step {
+      margin-bottom: 24px;
+    }
+
+    .form-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-label {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 10px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.16s ease;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .timing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .timing-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 11px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.16s ease;
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background: #e0f2fe;
+      border-color: var(--accent);
+      color: #0369a1;
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 92px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid rgba(2, 132, 199, 0.25);
+      border-color: var(--accent);
+    }
+
+    .summary-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .summary-sub {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin: 0 0 20px;
+    }
+
+    .summary-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+
+    .summary-row {
+      margin-bottom: 10px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-key {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+      margin-bottom: 3px;
+    }
+
+    .summary-val {
+      color: #f8fafc;
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-block {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: transparent;
+      color: #ffffff;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: background 0.16s ease;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: #6ee7b7;
+      text-align: center;
+      min-height: 18px;
+      margin-top: 4px;
+    }
+
+    /* Hours & Embedded Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .hours-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hours-status-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--success-bg);
+      color: var(--success-ink);
+      border: 1px solid var(--success-border);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .hours-status-banner.is-closed {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border-color: var(--warn-border);
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+
+    .hours-item:last-child {
+      border-bottom: none;
+    }
+
+    .hours-item.is-today {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .contact-details {
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.94rem;
+    }
+
+    .contact-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    .contact-line a {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .contact-line a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      min-height: 380px;
+    }
+
+    .map-frame {
+      width: 100%;
+      flex: 1;
+      min-height: 340px;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 14px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .map-link {
+      color: var(--accent);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Visual CSS Service Strip (No <img> tags) */
+    .visual-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 52px;
+    }
+
+    .strip-card {
+      position: relative;
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      background: linear-gradient(155deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      border: 1px solid #334155;
+      overflow: hidden;
+      min-height: 168px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .strip-card::after {
+      content: "";
+      position: absolute;
+      width: 96px;
+      height: 96px;
+      right: -28px;
+      bottom: -28px;
+      border-radius: 50%;
+      background: rgba(2, 132, 199, 0.22);
+      pointer-events: none;
+    }
+
+    .strip-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(2, 132, 199, 0.24);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #7dd3fc;
+      margin-bottom: 14px;
+    }
+
+    .strip-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .strip-desc {
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      margin: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 20px 22px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-trigger:hover {
+      color: var(--accent);
+    }
+
+    .faq-chevron {
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+      color: var(--muted);
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+      color: var(--accent);
+    }
+
+    .faq-panel {
+      padding: 0 22px 20px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: #cbd5e1;
+      padding: 44px 0 36px;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    @media (max-width: 960px) {
+      .estimate-shell,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .estimate-summary-card {
+        position: static;
+      }
+
+      .visual-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 76px;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 58px 0 64px;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .snapshot-grid,
+      .reviews-grid,
+      .timing-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-actions .btn-primary,
+      .hero-actions .btn-secondary {
+        width: 100%;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        padding: 10px 14px;
+        background: rgba(15, 23, 42, 0.98);
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 -4px 18px rgba(15, 23, 42, 0.25);
+      }
+
+      .mobile-call-btn {
+        flex: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 700;
+        font-size: 0.96rem;
+        padding: 12px 16px;
+        border-radius: 10px;
+      }
+
+      .mobile-dir-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        background: rgba(255, 255, 255, 0.12);
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.9rem;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22v-7"/>
+            <path d="M9 22h6"/>
+            <path d="M17 15H7l2.5-4H8l4-7 4 7h-1.5l2.5 4z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Bang Stick Customs</span>
+          <span class="brand-loc">Topeka, KS &middot; Tree Service</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#estimate">Quick Estimate</a>
+        <a class="nav-link" href="#hours-map">Hours &amp; Map</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+      </nav>
+      <a class="header-cta" href="tel:7852495032">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        (785) 249-5032
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="trust-badge">
+          <span class="trust-stars" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </span>
+          <span>4.0 Rating &middot; 4 Google Reviews &middot; Topeka, KS</span>
+        </div>
+
+        <h1>Dependable Tree Service in Topeka, Kansas</h1>
+        <p class="hero-lead">
+          Bang Stick Customs handles tree trimming, full tree removal, stump grinding, storm cleanup, and lot clearing across Topeka—backed by 24-hour availability and hardworking local service.
+        </p>
+
+        <div class="hero-meta-row">
+          <span id="hero-status-pill" class="status-pill" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status-text">Checking hours...</span>
+          </span>
+          <span class="hero-meta-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            1827 SW Hope St, Topeka, KS 66604
+          </span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="tel:7852495032">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call (785) 249-5032
+          </a>
+          <a class="btn-secondary" href="https://maps.google.com/?cid=17053022611609944519&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+            </svg>
+            Get Directions
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Snapshot & Customer Reviews -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Local Reputation</span>
+          <h2>Straightforward Work Backed by Topeka Customers</h2>
+          <p>Real feedback from property owners who hired Brandon and the Bang Stick Customs crew for tree clearing and urgent yard safety repairs.</p>
+        </div>
+
+        <div class="snapshot-grid">
+          <div class="snapshot-card">
+            <div class="snapshot-label">Google Rating</div>
+            <div class="snapshot-value">4.0 / 5.0</div>
+            <div class="snapshot-sub">Based on 4 verified Google reviews</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-label">Operating Schedule</div>
+            <div class="snapshot-value">Open 24 Hours</div>
+            <div class="snapshot-sub">Monday through Sunday in Topeka, KS</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-label">Direct Local Line</div>
+            <div class="snapshot-value">(785) 249-5032</div>
+            <div class="snapshot-sub">1827 SW Hope St, Topeka, KS 66604</div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="review-date">8 months ago</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;I had them come out and clear about five trees and they did amazing! They even came out when it was raining. Thank you so much Bangstickcustoms.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">KC</span>
+              <div>
+                <div class="author-name">Kassandra Campbell</div>
+                <div class="author-source">Google Review</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="review-date">a year ago</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;Brandon is awesome!! Our privacy fence began to fall due to a few rotten posts and a missing panel which is hazardous with our 3 80 lbs pitbulls but Branden quickly visited us and inspected our fence and provided an estimate. He fit us in his schedule and the next day replaced our posts and panels!! We feel our furbabies are secure and no longer worry about an escape!! Brandon and crew are knowledgeable, polite, hardworking and at a great price!! Thank you!!!&rdquo;
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">TE</span>
+              <div>
+                <div class="author-name">T. Ess</div>
+                <div class="author-source">Google Review</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Widget -->
+    <section id="estimate" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Quick Estimate Builder</span>
+          <h2>Tell Us What Tree Work You Need</h2>
+          <p>Select one or more services, choose your preferred timing, and add a quick note. Your summary updates live so you can call or email right away.</p>
+        </div>
+
+        <div class="estimate-shell">
+          <div class="estimate-form-card">
+            <div class="form-step">
+              <span class="step-label">1. Select Tree Services</span>
+              <div class="service-chips" id="service-chips">
+                <button type="button" class="chip-btn" data-service="Tree Trimming &amp; Pruning" aria-pressed="true">Tree Trimming &amp; Pruning</button>
+                <button type="button" class="chip-btn" data-service="Tree Removal" aria-pressed="false">Tree Removal</button>
+                <button type="button" class="chip-btn" data-service="Stump Grinding" aria-pressed="false">Stump Grinding</button>
+                <button type="button" class="chip-btn" data-service="Storm Cleanup" aria-pressed="false">Storm Cleanup</button>
+                <button type="button" class="chip-btn" data-service="Lot Clearing" aria-pressed="false">Lot Clearing</button>
+              </div>
+            </div>
+
+            <div class="form-step">
+              <span class="step-label">2. Preferred Timing</span>
+              <div class="timing-grid" id="timing-options">
+                <button type="button" class="timing-btn" data-timing="Today (Urgent)" aria-pressed="false">Today (Urgent)</button>
+                <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+                <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="form-step">
+              <label class="step-label" for="estimate-note">3. Property &amp; Tree Details (Optional)</label>
+              <textarea id="estimate-note" class="note-input" placeholder="Example: 2 large limbs hanging over backyard fence near SW Topeka, easy alley access."></textarea>
+            </div>
+          </div>
+
+          <aside class="estimate-summary-card" aria-live="polite">
+            <h3 class="summary-title">Your Estimate Request</h3>
+            <p class="summary-sub">Ready to send to Bang Stick Customs in Topeka, KS.</p>
+
+            <div class="summary-box">
+              <div class="summary-row">
+                <span class="summary-key">Selected Services</span>
+                <span class="summary-val" id="summary-services">Tree Trimming &amp; Pruning</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Timing</span>
+                <span class="summary-val" id="summary-timing">This Week</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Notes</span>
+                <span class="summary-val" id="summary-note">No extra notes added yet.</span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a id="summary-call-link" class="btn-primary btn-block" href="tel:7852495032">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Call (785) 249-5032
+              </a>
+              <a id="summary-mail-link" class="btn-outline-light" href="mailto:snadella@microsoft.com">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                Email Request Details
+              </a>
+              <button type="button" id="copy-summary-btn" class="btn-outline-light">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                Copy Summary
+              </button>
+              <div id="copy-feedback" class="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Embedded Map -->
+    <section id="hours-map" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Hours &amp; Location</span>
+          <h2>Topeka Dispatch &amp; 24-Hour Availability</h2>
+          <p>Located at 1827 SW Hope St in Topeka, KS 66604. Live status is checked automatically in Central Time.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="hours-card">
+            <div>
+              <div id="hours-status-banner" class="hours-status-banner" aria-live="polite">
+                <span id="hours-status-label">Checking Topeka time...</span>
+                <span id="hours-chicago-clock"></span>
+              </div>
+
+              <ul class="hours-list" id="hours-list">
+                <!-- Rendered by JS from verified hours array -->
+              </ul>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-line">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>1827 SW Hope St, Topeka, KS 66604, USA</span>
+              </div>
+              <div class="contact-line">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <a href="tel:7852495032">(785) 249-5032</a>
+              </div>
+              <div class="contact-line">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <a href="mailto:snadella@microsoft.com">snadella@microsoft.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              src="https://maps.google.com/maps?q=1827+SW+Hope+St%2C+Topeka%2C+KS+66604%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Business Location Map">
+            </iframe>
+            <div class="map-footer">
+              <span>1827 SW Hope St, Topeka, KS 66604</span>
+              <a class="map-link" href="https://maps.google.com/?cid=17053022611609944519&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+                Open in Google Maps
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Service Strip & FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Services &amp; Answers</span>
+          <h2>Tree Care Coverage &amp; Common Questions</h2>
+          <p>Core tree services offered across Topeka neighborhoods, plus clear answers before you book an on-site look.</p>
+        </div>
+
+        <div class="visual-strip">
+          <div class="strip-card">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"/>
+                <circle cx="6" cy="18" r="3"/>
+                <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+                <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="strip-title">Tree Trimming &amp; Pruning</h3>
+              <p class="strip-desc">Clear limbs away from roofs, fences, and driveways.</p>
+            </div>
+          </div>
+
+          <div class="strip-card">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22v-7"/>
+                <path d="M9 22h6"/>
+                <path d="M17 15H7l2.5-4H8l4-7 4 7h-1.5l2.5 4z"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="strip-title">Tree Removal</h3>
+              <p class="strip-desc">Safe takedowns for dead, leaning, or unwanted trees.</p>
+            </div>
+          </div>
+
+          <div class="strip-card">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="strip-title">Stump Grinding</h3>
+              <p class="strip-desc">Take down leftover stumps so yards are easy to mow.</p>
+            </div>
+          </div>
+
+          <div class="strip-card">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 16.9A5 5 0 0 0 18 7h-1.26a8 8 0 1 0-11.62 9"/>
+                <polyline points="13 11 9 17 15 17 11 23"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="strip-title">Storm Cleanup</h3>
+              <p class="strip-desc">24-hour response for fallen branches and storm damage.</p>
+            </div>
+          </div>
+
+          <div class="strip-card">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 12h18"/>
+                <path d="M12 3v18"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="strip-title">Lot Clearing</h3>
+              <p class="strip-desc">Brush and multi-tree clearing to open up your property.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>Are you really available 24 hours a day in Topeka?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              Yes. Bang Stick Customs is listed as open 24 hours Monday through Sunday. If a storm drops a branch on a driveway, roof, or fence line in Topeka, call (785) 249-5032 anytime.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>How do estimates work for tree removal or trimming?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              Because tree size, limb reach, and yard access vary from lot to lot, Brandon inspects the trees or work area in person first and gives you a clear estimate before work begins. Use the Quick Estimate builder above or call directly to set up a visit.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>Do you work in bad weather or around backyard fences and pets?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              Local Topeka reviewers specifically note the crew showing up even in the rain to clear multiple trees, as well as handling urgent work next to privacy fences to keep yards secure for dogs. Let us know about gates, pets, or fence lines when you call.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>Can you clear multiple trees or grind stumps on the same visit?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              Yes. You can bundle tree removal, trimming, stump grinding, and lot clearing into a single estimate so we can plan the equipment and schedule for your property at once.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Bang Stick Customs</div>
+        <div>1827 SW Hope St, Topeka, KS 66604, USA &middot; Open 24 Hours</div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:7852495032">(785) 249-5032</a>
+        <a href="mailto:snadella@microsoft.com">snadella@microsoft.com</a>
+        <a href="https://maps.google.com/?cid=17053022611609944519&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick Contact">
+    <a class="mobile-call-btn" href="tel:7852495032">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Call (785) 249-5032
+    </a>
+    <a class="mobile-dir-btn" href="https://maps.google.com/?cid=17053022611609944519&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+      Map
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status Parser in America/Chicago
+      var HOURS_DATA = [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ];
+
+      function parseTimeToMinutes(timeStr) {
+        var match = timeStr.trim().match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var mins = parseInt(match[2], 10);
+        var meridiem = match[3].toUpperCase();
+        if (meridiem === "PM" && hours !== 12) hours += 12;
+        if (meridiem === "AM" && hours === 12) hours = 0;
+        return hours * 60 + mins;
+      }
+
+      function getChicagoNow() {
+        var now = new Date();
+        var parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(now);
+
+        var weekday = "";
+        var hour = 0;
+        var minute = 0;
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === "weekday") weekday = parts[i].value;
+          if (parts[i].type === "hour") hour = parseInt(parts[i].value, 10) % 24;
+          if (parts[i].type === "minute") minute = parseInt(parts[i].value, 10);
+        }
+
+        var displayClock = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: true
+        }).format(now);
+
+        return {
+          weekday: weekday,
+          minutesSinceMidnight: hour * 60 + minute,
+          displayClock: displayClock
+        };
+      }
+
+      function checkDaySchedule(desc, currentMinutes) {
+        var idx = desc.indexOf(":");
+        var value = idx !== -1 ? desc.slice(idx + 1).trim() : desc.trim();
+
+        if (/open 24 hours/i.test(value)) {
+          return { isOpen: true, label: "Open Now (Open 24 Hours)" };
+        }
+        if (/closed/i.test(value)) {
+          return { isOpen: false, label: "Closed Today" };
+        }
+
+        var ranges = value.split(",");
+        for (var i = 0; i < ranges.length; i++) {
+          var parts = ranges[i].split(/\s*[–-]\s*/);
+          if (parts.length === 2) {
+            var start = parseTimeToMinutes(parts[0]);
+            var end = parseTimeToMinutes(parts[1]);
+            if (start !== null && end !== null) {
+              var openNow = end < start
+                ? (currentMinutes >= start || currentMinutes <= end)
+                : (currentMinutes >= start && currentMinutes < end);
+              if (openNow) {
+                return { isOpen: true, label: "Open Now (" + value + ")" };
+              }
+            }
+          }
+        }
+        return { isOpen: false, label: "Closed Now (" + value + ")" };
+      }
+
+      function renderHoursAndStatus() {
+        var chicago = getChicagoNow();
+        var listEl = document.getElementById("hours-list");
+        var heroPill = document.getElementById("hero-status-pill");
+        var heroText = document.getElementById("hero-status-text");
+        var banner = document.getElementById("hours-status-banner");
+        var bannerLabel = document.getElementById("hours-status-label");
+        var clockEl = document.getElementById("hours-chicago-clock");
+
+        var todayStatus = { isOpen: false, label: "Hours unavailable" };
+
+        if (listEl) {
+          listEl.innerHTML = "";
+        }
+
+        for (var i = 0; i < HOURS_DATA.length; i++) {
+          var entry = HOURS_DATA[i];
+          var colonIdx = entry.indexOf(":");
+          var dayName = entry.slice(0, colonIdx).trim();
+          var hoursText = entry.slice(colonIdx + 1).trim();
+          var isToday = dayName.toLowerCase() === chicago.weekday.toLowerCase();
+
+          if (isToday) {
+            todayStatus = checkDaySchedule(entry, chicago.minutesSinceMidnight);
+          }
+
+          if (listEl) {
+            var li = document.createElement("li");
+            li.className = "hours-item" + (isToday ? " is-today" : "");
+
+            var daySpan = document.createElement("span");
+            daySpan.textContent = dayName + (isToday ? " (Today)" : "");
+
+            var timeSpan = document.createElement("span");
+            timeSpan.textContent = hoursText;
+
+            li.appendChild(daySpan);
+            li.appendChild(timeSpan);
+            listEl.appendChild(li);
+          }
+        }
+
+        if (heroPill && heroText) {
+          heroPill.classList.toggle("is-closed", !todayStatus.isOpen);
+          heroText.textContent = todayStatus.label;
+        }
+        if (banner && bannerLabel && clockEl) {
+          banner.classList.toggle("is-closed", !todayStatus.isOpen);
+          bannerLabel.textContent = todayStatus.label;
+          clockEl.textContent = chicago.displayClock + " CT";
+        }
+      }
+
+      renderHoursAndStatus();
+      setInterval(renderHoursAndStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector Widget
+      var serviceButtons = document.querySelectorAll("#service-chips .chip-btn");
+      var timingButtons = document.querySelectorAll("#timing-options .timing-btn");
+      var noteInput = document.getElementById("estimate-note");
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note");
+      var mailLinkEl = document.getElementById("summary-mail-link");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedback = document.getElementById("copy-feedback");
+
+      function getSelectedServices() {
+        var list = [];
+        for (var i = 0; i < serviceButtons.length; i++) {
+          if (serviceButtons[i].getAttribute("aria-pressed") === "true") {
+            list.push(serviceButtons[i].getAttribute("data-service"));
+          }
+        }
+        return list;
+      }
+
+      function getSelectedTiming() {
+        for (var i = 0; i < timingButtons.length; i++) {
+          if (timingButtons[i].getAttribute("aria-pressed") === "true") {
+            return timingButtons[i].getAttribute("data-timing");
+          }
+        }
+        return "Flexible";
+      }
+
+      function buildSummaryText() {
+        var services = getSelectedServices();
+        var servicesText = services.length ? services.join(", ") : "General Tree Service";
+        var timing = getSelectedTiming();
+        var note = noteInput ? noteInput.value.trim() : "";
+
+        return {
+          servicesText: servicesText,
+          timing: timing,
+          note: note || "No extra notes added yet.",
+          plainText:
+            "Bang Stick Customs - Tree Service Estimate Request\n" +
+            "Services: " + servicesText + "\n" +
+            "Timing: " + timing + "\n" +
+            "Notes: " + (note || "None")
+        };
+      }
+
+      function updateEstimateSummary() {
+        var data = buildSummaryText();
+        summaryServicesEl.textContent = data.servicesText;
+        summaryTimingEl.textContent = data.timing;
+        summaryNoteEl.textContent = data.note;
+
+        var subject = encodeURIComponent("Tree Service Estimate Request (" + data.timing + ")");
+        var body = encodeURIComponent(data.plainText + "\n\nSent from Bang Stick Customs website.");
+        mailLinkEl.href = "mailto:snadella@microsoft.com?subject=" + subject + "&body=" + body;
+      }
+
+      for (var i = 0; i < serviceButtons.length; i++) {
+        serviceButtons[i].addEventListener("click", function () {
+          var current = this.getAttribute("aria-pressed") === "true";
+          this.setAttribute("aria-pressed", current ? "false" : "true");
+          updateEstimateSummary();
+        });
+      }
+
+      for (var j = 0; j < timingButtons.length; j++) {
+        timingButtons[j].addEventListener("click", function () {
+          for (var k = 0; k < timingButtons.length; k++) {
+            timingButtons[k].setAttribute("aria-pressed", "false");
+          }
+          this.setAttribute("aria-pressed", "true");
+          updateEstimateSummary();
+        });
+      }
+
+      if (noteInput) {
+        noteInput.addEventListener("input", updateEstimateSummary);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          var text = buildSummaryText().plainText;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              copyFeedback.textContent = "Summary copied to clipboard.";
+              setTimeout(function () { copyFeedback.textContent = ""; }, 2600);
+            }).catch(function () {
+              copyFeedback.textContent = "Ready to share by phone or email.";
+            });
+          } else {
+            var temp = document.createElement("textarea");
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+              document.execCommand("copy");
+              copyFeedback.textContent = "Summary copied to clipboard.";
+              setTimeout(function () { copyFeedback.textContent = ""; }, 2600);
+            } catch (e) {
+              copyFeedback.textContent = "Use Call or Email above to send.";
+            }
+            document.body.removeChild(temp);
+          }
+        });
+      }
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      var faqTriggers = document.querySelectorAll(".faq-trigger");
+      for (var f = 0; f < faqTriggers.length; f++) {
+        faqTriggers[f].addEventListener("click", function () {
+          var isExpanded = this.getAttribute("aria-expanded") === "true";
+          var targetId = this.getAttribute("aria-controls");
+          var panel = document.getElementById(targetId);
+
+          this.setAttribute("aria-expanded", isExpanded ? "false" : "true");
+          if (panel) {
+            panel.hidden = isExpanded;
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
