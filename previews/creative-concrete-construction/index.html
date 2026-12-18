@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Concrete + Construction | Concrete Contractor in Topeka, KS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #d97706;
+      --accent-ink: #ffffff;
+      --hero-bg: #18181b;
+      --border: #e4e4e7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: hidden; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding-bottom: 78px;
+    }
+    h1, h2, h3 { font-family: 'Bebas Neue', sans-serif; line-height: 1.15; }
+    .container { width: 100%; max-width: 980px; margin: 0 auto; padding: 0 18px; }
+    .hero { background: var(--hero-bg); color: #ffffff; padding: 36px 0; text-align: left; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: center; }
+    @media (min-width: 740px) {
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; justify-content: flex-start; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.24);
+    }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: #94a3b8; }
+    .status-dot.open { background: #22c55e; }
+    .status-dot.closed { background: #ef4444; }
+    h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin-bottom: 10px; }
+    .sub { color: #e2e8f0; margin-bottom: 20px; font-size: 1rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-start; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
+      border: none; cursor: pointer; font-size: 15px;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-secondary { background: rgba(255,255,255,0.14); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); }
+    .hero-photo img {
+      width: 100%; height: 240px; object-fit: cover; border-radius: 14px; display: block;
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+    main { padding: 26px 0; display: grid; gap: 20px; }
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 740px) { .two-col { grid-template-columns: 1fr 1fr; } }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+    }
+    .card h2 { font-size: 1.35rem; margin-bottom: 12px; }
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .svc-chip {
+      padding: 8px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--ink); font-weight: 600; font-size: 13.5px; cursor: pointer;
+    }
+    .svc-chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .est-controls { display: grid; gap: 10px; margin-bottom: 12px; }
+    .est-controls select, .est-controls input {
+      width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      font-family: inherit; font-size: 14px;
+    }
+    .est-summary {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; font-size: 14px; color: var(--muted); margin-bottom: 12px;
+    }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .gallery-item img { width: 100%; height: 170px; object-fit: cover; border-radius: 10px; display: block; }
+    .hours-list { list-style: none; display: grid; gap: 7px; font-size: 14px; margin-bottom: 12px; }
+    .hours-list li { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid #f1f5f9; padding-bottom: 5px; }
+    .meta { font-size: 14px; color: var(--muted); margin-top: 6px; }
+    .meta a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .map-wrap iframe { width: 100%; height: 240px; border: 0; border-radius: 10px; display: block; }
+    .reviews-grid { display: grid; gap: 12px; }
+    .review-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .review-head { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 14px; }
+    .stars { color: #f59e0b; }
+    .review-text { font-size: 14px; color: var(--muted); }
+    .review-date { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      width: 100%; text-align: left; background: none; border: none; padding: 12px 0;
+      display: flex; justify-content: space-between; gap: 10px; font-weight: 700;
+      font-size: 15px; color: var(--ink); cursor: pointer; font-family: inherit;
+    }
+    .faq-a { display: none; padding-bottom: 12px; font-size: 14px; color: var(--muted); }
+    .faq-item.open .faq-a { display: block; }
+    footer { text-align: center; padding: 18px; color: var(--muted); font-size: 13px; }
+    .sticky-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; background: var(--hero-bg);
+      padding: 10px 16px; display: flex; justify-content: center; z-index: 50;
+    }
+    .sticky-bar a {
+      width: 100%; max-width: 460px; text-align: center; background: var(--accent);
+      color: var(--accent-ink); padding: 12px; border-radius: 10px; font-weight: 800; text-decoration: none;
+    }
+    @media (min-width: 740px) { .sticky-bar { display: none; } body { padding-bottom: 16px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badges">
+          <span class="pill">5.0 ★ · 80 Google Reviews</span>
+          <span class="pill"><span class="status-dot" id="statusDot"></span><span id="statusText">Checking hours...</span></span>
+        </div>
+        <h1>Creative Concrete + Construction</h1>
+        <p class="sub">Services in Topeka, KS. Straightforward local service when you need help fast.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:7854083368">Call (785) 408-3368</a>
+          <a class="btn btn-secondary" href="https://maps.google.com/?cid=6495271885682854367&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+      <div class="hero-photo"><img src="photo1.jpg" alt="Creative Concrete + Construction in Topeka, KS" /></div>
+    </div>
+  </header>
+
+  <main class="container">
+        <section class="card" id="estimate">
+      <h2>Quick Estimate &amp; Service Selector</h2>
+      <div class="chip-wrap" id="serviceChips"><button type="button" class="svc-chip" data-service="Driveway Pour / Repair">Driveway Pour / Repair</button>
+<button type="button" class="svc-chip" data-service="Patio or Walkway">Patio or Walkway</button>
+<button type="button" class="svc-chip" data-service="Garage Slab">Garage Slab</button>
+<button type="button" class="svc-chip" data-service="Foundation Repair">Foundation Repair</button>
+<button type="button" class="svc-chip" data-service="Concrete Resurfacing">Concrete Resurfacing</button></div>
+      <div class="est-controls">
+        <select id="timingSelect" aria-label="Preferred timing">
+          <option value="Today / Urgent">Timing: Today / Urgent</option>
+          <option value="This Week">Timing: This Week</option>
+          <option value="Flexible / Just Checking Price">Timing: Flexible / Quote Only</option>
+        </select>
+        <input id="noteInput" type="text" placeholder="Optional note (e.g. vehicle, issue, or neighborhood)" />
+      </div>
+      <div class="est-summary" id="estimateSummary">Select a service above to build a quick request summary.</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:7854083368">Call with Request: (785) 408-3368</a>
+        <a class="btn btn-secondary" style="color:var(--ink);border-color:var(--border);" id="emailSummaryLink" href="mailto:info@creativeconcreteks.com">Email Summary</a>
+      </div>
+    </section>
+<section class="card"><h2>Photos</h2><div class="gallery-grid"><figure class="gallery-item"><img src="photo1.jpg" alt="Creative Concrete + Construction photo 1" /></figure>
+<figure class="gallery-item"><img src="photo2.jpg" alt="Creative Concrete + Construction photo 2" /></figure>
+<figure class="gallery-item"><img src="photo3.jpg" alt="Creative Concrete + Construction photo 3" /></figure></div></section>
+    <section class="card">
+      <h2>Customer Reviews</h2>
+      <div class="reviews-grid"><article class="review-card"><div class="review-head"><strong>T Becker</strong><span class="stars">★★★★★</span></div><p class="review-text">"Had Creative pour me a 42x50 shop pad. Mike was incredibly responsive during the quoting process. He was very knowledgeable and gave me good input on the dos and donts of concrete layout. Once they were ready to break ground, Jamie and the boys took on the 100 degree kansas heat, and did quick and thorough work at the forming, pouring, and finishing dirt work. We are very happy with the Job that these guys did. Will use Creative Concrete for any future concrete projects!"</p><div class="review-date">3 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Bren BD</strong><span class="stars">★★★★★</span></div><p class="review-text">"This is the second job we used Creative Concrete for and they did a wonderful job on our driveway. The stamped border looks great, and matches our back patio that they did a few months ago. Michael and his crew communicate very clearly, everyone is friendly, and our expectations were met. We highly recommend them!"</p><div class="review-date">3 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Kassondra Jimenez</strong><span class="stars">★★★★★</span></div><p class="review-text">"Michael was awesome to work with. He was very responsive and attentive to our wants and needs and kept us informed every step of the way. The team that did our back patio was equally amazing, getting us one massive step closer to our dream of a backyard oasis."</p><div class="review-date">5 months ago</div></article>
+<article class="review-card"><div class="review-head"><strong>Karla Brown</strong><span class="stars">★★★★★</span></div><p class="review-text">"Mike and his coworkers did an awesome job throughout the whole process! Mike is very knowledgeable with the design and listened to what I wanted and provided exactly that. Great company!"</p><div class="review-date">3 months ago</div></article></div>
+    </section>
+    <div class="two-col">
+      <section class="card">
+        <h2>Hours &amp; Contact</h2>
+        <ul class="hours-list"><li><span>Monday</span><strong>Open 24 hours</strong></li>
+<li><span>Tuesday</span><strong>Open 24 hours</strong></li>
+<li><span>Wednesday</span><strong>Open 24 hours</strong></li>
+<li><span>Thursday</span><strong>Open 24 hours</strong></li>
+<li><span>Friday</span><strong>Open 24 hours</strong></li>
+<li><span>Saturday</span><strong>Open 24 hours</strong></li>
+<li><span>Sunday</span><strong>Open 24 hours</strong></li></ul>
+        <p class="meta"><strong>Address:</strong> 1603 SW 41st St, Topeka, KS 66609, USA</p>
+        <p class="meta"><strong>Phone:</strong> <a href="tel:7854083368">(785) 408-3368</a></p>
+        <p class="meta"><strong>Facebook:</strong> <a href="https://m.facebook.com/CreativeConcreteKS/" target="_blank" rel="noopener">Visit Page</a></p>
+      </section>
+      <section class="card map-wrap">
+        <h2>Find Us in Topeka</h2>
+        <iframe src="https://maps.google.com/maps?q=1603+SW+41st+St%2C+Topeka%2C+KS+66609%2C+USA&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" title="Business Location Map"></iframe>
+      </section>
+    </div>
+    <section class="card">
+      <h2>Common Questions</h2>
+      <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>How fast can I schedule concrete contractor service in Topeka?</span><span>+</span></button><div class="faq-a">Call (785) 408-3368 directly for current same-day or next-day openings in Topeka and surrounding Shawnee County.</div></div>
+<div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>Do you provide upfront estimates before starting work?</span><span>+</span></button><div class="faq-a">Yes — select the service you need in our Quick Estimate tool above and call us so we can walk through pricing options with you.</div></div>
+<div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>Where are you located and what are your hours?</span><span>+</span></button><div class="faq-a">We are located at 1603 SW 41st St, Topeka, KS 66609, USA. See our live Open/Closed status and full weekly hours on this page.</div></div>
+    </section>
+  </main>
+
+  <footer>Preview site prepared for Creative Concrete + Construction · Topeka, KS</footer>
+  <div class="sticky-bar"><a href="tel:7854083368">Tap to Call (785) 408-3368</a></div>
+
+  <script>
+    (function() {
+      const hoursData = ["Monday: Open 24 hours", "Tuesday: Open 24 hours", "Wednesday: Open 24 hours", "Thursday: Open 24 hours", "Friday: Open 24 hours", "Saturday: Open 24 hours", "Sunday: Open 24 hours"];
+      const dot = document.getElementById('statusDot');
+      const txt = document.getElementById('statusText');
+      function toMins(t) {
+        const m = t.trim().match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+        if (!m) return null;
+        let h = parseInt(m[1], 10) % 12;
+        if (m[3].toUpperCase() === 'PM') h += 12;
+        return h * 60 + parseInt(m[2], 10);
+      }
+      function checkOpen() {
+        if (!hoursData || !hoursData.length) { txt.textContent = 'Call for hours'; return; }
+        const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Chicago' }));
+        const dayName = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][now.getDay()];
+        const line = hoursData.find(l => l.startsWith(dayName));
+        if (!line) { txt.textContent = 'Call for hours'; return; }
+        const val = line.split(':').slice(1).join(':').trim();
+        if (/open 24 hours/i.test(val)) { dot.classList.add('open'); txt.textContent = 'Open 24 hours'; return; }
+        if (/closed/i.test(val)) { dot.classList.add('closed'); txt.textContent = 'Closed now'; return; }
+        const parts = val.split(/[–-]/);
+        if (parts.length === 2) {
+          const s = toMins(parts[0]), e = toMins(parts[1]), cur = now.getHours() * 60 + now.getMinutes();
+          if (s !== null && e !== null) {
+            const isOpen = e >= s ? (cur >= s && cur <= e) : (cur >= s || cur <= e);
+            dot.classList.add(isOpen ? 'open' : 'closed');
+            txt.textContent = isOpen ? ('Open now · ' + val) : ('Closed now · ' + val);
+            return;
+          }
+        }
+        txt.textContent = val;
+      }
+      checkOpen();
+
+      const selected = new Set();
+      const chips = document.querySelectorAll('.svc-chip');
+      const timing = document.getElementById('timingSelect');
+      const note = document.getElementById('noteInput');
+      const summary = document.getElementById('estimateSummary');
+      const emailLink = document.getElementById('emailSummaryLink');
+      const copyBtn = document.getElementById('copySummaryBtn');
+
+      function updateSummary() {
+        const list = selected.size ? Array.from(selected).join(', ') : 'General inquiry';
+        const msg = 'Services: ' + list + ' | ' + timing.value + (note.value ? ' | Note: ' + note.value : '');
+        summary.textContent = msg;
+        if (emailLink) {
+          emailLink.href = 'mailto:info@creativeconcreteks.com?subject=' + encodeURIComponent('Estimate request for Creative Concrete + Construction') + '&body=' + encodeURIComponent(msg);
+        }
+      }
+      chips.forEach(c => c.addEventListener('click', () => {
+        const s = c.dataset.service;
+        if (selected.has(s)) { selected.delete(s); c.classList.remove('active'); }
+        else { selected.add(s); c.classList.add('active'); }
+        updateSummary();
+      }));
+      timing.addEventListener('change', updateSummary);
+      note.addEventListener('input', updateSummary);
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          if (navigator.clipboard) navigator.clipboard.writeText(summary.textContent);
+          copyBtn.textContent = 'Copied!';
+          setTimeout(() => copyBtn.textContent = 'Copy Summary', 1500);
+        });
+      }
+
+      document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.parentElement;
+          const open = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.lastElementChild.textContent = open ? '−' : '+';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
