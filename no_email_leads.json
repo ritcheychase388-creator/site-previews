@@ -124,5 +124,17 @@
     "name": "Ben Schreiner Concrete Construction Co., LLC",
     "phone": "(785) 232-0445",
     "address": "2520 SE 2nd St, Topeka, KS 66607, USA"
+  },
+  {
+    "place_id": "ChIJhw6n2iYdv4cR_O7Pu6ct3kU",
+    "name": "Heating & Cooling & Refrigeration, Llc",
+    "phone": "(785) 422-0673",
+    "address": "3333 SW Topeka Blvd, Topeka, KS 66611, USA"
+  },
+  {
+    "place_id": "ChIJO_9WdqEcv4cR0r1jML0cS9M",
+    "name": "Hooper Roofing & Repairs",
+    "phone": "(785) 383-4777",
+    "address": "3719 SE Powell Ct, Topeka, KS 66609, USA"
   }
 ]
