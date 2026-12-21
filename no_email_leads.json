@@ -142,5 +142,23 @@
     "name": "Boyd\u2019s Concrete & Asphalt",
     "phone": "(785) 408-9701",
     "address": "1207 SE 6th St, Topeka, KS 66607, USA"
+  },
+  {
+    "place_id": "ChIJ0wQw-NYcv4cRcrp5AGLJqBo",
+    "name": "Pro Automotive",
+    "phone": "(785) 266-1500",
+    "address": "320 SW 32nd Terrace, Topeka, KS 66611, USA"
+  },
+  {
+    "place_id": "ChIJNabCWyscv4cRQaig4U3TUfg",
+    "name": "Conroy Contractors, Inc.",
+    "phone": "(785) 862-6999",
+    "address": "3030 SW 57th St, Topeka, KS 66609, USA"
+  },
+  {
+    "place_id": "ChIJjXh77bTmvocR821QncwEJ04",
+    "name": "Stauffer Lawn & Landscape",
+    "phone": "(785) 256-7300",
+    "address": "1150 N Washington St, Auburn, KS 66402, USA"
   }
 ]
