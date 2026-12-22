@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bearcat Concrete Construction | Burlingame &amp; Topeka, KS Concrete Contractor</title>
+  <meta name="description" content="Bearcat Concrete Construction in Burlingame, KS. Driveways, patios, garage slabs, outbuilding footings, and foundation repairs serving Burlingame and the Topeka area. Call (785) 592-1527.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-ink: #ffffff;
+      --hero-bg: #18181b;
+      --border: #e4e4e7;
+      --radius: 6px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, iframe {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, .display-font {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.03em;
+      line-height: 1.05;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background-color: var(--hero-bg);
+      border-bottom: 1px solid #27272a;
+      color: #f4f4f5;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      display: grid;
+      place-items: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: #a1a1aa;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: #d4d4d8;
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .nav-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink) !important;
+      padding: 9px 14px;
+      border-radius: 4px;
+      font-weight: 600 !important;
+      font-size: 0.875rem;
+      white-space: nowrap;
+    }
+
+    .nav-call:hover {
+      background: var(--accent-hover);
+    }
+
+    @media (max-width: 820px) {
+      .nav-links a:not(.nav-call) {
+        display: none;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 48px 0 60px;
+      border-bottom: 4px solid var(--accent);
+      background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #27272a;
+      border: 1px solid #3f3f46;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #f4f4f5;
+      margin-bottom: 18px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #71717a;
+      flex-shrink: 0;
+    }
+
+    .status-pill.is-open .status-dot {
+      background: #22c55e;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    }
+
+    .status-pill.is-closed .status-dot {
+      background: #f59e0b;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.75rem, 6vw, 4.35rem);
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: 1.0625rem;
+      color: #d4d4d8;
+      max-width: 540px;
+      margin: 0 0 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: #ffffff;
+      border-color: #52525b;
+    }
+
+    .btn-outline-light:hover {
+      border-color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .btn-outline-dark {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--ink);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 18px;
+      border-top: 1px solid #27272a;
+      font-size: 0.875rem;
+      color: #d4d4d8;
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .stars {
+      color: #f59e0b;
+      letter-spacing: 1px;
+    }
+
+    .hero-photo-card {
+      background: #27272a;
+      border: 1px solid #3f3f46;
+      padding: 10px;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: #18181b;
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-photo-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 4px 2px;
+      font-size: 0.8125rem;
+      color: #d4d4d8;
+    }
+
+    .hero-photo-caption strong {
+      color: #ffffff;
+    }
+
+    /* Section Commons */
+    section {
+      padding: 60px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin: 0;
+      max-width: 640px;
+    }
+
+    /* Quick Estimate Widget */
+    .estimate-section {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .estimate-shell {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: 0 2px 10px rgba(24, 24, 27, 0.04);
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .service-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .service-chip {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 10px 14px;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--ink);
+    }
+
+    .service-chip.is-selected {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .service-chip .chip-check {
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      border: 1px solid #a1a1aa;
+      display: grid;
+      place-items: center;
+      font-size: 11px;
+      line-height: 1;
+    }
+
+    .service-chip.is-selected .chip-check {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .timing-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 10px 12px;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn.is-selected {
+      background: #fef3c7;
+      border-color: var(--accent);
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    .note-input {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.9375rem;
+      color: var(--ink);
+      background: var(--bg);
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background: var(--surface);
+    }
+
+    .estimate-summary {
+      background: var(--hero-bg);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .summary-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .summary-box {
+      background: #27272a;
+      border: 1px solid #3f3f46;
+      border-radius: 4px;
+      padding: 14px;
+      font-size: 0.875rem;
+      color: #e4e4e7;
+    }
+
+    .summary-row {
+      margin-bottom: 10px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #a1a1aa;
+      margin-bottom: 3px;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .copy-feedback {
+      font-size: 0.8125rem;
+      color: #fcd34d;
+      min-height: 1.2em;
+      text-align: center;
+    }
+
+    /* Gallery & Reviews */
+    .work-reviews-section {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .gallery-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .gallery-img-wrap {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #e4e4e7;
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .gallery-card:hover .gallery-img-wrap img {
+      transform: scale(1.03);
+    }
+
+    .gallery-caption {
+      padding: 12px 14px;
+      font-size: 0.875rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .gallery-caption strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.9375rem;
+      margin-bottom: 2px;
+    }
+
+    .reviews-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 22px;
+    }
+
+    .reviews-score {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .score-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.25rem;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .review-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--ink);
+    }
+
+    .review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Hours, Address & Map */
+    .location-section {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9375rem;
+    }
+
+    .contact-line a {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-line a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .hours-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .hours-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 10px;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      border-bottom: 1px solid #f4f4f5;
+    }
+
+    .hours-item:last-child {
+      border-bottom: none;
+    }
+
+    .hours-item.is-today {
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 360px;
+    }
+
+    .map-frame-wrap {
+      flex: 1;
+      min-height: 320px;
+      position: relative;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      border: 0;
+    }
+
+    .map-footer {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.875rem;
+      background: var(--bg);
+    }
+
+    .map-footer a {
+      color: var(--accent-hover);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .map-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* FAQ Accordion */
+    .faq-section {
+      background: var(--surface);
+    }
+
+    .faq-list {
+      max-width: 820px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 18px 20px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-trigger:hover {
+      background: #f4f4f5;
+    }
+
+    .faq-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      background: var(--ink);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-icon {
+      background: var(--accent);
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--hero-bg);
+      color: #a1a1aa;
+      padding: 34px 0;
+      font-size: 0.875rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-inner strong {
+      color: #ffffff;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links a {
+      color: #d4d4d8;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 920px) {
+      .hero-grid,
+      .estimate-shell,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 68px;
+      }
+
+      section {
+        padding: 44px 0;
+      }
+
+      .hero {
+        padding: 36px 0 44px;
+      }
+
+      .gallery-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timing-row {
+        grid-template-columns: 1fr;
+      }
+
+      .estimate-shell {
+        padding: 18px;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 60;
+        background: var(--hero-bg);
+        border-top: 2px solid var(--accent);
+        padding: 10px 14px;
+        gap: 10px;
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      .mobile-call-bar a {
+        flex: 1;
+        text-align: center;
+        padding: 12px 10px;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 0.9375rem;
+        text-decoration: none;
+      }
+
+      .mobile-call-btn {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+
+      .mobile-estimate-btn {
+        background: #27272a;
+        color: #ffffff;
+        border: 1px solid #3f3f46;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">BC</div>
+        <div class="brand-text">
+          <span class="brand-name">Bearcat Concrete Construction</span>
+          <span class="brand-sub">Burlingame &amp; Topeka Area, KS</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#work">Work &amp; Reviews</a>
+        <a href="#location">Hours &amp; Map</a>
+        <a href="#faq">FAQ</a>
+        <a href="tel:7855921527" class="nav-call">Call (785) 592-1527</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div id="live-status-pill" class="status-pill" role="status" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="live-status-text">Checking hours...</span>
+          </div>
+          <h1>Solid Concrete Work in <span>Burlingame &amp; Topeka</span></h1>
+          <p class="hero-lead">
+            Bearcat Concrete Construction pours driveways, patios, garage slabs, outbuilding footings, and handles foundation repairs. Straightforward bids, clean job sites, and a respectful local crew led by Willis.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:7855921527" class="btn btn-primary">Tap to Call (785) 592-1527</a>
+            <a href="#estimate" class="btn btn-outline-light">Build a Quick Estimate Request</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <strong>5.0</strong> (6 Google Reviews)
+            </div>
+            <div class="hero-meta-item">
+              717 S Ash St, Burlingame, KS 66413
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-photo-card">
+          <div class="hero-photo-wrap">
+            <img src="photo1.jpg" alt="Finished concrete work by Bearcat Concrete Construction">
+          </div>
+          <div class="hero-photo-caption">
+            <span><strong>Bearcat Concrete Construction</strong></span>
+            <span>Mon–Fri 7 AM – 6 PM &bull; Sat 8 AM – 12 PM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Selector -->
+    <section id="estimate" class="estimate-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Project Planner</span>
+          <h2>Quick Estimate Request</h2>
+          <p>Select the type of concrete work you need, choose your timing, and send your request directly to Willis by phone or email.</p>
+        </div>
+
+        <div class="estimate-shell">
+          <div>
+            <span class="form-label">1. Select one or more services:</span>
+            <div id="service-options" class="service-grid" role="group" aria-label="Concrete services">
+              <button type="button" class="service-chip is-selected" data-service="Driveway Pour / Repair" aria-pressed="true">
+                <span class="chip-check" aria-hidden="true">&#10003;</span>
+                Driveway Pour / Repair
+              </button>
+              <button type="button" class="service-chip" data-service="Patio or Walkway" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Patio or Walkway
+              </button>
+              <button type="button" class="service-chip" data-service="Garage Slab" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Garage Slab
+              </button>
+              <button type="button" class="service-chip" data-service="Foundation Repair" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Foundation Repair
+              </button>
+              <button type="button" class="service-chip" data-service="Concrete Resurfacing" aria-pressed="false">
+                <span class="chip-check" aria-hidden="true"></span>
+                Concrete Resurfacing
+              </button>
+            </div>
+
+            <span class="form-label">2. When are you looking to get started?</span>
+            <div id="timing-options" class="timing-row" role="radiogroup" aria-label="Project timing">
+              <button type="button" class="timing-btn" data-timing="Today" aria-checked="false" role="radio">Today</button>
+              <button type="button" class="timing-btn is-selected" data-timing="This Week" aria-checked="true" role="radio">This Week</button>
+              <button type="button" class="timing-btn" data-timing="Flexible" aria-checked="false" role="radio">Flexible</button>
+            </div>
+
+            <label for="project-note" class="form-label">3. Project details (approximate size, location, or current condition):</label>
+            <textarea id="project-note" class="note-input" placeholder="Example: Replacing cracked concrete apron in front of a 2-car garage in Burlingame or Topeka..."></textarea>
+          </div>
+
+          <aside class="estimate-summary" aria-label="Estimate request summary">
+            <div>
+              <h3 class="summary-title">Your Project Summary</h3>
+              <div class="summary-box">
+                <div class="summary-row">
+                  <span class="summary-label">Selected Work</span>
+                  <div id="summary-services">Driveway Pour / Repair</div>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Preferred Timing</span>
+                  <div id="summary-timing">This Week</div>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Notes</span>
+                  <div id="summary-note">No extra notes added yet.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a id="summary-call-link" href="tel:7855921527" class="btn btn-primary">Call (785) 592-1527 to Discuss</a>
+              <a id="summary-email-link" href="mailto:bearcatconstruction83@hotmail.com" class="btn btn-outline-light">Email This Estimate Request</a>
+              <button id="copy-summary-btn" type="button" class="btn btn-outline-light">Copy Summary to Clipboard</button>
+              <div id="copy-feedback" class="copy-feedback" aria-live="polite"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery & Real Reviews -->
+    <section id="work" class="work-reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Field Work &amp; Reputation</span>
+          <h2>Recent Photos &amp; Customer Reviews</h2>
+          <p>Real photos from Bearcat Concrete Construction and verified feedback from homeowners in the area.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card" style="margin:0;">
+            <div class="gallery-img-wrap">
+              <img src="photo1.jpg" alt="Bearcat Concrete Construction completed concrete project">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Flatwork &amp; Driveways</strong>
+              Clean finishes built for Kansas weather.
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" style="margin:0;">
+            <div class="gallery-img-wrap">
+              <img src="photo2.jpg" alt="Concrete patio and slab preparation by Bearcat Concrete Construction">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Slabs, Patios &amp; Dirt Work</strong>
+              Proper grading and solid form prep before the pour.
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" style="margin:0;">
+            <div class="gallery-img-wrap">
+              <img src="photo3.jpg" alt="Residential concrete work by Bearcat Concrete Construction">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Footings &amp; Repairs</strong>
+              Dependable work for garages, outbuildings, and foundations.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews-header-bar">
+          <div class="reviews-score">
+            <span class="score-num">5.0</span>
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div style="font-size:0.875rem; color:var(--muted);">Based on 6 Google Reviews</div>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?cid=6333308419358279260&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">View on Google Maps</a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-text">"Beautiful job! After dealing with a crumbled mess in front of the garage for years, these guys came in and made us beautiful again! Willis listened to what Rick wanted and came through perfectly. The crew was respectful, didn't throw out four-letter words constantly, and their music was at a reasonable volume. We would highly reccommend!"</p>
+            <div class="review-meta">
+              <span class="review-author">Joni Thompson</span>
+              <span>&#9733;&#9733;&#9733;&#9733;&#9733; &bull; a year ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">"Fanastic local company to work with! Willis and his crew are so friendly and professional. He was easy to communicate with throughout the entire process - quick and competitive bid, contacted us to scheduled work in a timely manner, and our patio and dirt work turned out perfect!"</p>
+            <div class="review-meta">
+              <span class="review-author">Clint Nichols</span>
+              <span>&#9733;&#9733;&#9733;&#9733;&#9733; &bull; a year ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">"They did a wonderful job on the slab/footings for our new outbuilding. Great to work with, very respectful and responsive, with pricing comparable to others in the area. Highly recommend!"</p>
+            <div class="review-meta">
+              <span class="review-author">Joanne Kolb</span>
+              <span>&#9733;&#9733;&#9733;&#9733;&#9733; &bull; 2 years ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">"Working with Bearcat Concrete has been a true blessing for us. They not only helped us handle our foundation repairs quickly and cost-effectively, but they also provided us with many other great recommendations for rehabilitating our old house. Since we're not from the area and are unfamiliar with the local vendors, having a trusted company like Bearcat has been an invaluable resource for us."</p>
+            <div class="review-meta">
+              <span class="review-author">Buffalo Mane</span>
+              <span>&#9733;&#9733;&#9733;&#9733;&#9733; &bull; 2 years ago</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Address & Map -->
+    <section id="location" class="location-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Shop Location &amp; Schedule</span>
+          <h2>Hours, Address &amp; Map</h2>
+          <p>Based in Burlingame, Kansas and serving homeowners throughout the surrounding Topeka area.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-card">
+            <div class="contact-block">
+              <div class="contact-line">
+                <strong>Address:</strong>
+                <span>717 S Ash St, Burlingame, KS 66413, USA</span>
+              </div>
+              <div class="contact-line">
+                <strong>Phone:</strong>
+                <a href="tel:7855921527">(785) 592-1527</a>
+              </div>
+              <div class="contact-line">
+                <strong>Email:</strong>
+                <a href="mailto:bearcatconstruction83@hotmail.com">bearcatconstruction83@hotmail.com</a>
+              </div>
+            </div>
+
+            <div>
+              <h3 style="font-size:1.5rem; margin-bottom:10px;">Weekly Shop Hours</h3>
+              <ul id="hours-list" class="hours-list">
+                <li class="hours-item" data-day="Monday"><span>Monday</span><span>7:00 AM – 6:00 PM</span></li>
+                <li class="hours-item" data-day="Tuesday"><span>Tuesday</span><span>7:00 AM – 6:00 PM</span></li>
+                <li class="hours-item" data-day="Wednesday"><span>Wednesday</span><span>7:00 AM – 6:00 PM</span></li>
+                <li class="hours-item" data-day="Thursday"><span>Thursday</span><span>7:00 AM – 6:00 PM</span></li>
+                <li class="hours-item" data-day="Friday"><span>Friday</span><span>7:00 AM – 6:00 PM</span></li>
+                <li class="hours-item" data-day="Saturday"><span>Saturday</span><span>8:00 AM – 12:00 PM</span></li>
+                <li class="hours-item" data-day="Sunday"><span>Sunday</span><span>Closed</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=717+S+Ash+St%2C+Burlingame%2C+KS+66413%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                title="Business Location Map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="map-footer">
+              <span>717 S Ash St, Burlingame, KS 66413</span>
+              <a href="https://maps.google.com/?cid=6333308419358279260&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Open Directions &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Common Questions</span>
+          <h2>Concrete Project FAQ</h2>
+          <p>Answers to what Burlingame and Topeka homeowners usually ask before scheduling a bid.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What areas around Burlingame and Topeka do you serve?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Bearcat Concrete Construction is located at 717 S Ash St in Burlingame, KS and serves residential properties across Burlingame, Topeka, and nearby communities. Call (785) 592-1527 to confirm availability for your address.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you handle tear-out and dirt work before pouring new concrete?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Whether we are replacing broken concrete in front of a garage, grading for a backyard patio, or prepping footings for a new outbuilding, we handle the removal, dirt work, and base prep before the pour.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I get an estimate for a driveway, patio, or foundation repair?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Call us at (785) 592-1527 or email bearcatconstruction83@hotmail.com with a short description of your project. Willis will follow up to look over the site and provide a straightforward bid.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How does Kansas weather affect concrete pouring and curing?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Temperature swings, rain, and freeze-thaw cycles matter in eastern Kansas. We schedule pours around clear weather windows and advise you on how long to keep foot traffic and vehicles off your new slab while it cures.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Bearcat Concrete Construction</strong> &bull; 717 S Ash St, Burlingame, KS 66413, USA
+      </div>
+      <div class="footer-links">
+        <a href="tel:7855921527">(785) 592-1527</a>
+        <a href="mailto:bearcatconstruction83@hotmail.com">bearcatconstruction83@hotmail.com</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick Contact Actions">
+    <a href="tel:7855921527" class="mobile-call-btn">Call (785) 592-1527</a>
+    <a href="#estimate" class="mobile-estimate-btn">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status in America/Chicago
+      var weekdayDescriptions = [
+        "Monday: 7:00\u202fAM\u2009\u2013\u20096:00\u202fPM",
+        "Tuesday: 7:00\u202fAM\u2009\u2013\u20096:00\u202fPM",
+        "Wednesday: 7:00\u202fAM\u2009\u2013\u20096:00\u202fPM",
+        "Thursday: 7:00\u202fAM\u2009\u2013\u20096:00\u202fPM",
+        "Friday: 7:00\u202fAM\u2009\u2013\u20096:00\u202fPM",
+        "Saturday: 8:00\u202fAM\u2009\u2013\u200912:00\u202fPM",
+        "Sunday: Closed"
+      ];
+
+      function parseTimeToMinutes(timeStr) {
+        var clean = timeStr.replace(/[\u202f\u2009\u00a0]/g, " ").trim();
+        var match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var mins = parseInt(match[2], 10);
+        var period = match[3].toUpperCase();
+        if (period === "PM" && hours !== 12) hours += 12;
+        if (period === "AM" && hours === 12) hours = 0;
+        return hours * 60 + mins;
+      }
+
+      function updateOpenStatus() {
+        var now = new Date();
+        var formatter = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        });
+        var parts = formatter.formatToParts(now);
+        var dayName = "";
+        var hourNum = 0;
+        var minuteNum = 0;
+
+        parts.forEach(function (part) {
+          if (part.type === "weekday") dayName = part.value;
+          if (part.type === "hour") hourNum = parseInt(part.value, 10);
+          if (part.type === "minute") minuteNum = parseInt(part.value, 10);
+        });
+
+        if (hourNum === 24) hourNum = 0;
+        var currentMinutes = hourNum * 60 + minuteNum;
+
+        // Highlight today's row in Hours list
+        var hourRows = document.querySelectorAll("#hours-list .hours-item");
+        hourRows.forEach(function (row) {
+          if (row.getAttribute("data-day") === dayName) {
+            row.classList.add("is-today");
+          } else {
+            row.classList.remove("is-today");
+          }
+        });
+
+        var todayLine = weekdayDescriptions.find(function (line) {
+          return line.toLowerCase().indexOf(dayName.toLowerCase() + ":") === 0;
+        });
+
+        var pill = document.getElementById("live-status-pill");
+        var statusText = document.getElementById("live-status-text");
+        if (!pill || !statusText || !todayLine) return;
+
+        var schedulePart = todayLine.split(":").slice(1).join(":").replace(/[\u202f\u2009\u00a0]/g, " ").trim();
+
+        if (/open 24 hours/i.test(schedulePart)) {
+          pill.className = "status-pill is-open";
+          statusText.textContent = "Open Now \u2022 Open 24 Hours";
+          return;
+        }
+
+        if (/closed/i.test(schedulePart)) {
+          pill.className = "status-pill is-closed";
+          statusText.textContent = "Closed Today (" + dayName + ") \u2022 Opens Mon 7:00 AM";
+          return;
+        }
+
+        var rangeParts = schedulePart.split(/[\u2013\u2014-]/);
+        if (rangeParts.length === 2) {
+          var openMin = parseTimeToMinutes(rangeParts[0]);
+          var closeMin = parseTimeToMinutes(rangeParts[1]);
+          if (openMin !== null && closeMin !== null) {
+            if (currentMinutes >= openMin && currentMinutes < closeMin) {
+              pill.className = "status-pill is-open";
+              statusText.textContent = "Open Now \u2022 Closes at " + rangeParts[1].trim();
+            } else {
+              pill.className = "status-pill is-closed";
+              if (currentMinutes < openMin) {
+                statusText.textContent = "Closed Now \u2022 Opens Today at " + rangeParts[0].trim();
+              } else {
+                statusText.textContent = "Closed Now \u2022 " + dayName + " Hours Ended";
+              }
+            }
+            return;
+          }
+        }
+
+        pill.className = "status-pill";
+        statusText.textContent = todayLine;
+      }
+
+      updateOpenStatus();
+      setInterval(updateOpenStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector
+      var serviceButtons = document.querySelectorAll("#service-options .service-chip");
+      var timingButtons = document.querySelectorAll("#timing-options .timing-btn");
+      var noteInput = document.getElementById("project-note");
+
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note");
+      var emailLinkEl = document.getElementById("summary-email-link");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedback = document.getElementById("copy-feedback");
+
+      var selectedServices = ["Driveway Pour / Repair"];
+      var selectedTiming = "This Week";
+
+      function buildSummaryText() {
+        var servicesText = selectedServices.length ? selectedServices.join(", ") : "General Concrete Estimate";
+        var noteText = noteInput.value.trim() || "No extra notes added.";
+        return "Bearcat Concrete Construction - Estimate Request\n" +
+               "Services: " + servicesText + "\n" +
+               "Timing: " + selectedTiming + "\n" +
+               "Notes: " + noteText;
+      }
+
+      function refreshEstimateSummary() {
+        var servicesText = selectedServices.length ? selectedServices.join(", ") : "Select at least one service";
+        var noteText = noteInput.value.trim() || "No extra notes added yet.";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteText;
+
+        var subject = encodeURIComponent("Concrete Estimate Request - " + (selectedServices[0] || "Project Inquiry"));
+        var body = encodeURIComponent(
+          "Hi Willis,\n\nI would like to request an estimate from Bearcat Concrete Construction:\n\n" +
+          "Services: " + (selectedServices.length ? selectedServices.join(", ") : "Not specified") + "\n" +
+          "Timing: " + selectedTiming + "\n" +
+          "Project Notes: " + (noteInput.value.trim() || "None") + "\n\n" +
+          "Thank you!"
+        );
+        emailLinkEl.setAttribute("href", "mailto:bearcatconstruction83@hotmail.com?subject=" + subject + "&body=" + body);
+      }
+
+      serviceButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var service = btn.getAttribute("data-service");
+          var idx = selectedServices.indexOf(service);
+          var checkBox = btn.querySelector(".chip-check");
+
+          if (idx > -1) {
+            selectedServices.splice(idx, 1);
+            btn.classList.remove("is-selected");
+            btn.setAttribute("aria-pressed", "false");
+            if (checkBox) checkBox.innerHTML = "";
+          } else {
+            selectedServices.push(service);
+            btn.classList.add("is-selected");
+            btn.setAttribute("aria-pressed", "true");
+            if (checkBox) checkBox.innerHTML = "&#10003;";
+          }
+          refreshEstimateSummary();
+        });
+      });
+
+      timingButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          timingButtons.forEach(function (other) {
+            other.classList.remove("is-selected");
+            other.setAttribute("aria-checked", "false");
+          });
+          btn.classList.add("is-selected");
+          btn.setAttribute("aria-checked", "true");
+          selectedTiming = btn.getAttribute("data-timing");
+          refreshEstimateSummary();
+        });
+      });
+
+      noteInput.addEventListener("input", refreshEstimateSummary);
+
+      copyBtn.addEventListener("click", function () {
+        var text = buildSummaryText();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyFeedback.textContent = "Summary copied. Ready to paste in a text or email.";
+            setTimeout(function () { copyFeedback.textContent = ""; }, 3500);
+          }).catch(function () {
+            copyFeedback.textContent = "Please use the Email or Call button above.";
+          });
+        } else {
+          var temp = document.createElement("textarea");
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand("copy");
+            copyFeedback.textContent = "Summary copied. Ready to paste in a text or email.";
+            setTimeout(function () { copyFeedback.textContent = ""; }, 3500);
+          } catch (e) {
+            copyFeedback.textContent = "Please use the Email or Call button above.";
+          }
+          document.body.removeChild(temp);
+        }
+      });
+
+      refreshEstimateSummary();
+
+      // 3. FAQ Accordion
+      var faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach(function (item) {
+        var trigger = item.querySelector(".faq-trigger");
+        trigger.addEventListener("click", function () {
+          var isOpen = item.classList.contains("is-open");
+          faqItems.forEach(function (other) {
+            other.classList.remove("is-open");
+            other.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

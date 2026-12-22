@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topeka Electric Services | Electrician in Topeka, KS</title>
+  <meta name="description" content="Topeka Electric Services at 2919 SW Topeka Blvd, Topeka, KS. Electrical repairs, panel upgrades, lighting installation, troubleshooting, and EV charger installs. Open daily 7:00 AM – 8:00 PM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-soft: #e0f2fe;
+      --accent-ink: #ffffff;
+      --hero-bg: #0f172a;
+      --border: #e2e8f0;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --closed: #b91c1c;
+      --closed-bg: #fee2e2;
+      --radius: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 30px -10px rgba(15, 23, 42, 0.12);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Editorial Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--hero-bg);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-nav a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--accent);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 9px;
+      transition: background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Full-bleed Navy Editorial Hero */
+    .hero {
+      position: relative;
+      background-color: var(--hero-bg);
+      background-image:
+        radial-gradient(circle at 20% 25%, rgba(2, 132, 199, 0.28), transparent 52%),
+        radial-gradient(circle at 82% 75%, rgba(56, 189, 248, 0.18), transparent 48%),
+        linear-gradient(180deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.98) 100%);
+      color: #ffffff;
+      padding: 76px 0 84px;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 40%, transparent 85%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .trust-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #f8fafc;
+    }
+
+    .stars-inline {
+      color: #fbbf24;
+      letter-spacing: 1px;
+      font-size: 0.92rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+    }
+
+    .status-pill.is-closed .status-dot {
+      background: #f87171;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 5vw, 3.45rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.02rem, 2.2vw, 1.2rem);
+      color: #cbd5e1;
+      max-width: 630px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      transition: background 0.15s ease;
+    }
+
+    .btn-secondary-dark:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.92rem;
+      color: #94a3b8;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Section Shared */
+    .section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Trust Snapshot & Customer Reviews */
+    .snapshot-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+
+    .snapshot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .snapshot-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .snapshot-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .snapshot-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-stars {
+      color: #f59e0b;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+
+    .review-time {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      margin: 0;
+      color: var(--ink);
+      font-size: 0.97rem;
+      line-height: 1.65;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .author-initial {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Interactive Quick Estimate Widget */
+    .estimate-shell {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .estimate-form-card,
+    .estimate-summary-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .estimate-summary-card {
+      background: var(--hero-bg);
+      color: #ffffff;
+      border-color: #1e293b;
+      box-shadow: var(--shadow-md);
+    }
+
+    .field-block {
+      margin-bottom: 22px;
+    }
+
+    .field-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .service-chip.is-selected {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .urgency-group {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .urgency-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .urgency-btn.is-selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-hover);
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 92px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+      background: var(--surface);
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+
+    .summary-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .summary-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      margin-bottom: 18px;
+      white-space: pre-line;
+      line-height: 1.55;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-copy {
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.94rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-copy:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .copy-feedback {
+      min-height: 20px;
+      font-size: 0.84rem;
+      color: #7dd3fc;
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    /* Hours & Embedded Map */
+    .hours-map-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .hours-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hours-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .live-badge.is-closed {
+      background: var(--closed-bg);
+      color: var(--closed);
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 6px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .hours-list li.is-today {
+      color: var(--ink);
+      font-weight: 700;
+      background: var(--accent-soft);
+      border-radius: 6px;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .contact-link {
+      color: var(--accent);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 390px;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 14px 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: var(--muted);
+      background: var(--surface);
+    }
+
+    /* Visual Service Strip (CSS & Inline SVG, zero <img> tags) */
+    .services-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 52px;
+    }
+
+    .service-tile {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .service-tile:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .service-tile h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .service-tile p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 18px 20px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .faq-chevron {
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+      color: var(--accent);
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--hero-bg);
+      color: #cbd5e1;
+      padding: 40px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Action Bar (< 740px) */
+    .mobile-sticky-bar {
+      display: none;
+    }
+
+    @media (max-width: 960px) {
+      .estimate-shell,
+      .hours-map-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 74px;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 54px 0 60px;
+      }
+
+      .snapshot-bar,
+      .reviews-grid,
+      .services-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .urgency-group {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-sticky-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background: #ffffff;
+        border-top: 1px solid var(--border);
+        padding: 10px 14px;
+        box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+      }
+
+      .mobile-bar-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        padding: 12px 10px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        text-align: center;
+      }
+
+      .mobile-bar-primary {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+
+      .mobile-bar-secondary {
+        background: var(--bg);
+        color: var(--ink);
+        border: 1px solid var(--border);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </span>
+        <span>Topeka Electric Services</span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#reviews">Reviews</a>
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#hours-map">Hours &amp; Map</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="mailto:brandon.electricalpros@gmail.com?subject=Electrical%20Service%20Inquiry%20-%20Topeka" class="header-cta">
+        Email for Service
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="trust-pill-row">
+          <span class="trust-badge">
+            <span class="stars-inline" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>4.5 rating &middot; 11 Google reviews</span>
+          </span>
+          <span id="hero-status-pill" class="status-pill" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status-text">Checking hours...</span>
+          </span>
+        </div>
+
+        <h1>Dependable Electrical Work in Topeka, KS</h1>
+        <p class="hero-subtitle">
+          Serving Topeka homes and properties from 2919 SW Topeka Blvd with safe electrical repairs, panel upgrades, lighting installation, troubleshooting, and EV charger installs.
+        </p>
+
+        <div class="hero-actions">
+          <a href="mailto:brandon.electricalpros@gmail.com?subject=Electrical%20Service%20Request%20-%20Topeka" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            Email for Service
+          </a>
+          <a href="https://maps.google.com/?cid=4796095172316241701&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Get Directions
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>2919 SW Topeka Blvd, Topeka, KS 66611</span>
+          <span>&bull;</span>
+          <span>Open Daily: 7:00 AM &ndash; 8:00 PM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Snapshot & Customer Reviews -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Customer Feedback</span>
+          <h2>What Topeka Customers Say</h2>
+          <p>Verified Google reviews highlighting punctual arrivals, safe troubleshooting, fair pricing, and sticking with the job until it is done right.</p>
+        </div>
+
+        <div class="snapshot-bar">
+          <div class="snapshot-card">
+            <div class="snapshot-label">Google Rating</div>
+            <div class="snapshot-value">4.5 / 5.0</div>
+            <div class="snapshot-sub">Based on 11 customer reviews</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-label">Operating Hours</div>
+            <div class="snapshot-value">7:00 AM &ndash; 8:00 PM</div>
+            <div class="snapshot-sub">Open Monday through Sunday</div>
+          </div>
+          <div class="snapshot-card">
+            <div class="snapshot-label">Local Dispatch</div>
+            <div class="snapshot-value">Topeka, KS 66611</div>
+            <div class="snapshot-sub">2919 SW Topeka Blvd</div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">4 years ago</span>
+              </div>
+              <p class="review-text">
+                "I rarely find a place with excellent service and I also rarely leave good reviews but I have to say Ace did a great job. Jordan and Nathan were on time and did not leave until the job was completed and it was their first time installing a extreme dog fence transmitter (there is a much to this story but too long to tell; let's just say it wasn't just installing a transmitter) and not all the parts came with it, but with Jordan's patience and persistence the job got done and I now have a happy dog who is out of doggy jail and can now roam free again! Thank you!"
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-initial" aria-hidden="true">C</span>
+              <span>Cindy Davis</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">5 years ago</span>
+              </div>
+              <p class="review-text">
+                "Great service! They were able to fix all the problems we had. Kind workers, would definitely give them a call if you need anything electrical fixed."
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-initial" aria-hidden="true">L</span>
+              <span>Lovely World</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">6 years ago</span>
+              </div>
+              <p class="review-text">
+                "Very knowledgeable, provided safe solutions to my situation. Pricing was more than reasonable. Will always call them first for any electrical repairs and upgrades I need."
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-initial" aria-hidden="true">T</span>
+              <span>Tracy Nicholson</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">7 years ago</span>
+              </div>
+              <p class="review-text">
+                "They are just the people to call when You need the experts on the Job ... Make the right call"
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-initial" aria-hidden="true">J</span>
+              <span>Jason Weidman</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Widget -->
+    <section id="estimate" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Request a Quote</span>
+          <h2>Quick Service Estimate Builder</h2>
+          <p>Select the electrical work you need, choose your preferred timing, and add a brief note to generate a ready-to-send summary for Topeka Electric Services.</p>
+        </div>
+
+        <div class="estimate-shell">
+          <div class="estimate-form-card">
+            <div class="field-block">
+              <span class="field-label">1. Select one or more electrical services</span>
+              <div class="chip-grid" id="service-chips">
+                <button type="button" class="service-chip is-selected" data-service="Panel Upgrade" aria-pressed="true">Panel Upgrade</button>
+                <button type="button" class="service-chip" data-service="Outlet & Switch Repair" aria-pressed="false">Outlet &amp; Switch Repair</button>
+                <button type="button" class="service-chip" data-service="Lighting Installation" aria-pressed="false">Lighting Installation</button>
+                <button type="button" class="service-chip" data-service="Troubleshooting" aria-pressed="false">Troubleshooting</button>
+                <button type="button" class="service-chip" data-service="EV Charger Install" aria-pressed="false">EV Charger Install</button>
+              </div>
+            </div>
+
+            <div class="field-block">
+              <span class="field-label">2. Preferred timing</span>
+              <div class="urgency-group" id="urgency-group">
+                <button type="button" class="urgency-btn is-selected" data-urgency="Today" aria-pressed="true">Today</button>
+                <button type="button" class="urgency-btn" data-urgency="This Week" aria-pressed="false">This Week</button>
+                <button type="button" class="urgency-btn" data-urgency="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="field-block">
+              <label for="estimate-note" class="field-label">3. Project details (optional)</label>
+              <textarea id="estimate-note" class="note-input" placeholder="Example: Breaker keeps tripping in the garage, or looking to add a 240V outlet for an EV charger in Topeka..."></textarea>
+            </div>
+          </div>
+
+          <div class="estimate-summary-card">
+            <h3 class="summary-title">Your Request Summary</h3>
+            <div id="summary-preview" class="summary-box" aria-live="polite"></div>
+            <div class="summary-actions">
+              <a id="mailto-summary-btn" href="mailto:brandon.electricalpros@gmail.com" class="btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                Send Request via Email
+              </a>
+              <button type="button" id="copy-summary-btn" class="btn-copy">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                Copy Summary to Clipboard
+              </button>
+            </div>
+            <div id="copy-feedback" class="copy-feedback" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Embedded Map -->
+    <section id="hours-map" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Hours &amp; Location</span>
+          <h2>Visit or Reach Us in Topeka</h2>
+          <p>Open seven days a week with straightforward hours from morning until evening.</p>
+        </div>
+
+        <div class="hours-map-grid">
+          <div class="hours-card">
+            <div>
+              <div class="hours-header">
+                <h3>Weekly Hours</h3>
+                <span id="hours-live-badge" class="live-badge" aria-live="polite">Checking status...</span>
+              </div>
+              <ul id="hours-list" class="hours-list" style="margin-top: 14px;"></ul>
+            </div>
+
+            <div class="contact-details">
+              <div>
+                <strong>Address:</strong> 2919 SW Topeka Blvd, Topeka, KS 66611, USA
+              </div>
+              <div>
+                <strong>Email:</strong>
+                <a class="contact-link" href="mailto:brandon.electricalpros@gmail.com">brandon.electricalpros@gmail.com</a>
+              </div>
+              <div>
+                <strong>Facebook:</strong>
+                <a class="contact-link" href="https://www.facebook.com/brandon.electricalpros/" target="_blank" rel="noopener noreferrer">facebook.com/brandon.electricalpros</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              src="https://maps.google.com/maps?q=2919+SW+Topeka+Blvd%2C+Topeka%2C+KS+66611%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Business Location Map"
+              allowfullscreen>
+            </iframe>
+            <div class="map-footer">
+              <span>2919 SW Topeka Blvd, Topeka, KS 66611</span>
+              <a class="contact-link" href="https://maps.google.com/?cid=4796095172316241701&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+                Open in Google Maps &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Strip & FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Services Covered</span>
+          <h2>Common Electrical Jobs We Handle</h2>
+          <p>Practical residential and light commercial electrical service across Topeka.</p>
+        </div>
+
+        <div class="services-strip">
+          <div class="service-tile">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                <line x1="9" y1="8" x2="15" y2="8"></line>
+                <line x1="9" y1="12" x2="15" y2="12"></line>
+                <line x1="9" y1="16" x2="15" y2="16"></line>
+              </svg>
+            </span>
+            <h3>Panel Upgrade</h3>
+            <p>Service panel replacements and breaker capacity updates for older or expanding homes.</p>
+          </div>
+
+          <div class="service-tile">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22v-5"></path>
+                <path d="M9 8V2"></path>
+                <path d="M15 8V2"></path>
+                <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"></path>
+              </svg>
+            </span>
+            <h3>Outlet &amp; Switch Repair</h3>
+            <p>Fixing loose receptacles, dead outlets, GFCI protection, and worn wall switches.</p>
+          </div>
+
+          <div class="service-tile">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+              </svg>
+            </span>
+            <h3>Lighting Installation</h3>
+            <p>Interior fixtures, recessed lighting, ceiling fans, and exterior security lighting.</p>
+          </div>
+
+          <div class="service-tile">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </span>
+            <h3>Troubleshooting</h3>
+            <p>Tracking down tripping breakers, flickering lights, and partial power loss safely.</p>
+          </div>
+
+          <div class="service-tile">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <h3>EV Charger Install</h3>
+            <p>Dedicated 240V circuits and Level 2 home charger hookups in your garage or driveway.</p>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Electrical Service FAQ</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What hours is Topeka Electric Services available?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              We are open every day of the week—Monday through Sunday—from 7:00 AM to 8:00 PM Central Time, making it easy to schedule repairs or upgrades around your workday or weekend.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I request an estimate for an electrical repair or panel upgrade?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Use the Quick Service Estimate Builder above to pick the services you need and your timing, then click "Send Request via Email" or email us directly at brandon.electricalpros@gmail.com with a short description of the issue.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can you troubleshoot tripping breakers or outlets that stopped working?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Yes. Electrical troubleshooting and outlet &amp; switch repairs are among our core services. We inspect the circuit, pinpoint the fault, and complete a safe repair before wrapping up.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you install home EV chargers and upgrade older panels?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Yes. We check your existing electrical panel capacity and handle both panel upgrades and dedicated circuit installations for home EV chargers in the Topeka area.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Topeka Electric Services</strong> &middot; 2919 SW Topeka Blvd, Topeka, KS 66611, USA
+      </div>
+      <div class="footer-links">
+        <a href="mailto:brandon.electricalpros@gmail.com">brandon.electricalpros@gmail.com</a>
+        <a href="https://www.facebook.com/brandon.electricalpros/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://maps.google.com/?cid=4796095172316241701&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar (< 740px) -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick mobile actions">
+    <a href="mailto:brandon.electricalpros@gmail.com?subject=Electrical%20Service%20Request%20-%20Topeka" class="mobile-bar-btn mobile-bar-primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+      Email Us
+    </a>
+    <a href="https://maps.google.com/?cid=4796095172316241701&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn mobile-bar-secondary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      Directions
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status & Hours Renderer (America/Chicago)
+      const HOURS_DATA = [
+        "Monday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+        "Tuesday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+        "Wednesday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+        "Thursday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+        "Friday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+        "Saturday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+        "Sunday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM"
+      ];
+
+      function normalizeStr(str) {
+        return str.replace(/[\u202f\u2009\u00a0]/g, " ").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        const match = normalizeStr(timeStr).match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        let hours = parseInt(match[1], 10);
+        const minutes = parseInt(match[2], 10);
+        const period = match[3].toUpperCase();
+        if (period === "PM" && hours !== 12) hours += 12;
+        if (period === "AM" && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function getChicagoTimeParts() {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "numeric",
+          hour12: false
+        });
+        const parts = formatter.formatToParts(now);
+        const map = {};
+        parts.forEach(function (p) {
+          map[p.type] = p.value;
+        });
+        let hour = parseInt(map.hour, 10);
+        if (hour === 24) hour = 0;
+        const minute = parseInt(map.minute, 10);
+        return {
+          weekday: map.weekday,
+          minutesNow: hour * 60 + minute
+        };
+      }
+
+      function evaluateOpenStatus() {
+        const current = getChicagoTimeParts();
+        const hoursListEl = document.getElementById("hours-list");
+        const heroPill = document.getElementById("hero-status-pill");
+        const heroText = document.getElementById("hero-status-text");
+        const cardBadge = document.getElementById("hours-live-badge");
+
+        let isOpen = false;
+        let statusMessage = "Closed now";
+
+        if (hoursListEl) {
+          hoursListEl.innerHTML = "";
+        }
+
+        HOURS_DATA.forEach(function (entry) {
+          const colonIdx = entry.indexOf(":");
+          const dayName = entry.slice(0, colonIdx).trim();
+          const rangeText = normalizeStr(entry.slice(colonIdx + 1));
+          const isToday = dayName.toLowerCase() === current.weekday.toLowerCase();
+
+          if (hoursListEl) {
+            const li = document.createElement("li");
+            if (isToday) li.classList.add("is-today");
+            const daySpan = document.createElement("span");
+            daySpan.textContent = dayName;
+            const timeSpan = document.createElement("span");
+            timeSpan.textContent = rangeText;
+            li.appendChild(daySpan);
+            li.appendChild(timeSpan);
+            hoursListEl.appendChild(li);
+          }
+
+          if (isToday) {
+            if (/open 24 hours/i.test(rangeText)) {
+              isOpen = true;
+              statusMessage = "Open 24 hours";
+            } else if (/closed/i.test(rangeText)) {
+              isOpen = false;
+              statusMessage = "Closed today";
+            } else {
+              const segments = rangeText.split(/\s*[\u2013\u2014-]\s*/);
+              if (segments.length === 2) {
+                const openMin = parseTimeToMinutes(segments[0]);
+                const closeMin = parseTimeToMinutes(segments[1]);
+                if (openMin !== null && closeMin !== null) {
+                  if (closeMin >= openMin) {
+                    isOpen = current.minutesNow >= openMin && current.minutesNow < closeMin;
+                  } else {
+                    isOpen = current.minutesNow >= openMin || current.minutesNow < closeMin;
+                  }
+                  statusMessage = isOpen
+                    ? "Open now \u00b7 Closes " + segments[1]
+                    : "Closed now \u00b7 Opens " + segments[0];
+                }
+              }
+            }
+          }
+        });
+
+        if (heroPill && heroText) {
+          heroPill.classList.toggle("is-closed", !isOpen);
+          heroText.textContent = statusMessage + " (CT)";
+        }
+
+        if (cardBadge) {
+          cardBadge.classList.toggle("is-closed", !isOpen);
+          cardBadge.textContent = isOpen ? "Open Now" : "Closed Now";
+        }
+      }
+
+      evaluateOpenStatus();
+      setInterval(evaluateOpenStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector Widget
+      const serviceChips = document.querySelectorAll("#service-chips .service-chip");
+      const urgencyBtns = document.querySelectorAll("#urgency-group .urgency-btn");
+      const noteInput = document.getElementById("estimate-note");
+      const summaryPreview = document.getElementById("summary-preview");
+      const mailtoBtn = document.getElementById("mailto-summary-btn");
+      const copyBtn = document.getElementById("copy-summary-btn");
+      const copyFeedback = document.getElementById("copy-feedback");
+
+      const state = {
+        services: ["Panel Upgrade"],
+        urgency: "Today",
+        note: ""
+      };
+
+      function buildSummaryText() {
+        const chosen = state.services.length > 0 ? state.services.join(", ") : "General Electrical Inquiry";
+        const noteLine = state.note.trim() ? state.note.trim() : "No extra notes provided.";
+        return (
+          "Business: Topeka Electric Services (2919 SW Topeka Blvd, Topeka, KS)\n" +
+          "Services Requested: " + chosen + "\n" +
+          "Preferred Timing: " + state.urgency + "\n" +
+          "Project Note: " + noteLine
+        );
+      }
+
+      function updateEstimateUI() {
+        const summary = buildSummaryText();
+        summaryPreview.textContent = summary;
+
+        const subject = encodeURIComponent(
+          "Service Request (" + (state.services[0] || "Electrical") + ") - Topeka Electric Services"
+        );
+        const body = encodeURIComponent(
+          "Hello Topeka Electric Services,\n\nI would like to request an estimate:\n\n" +
+          summary +
+          "\n\nThank you!"
+        );
+        mailtoBtn.setAttribute(
+          "href",
+          "mailto:brandon.electricalpros@gmail.com?subject=" + subject + "&body=" + body
+        );
+      }
+
+      serviceChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          const svc = chip.getAttribute("data-service");
+          const idx = state.services.indexOf(svc);
+          if (idx === -1) {
+            state.services.push(svc);
+            chip.classList.add("is-selected");
+            chip.setAttribute("aria-pressed", "true");
+          } else {
+            state.services.splice(idx, 1);
+            chip.classList.remove("is-selected");
+            chip.setAttribute("aria-pressed", "false");
+          }
+          updateEstimateUI();
+        });
+      });
+
+      urgencyBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.urgency = btn.getAttribute("data-urgency");
+          urgencyBtns.forEach(function (other) {
+            const active = other === btn;
+            other.classList.toggle("is-selected", active);
+            other.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+          updateEstimateUI();
+        });
+      });
+
+      noteInput.addEventListener("input", function () {
+        state.note = noteInput.value;
+        updateEstimateUI();
+      });
+
+      copyBtn.addEventListener("click", function () {
+        const text = buildSummaryText();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyFeedback.textContent = "Summary copied to clipboard.";
+            setTimeout(function () {
+              copyFeedback.textContent = "";
+            }, 3000);
+          }).catch(function () {
+            copyFeedback.textContent = "Unable to copy automatically. Please copy from the box above.";
+          });
+        } else {
+          copyFeedback.textContent = "Please select and copy the summary text above.";
+        }
+      });
+
+      updateEstimateUI();
+
+      // 3. FAQ Accordion
+      const faqItems = document.querySelectorAll("#faq-list .faq-item");
+      faqItems.forEach(function (item) {
+        const trigger = item.querySelector(".faq-trigger");
+        trigger.addEventListener("click", function () {
+          const isOpen = item.classList.contains("is-open");
+          faqItems.forEach(function (other) {
+            other.classList.remove("is-open");
+            other.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

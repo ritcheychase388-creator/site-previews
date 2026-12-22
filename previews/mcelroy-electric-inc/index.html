@@ -1,0 +1,3299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>McElroy Electric Inc | Electrician in Topeka, KS</title>
+  <meta name="description" content="McElroy Electric Inc on SW Topeka Blvd in Topeka, KS. Electrical repairs, lighting installation, panel upgrades, and troubleshooting. Call (785) 266-7111.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcfbf7;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #15803d;
+      --accent-hover: #166534;
+      --accent-ink: #ffffff;
+      --hero-bg: #14532d;
+      --border: #e7e5e4;
+      --soft-green: #f0fdf4;
+      --soft-green-border: #bbf7d0;
+      --warn-bg: #fef2f2;
+      --warn-ink: #991b1b;
+      --warn-border: #fecaca;
+      --radius: 14px;
+      --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);
+      --shadow-md: 0 14px 34px rgba(20, 83, 45, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, iframe, svg {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 0.65rem;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header */
+    .site-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .header-nav a {
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .header-nav a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.3rem;
+      border-radius: 9px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-light {
+      background-color: var(--surface);
+      color: var(--hero-bg);
+    }
+
+    .btn-light:hover {
+      background-color: #f5f5f4;
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-outline {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background-color: #fafaf9;
+    }
+
+    /* Hero: Asymmetric Overlapping Grid */
+    .hero-section {
+      padding: 2rem 0 3.25rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .hero-panel {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 2.25rem 1.75rem;
+      position: relative;
+      z-index: 2;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #bbf7d0;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-panel h1 {
+      color: #ffffff;
+      font-size: clamp(1.95rem, 4vw, 2.9rem);
+      margin-bottom: 1rem;
+    }
+
+    .hero-lead {
+      color: #e7e5e4;
+      font-size: 1.08rem;
+      max-width: 52ch;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.85rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.92rem;
+    }
+
+    .hero-meta-item strong {
+      display: block;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .hero-meta-item span {
+      color: #d6d3d1;
+    }
+
+    .hero-collage {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .hero-photo-frame {
+      background-color: var(--surface);
+      padding: 0.65rem;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .hero-photo-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 0.4rem 0.25rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .hero-rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background-color: var(--soft-green);
+      color: var(--hero-bg);
+      border: 1px solid var(--soft-green-border);
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    /* Section Shell */
+    .section {
+      padding: 3rem 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2rem;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+    }
+
+    .section-header p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    /* Section 1: Live Hours & Neighborhood Coverage */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      border: 1px solid var(--border);
+    }
+
+    .status-banner.is-open {
+      background-color: var(--soft-green);
+      border-color: var(--soft-green-border);
+      color: var(--hero-bg);
+    }
+
+    .status-banner.is-closed {
+      background-color: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: currentColor;
+      flex-shrink: 0;
+    }
+
+    .status-detail {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.55rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-list li.is-today {
+      background-color: #f5f5f4;
+      border-radius: 6px;
+      font-weight: 700;
+      border-bottom-color: transparent;
+    }
+
+    .coverage-list {
+      list-style: none;
+      margin: 1rem 0 1.25rem;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.65rem;
+    }
+
+    .coverage-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .contact-strip {
+      display: grid;
+      gap: 0.65rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 0.75rem;
+    }
+
+    .contact-row strong {
+      min-width: 74px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Section 2: Quick Estimate Builder */
+    .builder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .builder-step {
+      margin-bottom: 1.5rem;
+    }
+
+    .builder-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .builder-label {
+      display: block;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.65rem;
+      color: var(--ink);
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .service-chip {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.6rem 0.95rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip[aria-pressed="true"] {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-color: var(--hero-bg);
+    }
+
+    .timing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.65rem 0.75rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background-color: var(--soft-green);
+      color: var(--hero-bg);
+      border-color: var(--accent);
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 92px;
+      padding: 0.75rem 0.9rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1rem;
+      color: var(--ink);
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background-color: var(--surface);
+    }
+
+    .summary-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .summary-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .summary-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1.15rem;
+      font-size: 0.96rem;
+    }
+
+    .summary-row {
+      margin-bottom: 0.65rem;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-row strong {
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: block;
+    }
+
+    .summary-actions {
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .copy-feedback {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      min-height: 1.25rem;
+    }
+
+    /* Section 3: Reviews & Photo Showcase */
+    .reviews-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .rating-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .rating-score {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .rating-number {
+      font-family: 'Fraunces', serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: var(--hero-bg);
+      line-height: 1;
+    }
+
+    .stars {
+      color: #ca8a04;
+      letter-spacing: 0.08em;
+      font-size: 1.05rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-time {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      font-size: 0.96rem;
+      color: var(--ink);
+      white-space: pre-line;
+      margin-bottom: 0;
+    }
+
+    .showcase-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1fr;
+      margin-top: 1.5rem;
+    }
+
+    .showcase-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .showcase-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Section 4: Embedded Map & FAQ */
+    .map-faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    .map-frame-wrap {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 320px;
+      border: 0;
+    }
+
+    .map-caption {
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .faq-item {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 1rem 1.15rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-trigger:hover {
+      background-color: #f5f5f4;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      background-color: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .faq-panel {
+      padding: 0 1.15rem 1rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--hero-bg);
+      color: #e7e5e4;
+      padding: 2.5rem 0 5.5rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .footer-title {
+      font-family: 'Fraunces', serif;
+      color: #ffffff;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .site-footer a {
+      color: #bbf7d0;
+    }
+
+    .footer-bottom {
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.88rem;
+      color: #d6d3d1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 0.65rem 1rem;
+      box-shadow: 0 -6px 20px rgba(28, 25, 23, 0.12);
+      display: flex;
+      gap: 0.65rem;
+    }
+
+    .mobile-call-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 0.75rem 0.9rem;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+    }
+
+    .mobile-call-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .mobile-call-secondary {
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 740px) {
+      .header-nav {
+        display: flex;
+      }
+
+      .mobile-call-bar {
+        display: none;
+      }
+
+      .site-footer {
+        padding-bottom: 2.5rem;
+      }
+
+      .coverage-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .builder-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .showcase-card {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .showcase-card img {
+        height: 100%;
+        min-height: 290px;
+      }
+
+      .map-faq-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 0;
+      }
+
+      .hero-panel {
+        padding: 3rem 2.75rem;
+        margin-right: -2.25rem;
+      }
+
+      .hero-collage {
+        margin-left: -0.75rem;
+        transform: translateY(14px);
+      }
+
+      .hero-photo-frame img {
+        height: 390px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-name">McElroy Electric Inc</span>
+        <span class="brand-sub">3300 SW Topeka Blvd, Topeka, KS</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#hours">Hours &amp; Coverage</a>
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location-faq">Map &amp; FAQ</a>
+      </nav>
+      <a class="header-cta" href="tel:7852667111" aria-label="Call McElroy Electric Inc at (785) 266-7111">
+        Call (785) 266-7111
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO: Asymmetric Overlapping Grid -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-panel">
+            <span class="hero-eyebrow">Topeka, Kansas &bull; Electrician</span>
+            <h1>Dependable electrical work for Topeka homes and businesses.</h1>
+            <p class="hero-lead">
+              Located at 3300 SW Topeka Blvd, McElroy Electric Inc handles troubleshooting, lighting installation, panel upgrades, and everyday electrical repairs across Topeka, KS.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="tel:7852667111">Call (785) 266-7111</a>
+              <a class="btn btn-outline-light" href="#estimate">Build a Service Request</a>
+            </div>
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <strong>Address</strong>
+                <span>3300 SW Topeka Blvd, Topeka, KS 66611</span>
+              </div>
+              <div class="hero-meta-item">
+                <strong>Weekday Hours</strong>
+                <span>Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</span>
+              </div>
+              <div class="hero-meta-item">
+                <strong>Google Rating</strong>
+                <span>4.2 out of 5 (20 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-collage">
+            <div class="hero-photo-frame">
+              <img src="photo1.jpg" alt="McElroy Electric Inc service work in Topeka, KS">
+              <div class="hero-photo-caption">
+                <span>McElroy Electric Inc &bull; Topeka, KS</span>
+                <span class="hero-rating-pill">&#9733; 4.2 (20 Google reviews)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Live Hours & Neighborhood Coverage -->
+    <section id="hours" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Hours &amp; Local Coverage</span>
+          <h2>Current Shop Status &amp; Topeka Service Area</h2>
+          <p>Checked live in Central Time (Topeka, KS). Call during business hours to schedule an assessment or repair.</p>
+        </div>
+
+        <div class="coverage-grid">
+          <div class="card">
+            <div id="live-status-banner" class="status-banner" role="status" aria-live="polite">
+              <div class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="live-status-text">Checking hours...</span>
+              </div>
+              <span id="live-status-detail" class="status-detail"></span>
+            </div>
+
+            <ul id="hours-list" class="hours-list" aria-label="Weekly Business Hours"></ul>
+          </div>
+
+          <div class="card">
+            <h3>Serving Topeka &amp; Nearby Areas</h3>
+            <p style="color: var(--muted);">
+              From our shop on SW Topeka Blvd, our electricians serve residential and commercial properties throughout Topeka and surrounding Shawnee County neighborhoods.
+            </p>
+            <ul class="coverage-list">
+              <li>&#10003; South &amp; Central Topeka</li>
+              <li>&#10003; Westboro &amp; Potwin</li>
+              <li>&#10003; Gage Park &amp; Crestview</li>
+              <li>&#10003; Downtown Topeka</li>
+              <li>&#10003; North Topeka (NOTO)</li>
+              <li>&#10003; Shawnee County</li>
+            </ul>
+            <div class="contact-strip">
+              <div class="contact-row">
+                <strong>Phone</strong>
+                <a href="tel:7852667111">(785) 266-7111</a>
+              </div>
+              <div class="contact-row">
+                <strong>Email</strong>
+                <a href="mailto:grant.sillmon@mcelroys.com">grant.sillmon@mcelroys.com</a>
+              </div>
+              <div class="contact-row">
+                <strong>Address</strong>
+                <span>3300 SW Topeka Blvd, Topeka, KS 66611, USA</span>
+              </div>
+              <div class="contact-row">
+                <strong>Facebook</strong>
+                <a href="https://www.facebook.com/mcelroyelectric" target="_blank" rel="noopener noreferrer">facebook.com/mcelroyelectric</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Quick Estimate Builder -->
+    <section id="estimate" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Quick Estimate Builder</span>
+          <h2>Outline Your Electrical Job Before You Call</h2>
+          <p>Select one or more services, choose your preferred timing, and add a brief note. Your summary updates automatically so you can email or call with clear details.</p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="card">
+            <div class="builder-step">
+              <span class="builder-label">1. Select electrical services needed</span>
+              <div class="chip-grid" id="service-chips" role="group" aria-label="Electrical Services">
+                <button type="button" class="service-chip" data-service="Panel Upgrade" aria-pressed="true">&#10003; Panel Upgrade</button>
+                <button type="button" class="service-chip" data-service="Outlet &amp; Switch Repair" aria-pressed="false">Outlet &amp; Switch Repair</button>
+                <button type="button" class="service-chip" data-service="Lighting Installation" aria-pressed="false">Lighting Installation</button>
+                <button type="button" class="service-chip" data-service="Troubleshooting" aria-pressed="false">Troubleshooting</button>
+                <button type="button" class="service-chip" data-service="EV Charger Install" aria-pressed="false">EV Charger Install</button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <span class="builder-label">2. Preferred timing</span>
+              <div class="timing-grid" id="timing-buttons" role="group" aria-label="Preferred Timing">
+                <button type="button" class="timing-btn" data-timing="Today" aria-pressed="false">Today</button>
+                <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+                <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <label class="builder-label" for="estimate-note">3. Brief note about the issue or project</label>
+              <textarea id="estimate-note" class="note-input" placeholder="Example: Kitchen under-cabinet lighting or breaker tripping on upstairs outlets."></textarea>
+            </div>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Request Summary</h3>
+            <div class="summary-box">
+              <div class="summary-row">
+                <strong>Selected Services</strong>
+                <span id="summary-services">Panel Upgrade</span>
+              </div>
+              <div class="summary-row">
+                <strong>Timing</strong>
+                <span id="summary-timing">This Week</span>
+              </div>
+              <div class="summary-row">
+                <strong>Project Note</strong>
+                <span id="summary-note">No additional notes added.</span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a id="summary-call-link" class="btn btn-primary" href="tel:7852667111">Call (785) 266-7111</a>
+              <a id="summary-email-link" class="btn btn-outline" href="mailto:grant.sillmon@mcelroys.com">Send Request via Email</a>
+              <button type="button" id="copy-summary-btn" class="btn btn-outline">Copy Summary to Clipboard</button>
+              <div id="copy-feedback" class="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Reviews & Photo Showcase -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Customer Feedback</span>
+          <h2>Recent Google Reviews from Topeka Customers</h2>
+          <p>Verified Google reviews for McElroy Electric Inc.</p>
+        </div>
+
+        <div class="rating-summary">
+          <div class="rating-score">
+            <span class="rating-number">4.2</span>
+            <div>
+              <div class="stars" aria-label="4.2 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <div style="font-size: 0.94rem; color: var(--muted);">Based on 20 Google reviews</div>
+            </div>
+          </div>
+          <a class="btn btn-outline" href="https://maps.google.com/?cid=5429821393030168658&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+            View on Google Maps
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-head">
+                <span class="review-author">Amy Smith</span>
+                <span class="review-time">4 weeks ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text" style="margin-top: 0.6rem;">We had McElroy Electric come out to evaluate our Generac whole home generator that hadn’t been working. We just wanted an estimate to see what it would cost to fix the problem and what our options were. There were melted wires where the electrical box was mounted in our storage room.  Wathan Moylan came out 08-14-2026 and assessed it and left. We never heard back from him, so we figured they couldn’t do the work or didn’t know how to fix the problem. We then got a phone call from an office staff person at McElroy Electric in November asking if we wanted their guy to come work on it. We explained that they never gave us a bid or options. They didn’t discuss anything with us or get back to us. Three months from the initial appointment we got a bill, but then I got a call from Chris who explained there had been changes in staffing and he wanted to make things right. He apologized for them not getting back to us and said the bill was an error. He was very professional and nice and he did take responsibility and made it right. I appreciate a company that is honest and does the right thing.</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-head">
+                <span class="review-author">Ryan M.K.</span>
+                <span class="review-time">4 months ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text" style="margin-top: 0.6rem;">Wathan provided excellent service quickly and was able to explain the problems assessed and what work he had done to resolve our electrical issue with ease. Much appreciated the level of professionalism and speed for which he was able to resolve and explain why we were experiencing the issues with the lighting that we were in two of our rooms ceiling fixtures! Thanks again (:</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-head">
+                <span class="review-author">Connie Russell</span>
+                <span class="review-time">9 months ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text" style="margin-top: 0.6rem;">McElroys never disappoints.  Several weeks ago, they sent Wathan Moylan out to install under counting lighting in my kitchen.  He did an awesome job, installing, his professionalism, and attention to detail.  I loved having so much light under my counter.
+
+However, I couldn’t get used to the placement, my fault not his, so he came back today and adjusted them exactly where I wanted them.  He did a wonderful job and now I am very happy with them.  I would recommend McElroys, Topeka for any job be it electrical or plumbing!</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="showcase-card">
+          <img src="photo1.jpg" alt="McElroy Electric Inc storefront and electrical work in Topeka, KS">
+          <div class="showcase-body">
+            <span class="section-kicker">Topeka Shop</span>
+            <h3>Straightforward Answers &amp; Clean Work</h3>
+            <p style="color: var(--muted);">
+              Whether you need ceiling fixture troubleshooting, under-cabinet kitchen lighting, an outlet repair, or a panel upgrade, our team explains what we find and walks you through your options before work begins.
+            </p>
+            <div>
+              <a class="btn btn-primary" href="tel:7852667111">Schedule by Phone: (785) 266-7111</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Embedded Map & FAQ -->
+    <section id="location-faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Location &amp; Common Questions</span>
+          <h2>Find Us on SW Topeka Blvd &amp; Read Quick Answers</h2>
+          <p>Visit or contact our Topeka office Monday through Friday, 8:00 AM to 5:00 PM.</p>
+        </div>
+
+        <div class="map-faq-grid">
+          <div class="map-frame-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=3300+SW+Topeka+Blvd%2C+Topeka%2C+KS+66611%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              title="Business Location Map"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-caption">
+              <div>
+                <strong>McElroy Electric Inc</strong><br>
+                <span style="color: var(--muted); font-size: 0.94rem;">3300 SW Topeka Blvd, Topeka, KS 66611</span>
+              </div>
+              <a class="btn btn-outline" href="https://maps.google.com/?cid=5429821393030168658&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+                Open in Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faq-accordion">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                <span>What electrical jobs do you handle in Topeka?</span>
+                <span class="faq-icon" aria-hidden="true">&minus;</span>
+              </button>
+              <div id="faq-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+                We assist Topeka homeowners and businesses with panel upgrades, outlet and switch repairs, interior and under-cabinet lighting installation, electrical troubleshooting, and EV charger installations.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>When can I call to book an electrician?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+                Our office is open Monday through Friday from 8:00 AM to 5:00 PM (closed Saturday and Sunday). Call <a href="tel:7852667111">(785) 266-7111</a> or email <a href="mailto:grant.sillmon@mcelroys.com">grant.sillmon@mcelroys.com</a> with your project details.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>Should I call if a breaker keeps tripping or lights flicker?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+                Yes. Repeatedly tripping breakers, warm outlets, or flickering ceiling fixtures are signs a circuit should be inspected. Turn off the affected breaker if you notice heat or a burning smell and give us a call to troubleshoot the cause safely.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>What should I have ready before requesting an EV charger or panel upgrade?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+                Knowing where your main electrical panel is located, how far the charger will sit from the panel, and the amperage of your current service helps us give you an accurate plan during your assessment.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">McElroy Electric Inc</div>
+          <p style="margin-bottom: 0.4rem;">3300 SW Topeka Blvd, Topeka, KS 66611, USA</p>
+          <p style="margin-bottom: 0;">Electrician serving Topeka, KS</p>
+        </div>
+        <div>
+          <div class="footer-title">Contact</div>
+          <p style="margin-bottom: 0.35rem;">Phone: <a href="tel:7852667111">(785) 266-7111</a></p>
+          <p style="margin-bottom: 0.35rem;">Email: <a href="mailto:grant.sillmon@mcelroys.com">grant.sillmon@mcelroys.com</a></p>
+          <p style="margin-bottom: 0;">Facebook: <a href="https://www.facebook.com/mcelroyelectric" target="_blank" rel="noopener noreferrer">McElroy Electric</a></p>
+        </div>
+        <div>
+          <div class="footer-title">Hours</div>
+          <p style="margin-bottom: 0.35rem;">Monday &ndash; Friday: 8:00 AM &ndash; 5:00 PM</p>
+          <p style="margin-bottom: 0;">Saturday &amp; Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>McElroy Electric Inc &bull; Topeka, KS</span>
+        <span><a href="#top">Back to top</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick Contact Actions">
+    <a class="mobile-call-primary" href="tel:7852667111">Call (785) 266-7111</a>
+    <a class="mobile-call-secondary" href="#estimate">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status Parser in America/Chicago time
+      var weekdayDescriptions = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function normalizeText(str) {
+        return str.replace(/[\u202f\u2009\u00a0]/g, " ").replace(/\s+/g, " ").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        var match = normalizeText(timeStr).match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var minutes = parseInt(match[2], 10);
+        var period = match[3].toUpperCase();
+        if (period === "PM" && hours !== 12) hours += 12;
+        if (period === "AM" && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function parseDayEntry(entry) {
+        var cleaned = normalizeText(entry);
+        var colonIdx = cleaned.indexOf(":");
+        var dayName = cleaned.slice(0, colonIdx).trim();
+        var hoursPart = cleaned.slice(colonIdx + 1).trim();
+
+        if (/^Closed$/i.test(hoursPart)) {
+          return { dayName: dayName, hoursText: "Closed", isClosed: true, is24Hours: false, ranges: [] };
+        }
+        if (/^Open 24 hours$/i.test(hoursPart)) {
+          return { dayName: dayName, hoursText: "Open 24 hours", isClosed: false, is24Hours: true, ranges: [{ start: 0, end: 1440 }] };
+        }
+
+        var segments = hoursPart.split(",");
+        var ranges = [];
+        for (var i = 0; i < segments.length; i++) {
+          var parts = segments[i].split(/[\u2013\u2014\-]/);
+          if (parts.length === 2) {
+            var start = parseTimeToMinutes(parts[0]);
+            var end = parseTimeToMinutes(parts[1]);
+            if (start !== null && end !== null) {
+              if (end <= start) end += 1440;
+              ranges.push({ start: start, end: end });
+            }
+          }
+        }
+        return { dayName: dayName, hoursText: hoursPart, isClosed: ranges.length === 0, is24Hours: false, ranges: ranges };
+      }
+
+      function getChicagoNow() {
+        var now = new Date();
+        var formatter = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "numeric",
+          hour12: false
+        });
+        var parts = formatter.formatToParts(now);
+        var weekday = "";
+        var hour = 0;
+        var minute = 0;
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === "weekday") weekday = parts[i].value;
+          if (parts[i].type === "hour") hour = parseInt(parts[i].value, 10) % 24;
+          if (parts[i].type === "minute") minute = parseInt(parts[i].value, 10);
+        }
+        return { weekday: weekday, minutes: hour * 60 + minute };
+      }
+
+      function formatMinutes(totalMins) {
+        var m = ((totalMins % 1440) + 1440) % 1440;
+        var h24 = Math.floor(m / 60);
+        var mins = m % 60;
+        var period = h24 >= 12 ? "PM" : "AM";
+        var h12 = h24 % 12;
+        if (h12 === 0) h12 = 12;
+        return h12 + ":" + (mins < 10 ? "0" + mins : mins) + " " + period;
+      }
+
+      function updateLiveStatus() {
+        var parsedDays = weekdayDescriptions.map(parseDayEntry);
+        var nowChicago = getChicagoNow();
+        var todayIndex = -1;
+        for (var i = 0; i < parsedDays.length; i++) {
+          if (parsedDays[i].dayName.toLowerCase() === nowChicago.weekday.toLowerCase()) {
+            todayIndex = i;
+            break;
+          }
+        }
+
+        var hoursListEl = document.getElementById("hours-list");
+        hoursListEl.innerHTML = "";
+        for (var j = 0; j < parsedDays.length; j++) {
+          var li = document.createElement("li");
+          if (j === todayIndex) li.className = "is-today";
+          var daySpan = document.createElement("span");
+          daySpan.textContent = parsedDays[j].dayName + (j === todayIndex ? " (Today)" : "");
+          var timeSpan = document.createElement("span");
+          timeSpan.textContent = parsedDays[j].hoursText;
+          li.appendChild(daySpan);
+          li.appendChild(timeSpan);
+          hoursListEl.appendChild(li);
+        }
+
+        var bannerEl = document.getElementById("live-status-banner");
+        var statusTextEl = document.getElementById("live-status-text");
+        var statusDetailEl = document.getElementById("live-status-detail");
+
+        var isOpen = false;
+        var detailMsg = "";
+        var todayEntry = todayIndex >= 0 ? parsedDays[todayIndex] : null;
+
+        if (todayEntry && !todayEntry.isClosed) {
+          if (todayEntry.is24Hours) {
+            isOpen = true;
+            detailMsg = "Open 24 hours today";
+          } else {
+            for (var r = 0; r < todayEntry.ranges.length; r++) {
+              var range = todayEntry.ranges[r];
+              if (nowChicago.minutes >= range.start && nowChicago.minutes < range.end) {
+                isOpen = true;
+                detailMsg = "Open until " + formatMinutes(range.end) + " CT";
+                break;
+              }
+            }
+          }
+        }
+
+        if (!isOpen && todayIndex >= 0) {
+          if (todayEntry && !todayEntry.isClosed && todayEntry.ranges.length > 0 && nowChicago.minutes < todayEntry.ranges[0].start) {
+            detailMsg = "Opens today at " + formatMinutes(todayEntry.ranges[0].start) + " CT";
+          } else {
+            for (var offset = 1; offset <= 7; offset++) {
+              var nextIdx = (todayIndex + offset) % 7;
+              var nextDay = parsedDays[nextIdx];
+              if (!nextDay.isClosed && nextDay.ranges.length > 0) {
+                var dayLabel = offset === 1 ? "tomorrow" : nextDay.dayName;
+                detailMsg = "Opens " + dayLabel + " at " + formatMinutes(nextDay.ranges[0].start) + " CT";
+                break;
+              }
+            }
+          }
+        }
+
+        bannerEl.classList.remove("is-open", "is-closed");
+        bannerEl.classList.add(isOpen ? "is-open" : "is-closed");
+        statusTextEl.textContent = isOpen ? "Open Now" : "Closed Now";
+        statusDetailEl.textContent = detailMsg;
+      }
+
+      updateLiveStatus();
+      setInterval(updateLiveStatus, 60000);
+
+      // 2. Quick Estimate Builder
+      var serviceButtons = document.querySelectorAll("#service-chips .service-chip");
+      var timingButtons = document.querySelectorAll("#timing-buttons .timing-btn");
+      var noteInput = document.getElementById("estimate-note");
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note");
+      var emailLinkEl = document.getElementById("summary-email-link");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedback = document.getElementById("copy-feedback");
+
+      var selectedTiming = "This Week";
+
+      function getSelectedServices() {
+        var list = [];
+        serviceButtons.forEach(function (btn) {
+          if (btn.getAttribute("aria-pressed") === "true") {
+            list.push(btn.getAttribute("data-service"));
+          }
+        });
+        return list;
+      }
+
+      function renderSummary() {
+        var services = getSelectedServices();
+        var servicesText = services.length > 0 ? services.join(", ") : "General Electrical Inquiry";
+        var noteVal = noteInput.value.trim();
+        var noteText = noteVal.length > 0 ? noteVal : "No additional notes added.";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteText;
+
+        var subject = "Electrical Service Request - " + servicesText;
+        var body = [
+          "Hello McElroy Electric Inc,",
+          "",
+          "I would like to request an estimate / appointment:",
+          "- Services: " + servicesText,
+          "- Preferred Timing: " + selectedTiming,
+          "- Notes: " + noteText,
+          "",
+          "Thank you!"
+        ].join("\n");
+
+        emailLinkEl.href = "mailto:grant.sillmon@mcelroys.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      }
+
+      serviceButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var isPressed = btn.getAttribute("aria-pressed") === "true";
+          var serviceLabel = btn.getAttribute("data-service");
+          btn.setAttribute("aria-pressed", String(!isPressed));
+          btn.innerHTML = (!isPressed ? "&#10003; " : "") + serviceLabel;
+          copyFeedback.textContent = "";
+          renderSummary();
+        });
+      });
+
+      timingButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          timingButtons.forEach(function (b) {
+            b.setAttribute("aria-pressed", "false");
+          });
+          btn.setAttribute("aria-pressed", "true");
+          selectedTiming = btn.getAttribute("data-timing");
+          copyFeedback.textContent = "";
+          renderSummary();
+        });
+      });
+
+      noteInput.addEventListener("input", function () {
+        copyFeedback.textContent = "";
+        renderSummary();
+      });
+
+      copyBtn.addEventListener("click", function () {
+        var services = getSelectedServices();
+        var servicesText = services.length > 0 ? services.join(", ") : "General Electrical Inquiry";
+        var noteVal = noteInput.value.trim() || "None";
+        var textToCopy = "McElroy Electric Inc Request\nServices: " + servicesText + "\nTiming: " + selectedTiming + "\nNotes: " + noteVal + "\nPhone: (785) 266-7111";
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            copyFeedback.textContent = "Summary copied. Paste it into an email or keep it handy when calling.";
+          }).catch(function () {
+            copyFeedback.textContent = "Could not access clipboard automatically.";
+          });
+        } else {
+          copyFeedback.textContent = "Copy is not supported in this browser.";
+        }
+      });
+
+      renderSummary();
+
+      // 3. FAQ Accordion
+      var faqTriggers = document.querySelectorAll("#faq-accordion .faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var expanded = trigger.getAttribute("aria-expanded") === "true";
+          var panelId = trigger.getAttribute("aria-controls");
+          var panel = document.getElementById(panelId);
+          var icon = trigger.querySelector(".faq-icon");
+
+          trigger.setAttribute("aria-expanded", String(!expanded));
+          if (expanded) {
+            panel.hidden = true;
+            icon.textContent = "+";
+          } else {
+            panel.hidden = false;
+            icon.innerHTML = "&minus;";
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
+Wait—let me make sure there are NO markdown fences at all! Look at the system prompt / user instruction:
+"Output ONLY a complete, self-contained HTML5 document (starting with <!DOCTYPE html> and ending with </html>), with no markdown fences and no explanation."
+Notice I accidentally typed ``` in my thought, wait—I haven't output anything yet, this is my thought block! Let me make sure my actual output starts immediately with `<!DOCTYPE html>` and ends with `</html>` without any backticks or extra text. Let's also check `renderSummary()` and `serviceButtons` click handler: when toggling `aria-pressed` on `Outlet & Switch Repair`, `btn.getAttribute("data-service")` returns `"Outlet & Switch Repair"` (decoded HTML entity), so `btn.innerHTML = ...` could inject `&` instead of `&amp;`—using `btn.textContent = (!isPressed ? "\u2713 " : "") + serviceLabel;` is cleaner and safer! Let's also check that no AI buzzwords appear anywhere in the text. Checked: none of "elevate", "unleash", "premier solutions", "cutting-edge", "synergy", "bespoke", "world-class" appear. Everything is ready.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>McElroy Electric Inc | Electrician in Topeka, KS</title>
+  <meta name="description" content="McElroy Electric Inc on SW Topeka Blvd in Topeka, KS. Electrical repairs, lighting installation, panel upgrades, and troubleshooting. Call (785) 266-7111.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcfbf7;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #15803d;
+      --accent-hover: #166534;
+      --accent-ink: #ffffff;
+      --hero-bg: #14532d;
+      --border: #e7e5e4;
+      --soft-green: #f0fdf4;
+      --soft-green-border: #bbf7d0;
+      --warn-bg: #fef2f2;
+      --warn-ink: #991b1b;
+      --warn-border: #fecaca;
+      --radius: 14px;
+      --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);
+      --shadow-md: 0 14px 34px rgba(20, 83, 45, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, iframe, svg {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 0.65rem;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header */
+    .site-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .header-nav a {
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .header-nav a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.3rem;
+      border-radius: 9px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-light {
+      background-color: var(--surface);
+      color: var(--hero-bg);
+    }
+
+    .btn-light:hover {
+      background-color: #f5f5f4;
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-outline {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background-color: #fafaf9;
+    }
+
+    /* Hero: Asymmetric Overlapping Grid */
+    .hero-section {
+      padding: 2rem 0 3.25rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .hero-panel {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 2.25rem 1.75rem;
+      position: relative;
+      z-index: 2;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #bbf7d0;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-panel h1 {
+      color: #ffffff;
+      font-size: clamp(1.95rem, 4vw, 2.9rem);
+      margin-bottom: 1rem;
+    }
+
+    .hero-lead {
+      color: #e7e5e4;
+      font-size: 1.08rem;
+      max-width: 52ch;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.85rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.92rem;
+    }
+
+    .hero-meta-item strong {
+      display: block;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .hero-meta-item span {
+      color: #d6d3d1;
+    }
+
+    .hero-collage {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .hero-photo-frame {
+      background-color: var(--surface);
+      padding: 0.65rem;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .hero-photo-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 0.4rem 0.25rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .hero-rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background-color: var(--soft-green);
+      color: var(--hero-bg);
+      border: 1px solid var(--soft-green-border);
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    /* Section Shell */
+    .section {
+      padding: 3rem 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2rem;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+    }
+
+    .section-header p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    /* Section 1: Live Hours & Neighborhood Coverage */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      border: 1px solid var(--border);
+    }
+
+    .status-banner.is-open {
+      background-color: var(--soft-green);
+      border-color: var(--soft-green-border);
+      color: var(--hero-bg);
+    }
+
+    .status-banner.is-closed {
+      background-color: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: currentColor;
+      flex-shrink: 0;
+    }
+
+    .status-detail {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.55rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-list li.is-today {
+      background-color: #f5f5f4;
+      border-radius: 6px;
+      font-weight: 700;
+      border-bottom-color: transparent;
+    }
+
+    .coverage-list {
+      list-style: none;
+      margin: 1rem 0 1.25rem;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.65rem;
+    }
+
+    .coverage-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .contact-strip {
+      display: grid;
+      gap: 0.65rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 0.75rem;
+    }
+
+    .contact-row strong {
+      min-width: 74px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Section 2: Quick Estimate Builder */
+    .builder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .builder-step {
+      margin-bottom: 1.5rem;
+    }
+
+    .builder-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .builder-label {
+      display: block;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.65rem;
+      color: var(--ink);
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .service-chip {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.6rem 0.95rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip[aria-pressed="true"] {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-color: var(--hero-bg);
+    }
+
+    .timing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.65rem 0.75rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn[aria-pressed="true"] {
+      background-color: var(--soft-green);
+      color: var(--hero-bg);
+      border-color: var(--accent);
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+
+    .note-input {
+      width: 100%;
+      min-height: 92px;
+      padding: 0.75rem 0.9rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1rem;
+      color: var(--ink);
+      resize: vertical;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background-color: var(--surface);
+    }
+
+    .summary-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .summary-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .summary-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1.15rem;
+      font-size: 0.96rem;
+    }
+
+    .summary-row {
+      margin-bottom: 0.65rem;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-row strong {
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: block;
+    }
+
+    .summary-actions {
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .copy-feedback {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      min-height: 1.25rem;
+    }
+
+    /* Section 3: Reviews & Photo Showcase */
+    .rating-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .rating-score {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .rating-number {
+      font-family: 'Fraunces', serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: var(--hero-bg);
+      line-height: 1;
+    }
+
+    .stars {
+      color: #ca8a04;
+      letter-spacing: 0.08em;
+      font-size: 1.05rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-time {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      font-size: 0.96rem;
+      color: var(--ink);
+      white-space: pre-line;
+      margin-bottom: 0;
+    }
+
+    .showcase-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1fr;
+      margin-top: 1.5rem;
+    }
+
+    .showcase-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .showcase-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Section 4: Embedded Map & FAQ */
+    .map-faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    .map-frame-wrap {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 320px;
+      border: 0;
+    }
+
+    .map-caption {
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .faq-item {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 1rem 1.15rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-trigger:hover {
+      background-color: #f5f5f4;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      background-color: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .faq-panel {
+      padding: 0 1.15rem 1rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--hero-bg);
+      color: #e7e5e4;
+      padding: 2.5rem 0 5.5rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .footer-title {
+      font-family: 'Fraunces', serif;
+      color: #ffffff;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .site-footer a {
+      color: #bbf7d0;
+    }
+
+    .footer-bottom {
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.88rem;
+      color: #d6d3d1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 0.65rem 1rem;
+      box-shadow: 0 -6px 20px rgba(28, 25, 23, 0.12);
+      display: flex;
+      gap: 0.65rem;
+    }
+
+    .mobile-call-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 0.75rem 0.9rem;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+    }
+
+    .mobile-call-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .mobile-call-secondary {
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 740px) {
+      .header-nav {
+        display: flex;
+      }
+
+      .mobile-call-bar {
+        display: none;
+      }
+
+      .site-footer {
+        padding-bottom: 2.5rem;
+      }
+
+      .coverage-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .builder-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .showcase-card {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .showcase-card img {
+        height: 100%;
+        min-height: 290px;
+      }
+
+      .map-faq-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 0;
+      }
+
+      .hero-panel {
+        padding: 3rem 2.75rem;
+        margin-right: -2.25rem;
+      }
+
+      .hero-collage {
+        margin-left: -0.75rem;
+        transform: translateY(14px);
+      }
+
+      .hero-photo-frame img {
+        height: 390px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-name">McElroy Electric Inc</span>
+        <span class="brand-sub">3300 SW Topeka Blvd, Topeka, KS</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#hours">Hours &amp; Coverage</a>
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location-faq">Map &amp; FAQ</a>
+      </nav>
+      <a class="header-cta" href="tel:7852667111" aria-label="Call McElroy Electric Inc at (785) 266-7111">
+        Call (785) 266-7111
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO: Asymmetric Overlapping Grid -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-panel">
+            <span class="hero-eyebrow">Topeka, Kansas &bull; Electrician</span>
+            <h1>Dependable electrical work for Topeka homes and businesses.</h1>
+            <p class="hero-lead">
+              Located at 3300 SW Topeka Blvd, McElroy Electric Inc handles troubleshooting, lighting installation, panel upgrades, and everyday electrical repairs across Topeka, KS.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="tel:7852667111">Call (785) 266-7111</a>
+              <a class="btn btn-outline-light" href="#estimate">Build a Service Request</a>
+            </div>
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <strong>Address</strong>
+                <span>3300 SW Topeka Blvd, Topeka, KS 66611</span>
+              </div>
+              <div class="hero-meta-item">
+                <strong>Weekday Hours</strong>
+                <span>Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</span>
+              </div>
+              <div class="hero-meta-item">
+                <strong>Google Rating</strong>
+                <span>4.2 out of 5 (20 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-collage">
+            <div class="hero-photo-frame">
+              <img src="photo1.jpg" alt="McElroy Electric Inc service work in Topeka, KS">
+              <div class="hero-photo-caption">
+                <span>McElroy Electric Inc &bull; Topeka, KS</span>
+                <span class="hero-rating-pill">&#9733; 4.2 (20 Google reviews)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Live Hours & Neighborhood Coverage -->
+    <section id="hours" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Hours &amp; Local Coverage</span>
+          <h2>Current Shop Status &amp; Topeka Service Area</h2>
+          <p>Checked live in Central Time (Topeka, KS). Call during business hours to schedule an assessment or repair.</p>
+        </div>
+
+        <div class="coverage-grid">
+          <div class="card">
+            <div id="live-status-banner" class="status-banner" role="status" aria-live="polite">
+              <div class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="live-status-text">Checking hours...</span>
+              </div>
+              <span id="live-status-detail" class="status-detail"></span>
+            </div>
+
+            <ul id="hours-list" class="hours-list" aria-label="Weekly Business Hours"></ul>
+          </div>
+
+          <div class="card">
+            <h3>Serving Topeka &amp; Nearby Areas</h3>
+            <p style="color: var(--muted);">
+              From our shop on SW Topeka Blvd, our electricians serve residential and commercial properties throughout Topeka and surrounding Shawnee County neighborhoods.
+            </p>
+            <ul class="coverage-list">
+              <li>&#10003; South &amp; Central Topeka</li>
+              <li>&#10003; Westboro &amp; Potwin</li>
+              <li>&#10003; Gage Park &amp; Crestview</li>
+              <li>&#10003; Downtown Topeka</li>
+              <li>&#10003; North Topeka (NOTO)</li>
+              <li>&#10003; Shawnee County</li>
+            </ul>
+            <div class="contact-strip">
+              <div class="contact-row">
+                <strong>Phone</strong>
+                <a href="tel:7852667111">(785) 266-7111</a>
+              </div>
+              <div class="contact-row">
+                <strong>Email</strong>
+                <a href="mailto:grant.sillmon@mcelroys.com">grant.sillmon@mcelroys.com</a>
+              </div>
+              <div class="contact-row">
+                <strong>Address</strong>
+                <span>3300 SW Topeka Blvd, Topeka, KS 66611, USA</span>
+              </div>
+              <div class="contact-row">
+                <strong>Facebook</strong>
+                <a href="https://www.facebook.com/mcelroyelectric" target="_blank" rel="noopener noreferrer">facebook.com/mcelroyelectric</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Quick Estimate Builder -->
+    <section id="estimate" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Quick Estimate Builder</span>
+          <h2>Outline Your Electrical Job Before You Call</h2>
+          <p>Select one or more services, choose your preferred timing, and add a brief note. Your summary updates automatically so you can email or call with clear details.</p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="card">
+            <div class="builder-step">
+              <span class="builder-label">1. Select electrical services needed</span>
+              <div class="chip-grid" id="service-chips" role="group" aria-label="Electrical Services">
+                <button type="button" class="service-chip" data-service="Panel Upgrade" aria-pressed="true">&#10003; Panel Upgrade</button>
+                <button type="button" class="service-chip" data-service="Outlet &amp; Switch Repair" aria-pressed="false">Outlet &amp; Switch Repair</button>
+                <button type="button" class="service-chip" data-service="Lighting Installation" aria-pressed="false">Lighting Installation</button>
+                <button type="button" class="service-chip" data-service="Troubleshooting" aria-pressed="false">Troubleshooting</button>
+                <button type="button" class="service-chip" data-service="EV Charger Install" aria-pressed="false">EV Charger Install</button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <span class="builder-label">2. Preferred timing</span>
+              <div class="timing-grid" id="timing-buttons" role="group" aria-label="Preferred Timing">
+                <button type="button" class="timing-btn" data-timing="Today" aria-pressed="false">Today</button>
+                <button type="button" class="timing-btn" data-timing="This Week" aria-pressed="true">This Week</button>
+                <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <label class="builder-label" for="estimate-note">3. Brief note about the issue or project</label>
+              <textarea id="estimate-note" class="note-input" placeholder="Example: Kitchen under-cabinet lighting or breaker tripping on upstairs outlets."></textarea>
+            </div>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Request Summary</h3>
+            <div class="summary-box">
+              <div class="summary-row">
+                <strong>Selected Services</strong>
+                <span id="summary-services">Panel Upgrade</span>
+              </div>
+              <div class="summary-row">
+                <strong>Timing</strong>
+                <span id="summary-timing">This Week</span>
+              </div>
+              <div class="summary-row">
+                <strong>Project Note</strong>
+                <span id="summary-note">No additional notes added.</span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a id="summary-call-link" class="btn btn-primary" href="tel:7852667111">Call (785) 266-7111</a>
+              <a id="summary-email-link" class="btn btn-outline" href="mailto:grant.sillmon@mcelroys.com">Send Request via Email</a>
+              <button type="button" id="copy-summary-btn" class="btn btn-outline">Copy Summary to Clipboard</button>
+              <div id="copy-feedback" class="copy-feedback" role="status"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Reviews & Photo Showcase -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Customer Feedback</span>
+          <h2>Recent Google Reviews from Topeka Customers</h2>
+          <p>Verified Google reviews for McElroy Electric Inc.</p>
+        </div>
+
+        <div class="rating-summary">
+          <div class="rating-score">
+            <span class="rating-number">4.2</span>
+            <div>
+              <div class="stars" aria-label="4.2 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <div style="font-size: 0.94rem; color: var(--muted);">Based on 20 Google reviews</div>
+            </div>
+          </div>
+          <a class="btn btn-outline" href="https://maps.google.com/?cid=5429821393030168658&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+            View on Google Maps
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-head">
+                <span class="review-author">Amy Smith</span>
+                <span class="review-time">4 weeks ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text" style="margin-top: 0.6rem;">We had McElroy Electric come out to evaluate our Generac whole home generator that hadn’t been working. We just wanted an estimate to see what it would cost to fix the problem and what our options were. There were melted wires where the electrical box was mounted in our storage room.  Wathan Moylan came out 08-14-2026 and assessed it and left. We never heard back from him, so we figured they couldn’t do the work or didn’t know how to fix the problem. We then got a phone call from an office staff person at McElroy Electric in November asking if we wanted their guy to come work on it. We explained that they never gave us a bid or options. They didn’t discuss anything with us or get back to us. Three months from the initial appointment we got a bill, but then I got a call from Chris who explained there had been changes in staffing and he wanted to make things right. He apologized for them not getting back to us and said the bill was an error. He was very professional and nice and he did take responsibility and made it right. I appreciate a company that is honest and does the right thing.</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-head">
+                <span class="review-author">Ryan M.K.</span>
+                <span class="review-time">4 months ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text" style="margin-top: 0.6rem;">Wathan provided excellent service quickly and was able to explain the problems assessed and what work he had done to resolve our electrical issue with ease. Much appreciated the level of professionalism and speed for which he was able to resolve and explain why we were experiencing the issues with the lighting that we were in two of our rooms ceiling fixtures! Thanks again (:</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-head">
+                <span class="review-author">Connie Russell</span>
+                <span class="review-time">9 months ago</span>
+              </div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-text" style="margin-top: 0.6rem;">McElroys never disappoints.  Several weeks ago, they sent Wathan Moylan out to install under counting lighting in my kitchen.  He did an awesome job, installing, his professionalism, and attention to detail.  I loved having so much light under my counter.
+
+However, I couldn’t get used to the placement, my fault not his, so he came back today and adjusted them exactly where I wanted them.  He did a wonderful job and now I am very happy with them.  I would recommend McElroys, Topeka for any job be it electrical or plumbing!</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="showcase-card">
+          <img src="photo1.jpg" alt="McElroy Electric Inc storefront and electrical work in Topeka, KS">
+          <div class="showcase-body">
+            <span class="section-kicker">Topeka Shop</span>
+            <h3>Straightforward Answers &amp; Clean Work</h3>
+            <p style="color: var(--muted);">
+              Whether you need ceiling fixture troubleshooting, under-cabinet kitchen lighting, an outlet repair, or a panel upgrade, our team explains what we find and walks you through your options before work begins.
+            </p>
+            <div>
+              <a class="btn btn-primary" href="tel:7852667111">Schedule by Phone: (785) 266-7111</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Embedded Map & FAQ -->
+    <section id="location-faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Location &amp; Common Questions</span>
+          <h2>Find Us on SW Topeka Blvd &amp; Read Quick Answers</h2>
+          <p>Visit or contact our Topeka office Monday through Friday, 8:00 AM to 5:00 PM.</p>
+        </div>
+
+        <div class="map-faq-grid">
+          <div class="map-frame-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=3300+SW+Topeka+Blvd%2C+Topeka%2C+KS+66611%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              title="Business Location Map"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-caption">
+              <div>
+                <strong>McElroy Electric Inc</strong><br>
+                <span style="color: var(--muted); font-size: 0.94rem;">3300 SW Topeka Blvd, Topeka, KS 66611</span>
+              </div>
+              <a class="btn btn-outline" href="https://maps.google.com/?cid=5429821393030168658&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">
+                Open in Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faq-accordion">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                <span>What electrical jobs do you handle in Topeka?</span>
+                <span class="faq-icon" aria-hidden="true">&minus;</span>
+              </button>
+              <div id="faq-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+                We assist Topeka homeowners and businesses with panel upgrades, outlet and switch repairs, interior and under-cabinet lighting installation, electrical troubleshooting, and EV charger installations.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>When can I call to book an electrician?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+                Our office is open Monday through Friday from 8:00 AM to 5:00 PM (closed Saturday and Sunday). Call <a href="tel:7852667111">(785) 266-7111</a> or email <a href="mailto:grant.sillmon@mcelroys.com">grant.sillmon@mcelroys.com</a> with your project details.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>Should I call if a breaker keeps tripping or lights flicker?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+                Yes. Repeatedly tripping breakers, warm outlets, or flickering ceiling fixtures are signs a circuit should be inspected. Turn off the affected breaker if you notice heat or a burning smell and give us a call to troubleshoot the cause safely.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>What should I have ready before requesting an EV charger or panel upgrade?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+                Knowing where your main electrical panel is located, how far the charger will sit from the panel, and the amperage of your current service helps us give you an accurate plan during your assessment.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">McElroy Electric Inc</div>
+          <p style="margin-bottom: 0.4rem;">3300 SW Topeka Blvd, Topeka, KS 66611, USA</p>
+          <p style="margin-bottom: 0;">Electrician serving Topeka, KS</p>
+        </div>
+        <div>
+          <div class="footer-title">Contact</div>
+          <p style="margin-bottom: 0.35rem;">Phone: <a href="tel:7852667111">(785) 266-7111</a></p>
+          <p style="margin-bottom: 0.35rem;">Email: <a href="mailto:grant.sillmon@mcelroys.com">grant.sillmon@mcelroys.com</a></p>
+          <p style="margin-bottom: 0;">Facebook: <a href="https://www.facebook.com/mcelroyelectric" target="_blank" rel="noopener noreferrer">McElroy Electric</a></p>
+        </div>
+        <div>
+          <div class="footer-title">Hours</div>
+          <p style="margin-bottom: 0.35rem;">Monday &ndash; Friday: 8:00 AM &ndash; 5:00 PM</p>
+          <p style="margin-bottom: 0;">Saturday &amp; Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>McElroy Electric Inc &bull; Topeka, KS</span>
+        <span><a href="#top">Back to top</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick Contact Actions">
+    <a class="mobile-call-primary" href="tel:7852667111">Call (785) 266-7111</a>
+    <a class="mobile-call-secondary" href="#estimate">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status Parser in America/Chicago time
+      var weekdayDescriptions = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function normalizeText(str) {
+        return str.replace(/[\u202f\u2009\u00a0]/g, " ").replace(/\s+/g, " ").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        var match = normalizeText(timeStr).match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var minutes = parseInt(match[2], 10);
+        var period = match[3].toUpperCase();
+        if (period === "PM" && hours !== 12) hours += 12;
+        if (period === "AM" && hours === 12) hours = 0;
+        return hours * 60 + minutes;
+      }
+
+      function parseDayEntry(entry) {
+        var cleaned = normalizeText(entry);
+        var colonIdx = cleaned.indexOf(":");
+        var dayName = cleaned.slice(0, colonIdx).trim();
+        var hoursPart = cleaned.slice(colonIdx + 1).trim();
+
+        if (/^Closed$/i.test(hoursPart)) {
+          return { dayName: dayName, hoursText: "Closed", isClosed: true, is24Hours: false, ranges: [] };
+        }
+        if (/^Open 24 hours$/i.test(hoursPart)) {
+          return { dayName: dayName, hoursText: "Open 24 hours", isClosed: false, is24Hours: true, ranges: [{ start: 0, end: 1440 }] };
+        }
+
+        var segments = hoursPart.split(",");
+        var ranges = [];
+        for (var i = 0; i < segments.length; i++) {
+          var parts = segments[i].split(/[\u2013\u2014\-]/);
+          if (parts.length === 2) {
+            var start = parseTimeToMinutes(parts[0]);
+            var end = parseTimeToMinutes(parts[1]);
+            if (start !== null && end !== null) {
+              if (end <= start) end += 1440;
+              ranges.push({ start: start, end: end });
+            }
+          }
+        }
+        return { dayName: dayName, hoursText: hoursPart, isClosed: ranges.length === 0, is24Hours: false, ranges: ranges };
+      }
+
+      function getChicagoNow() {
+        var now = new Date();
+        var formatter = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "numeric",
+          hour12: false
+        });
+        var parts = formatter.formatToParts(now);
+        var weekday = "";
+        var hour = 0;
+        var minute = 0;
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === "weekday") weekday = parts[i].value;
+          if (parts[i].type === "hour") hour = parseInt(parts[i].value, 10) % 24;
+          if (parts[i].type === "minute") minute = parseInt(parts[i].value, 10);
+        }
+        return { weekday: weekday, minutes: hour * 60 + minute };
+      }
+
+      function formatMinutes(totalMins) {
+        var m = ((totalMins % 1440) + 1440) % 1440;
+        var h24 = Math.floor(m / 60);
+        var mins = m % 60;
+        var period = h24 >= 12 ? "PM" : "AM";
+        var h12 = h24 % 12;
+        if (h12 === 0) h12 = 12;
+        return h12 + ":" + (mins < 10 ? "0" + mins : mins) + " " + period;
+      }
+
+      function updateLiveStatus() {
+        var parsedDays = weekdayDescriptions.map(parseDayEntry);
+        var nowChicago = getChicagoNow();
+        var todayIndex = -1;
+        for (var i = 0; i < parsedDays.length; i++) {
+          if (parsedDays[i].dayName.toLowerCase() === nowChicago.weekday.toLowerCase()) {
+            todayIndex = i;
+            break;
+          }
+        }
+
+        var hoursListEl = document.getElementById("hours-list");
+        hoursListEl.innerHTML = "";
+        for (var j = 0; j < parsedDays.length; j++) {
+          var li = document.createElement("li");
+          if (j === todayIndex) li.className = "is-today";
+          var daySpan = document.createElement("span");
+          daySpan.textContent = parsedDays[j].dayName + (j === todayIndex ? " (Today)" : "");
+          var timeSpan = document.createElement("span");
+          timeSpan.textContent = parsedDays[j].hoursText;
+          li.appendChild(daySpan);
+          li.appendChild(timeSpan);
+          hoursListEl.appendChild(li);
+        }
+
+        var bannerEl = document.getElementById("live-status-banner");
+        var statusTextEl = document.getElementById("live-status-text");
+        var statusDetailEl = document.getElementById("live-status-detail");
+
+        var isOpen = false;
+        var detailMsg = "";
+        var todayEntry = todayIndex >= 0 ? parsedDays[todayIndex] : null;
+
+        if (todayEntry && !todayEntry.isClosed) {
+          if (todayEntry.is24Hours) {
+            isOpen = true;
+            detailMsg = "Open 24 hours today";
+          } else {
+            for (var r = 0; r < todayEntry.ranges.length; r++) {
+              var range = todayEntry.ranges[r];
+              if (nowChicago.minutes >= range.start && nowChicago.minutes < range.end) {
+                isOpen = true;
+                detailMsg = "Open until " + formatMinutes(range.end) + " CT";
+                break;
+              }
+            }
+          }
+        }
+
+        if (!isOpen && todayIndex >= 0) {
+          if (todayEntry && !todayEntry.isClosed && todayEntry.ranges.length > 0 && nowChicago.minutes < todayEntry.ranges[0].start) {
+            detailMsg = "Opens today at " + formatMinutes(todayEntry.ranges[0].start) + " CT";
+          } else {
+            for (var offset = 1; offset <= 7; offset++) {
+              var nextIdx = (todayIndex + offset) % 7;
+              var nextDay = parsedDays[nextIdx];
+              if (!nextDay.isClosed && nextDay.ranges.length > 0) {
+                var dayLabel = offset === 1 ? "tomorrow" : nextDay.dayName;
+                detailMsg = "Opens " + dayLabel + " at " + formatMinutes(nextDay.ranges[0].start) + " CT";
+                break;
+              }
+            }
+          }
+        }
+
+        bannerEl.classList.remove("is-open", "is-closed");
+        bannerEl.classList.add(isOpen ? "is-open" : "is-closed");
+        statusTextEl.textContent = isOpen ? "Open Now" : "Closed Now";
+        statusDetailEl.textContent = detailMsg;
+      }
+
+      updateLiveStatus();
+      setInterval(updateLiveStatus, 60000);
+
+      // 2. Quick Estimate Builder
+      var serviceButtons = document.querySelectorAll("#service-chips .service-chip");
+      var timingButtons = document.querySelectorAll("#timing-buttons .timing-btn");
+      var noteInput = document.getElementById("estimate-note");
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note");
+      var emailLinkEl = document.getElementById("summary-email-link");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedback = document.getElementById("copy-feedback");
+
+      var selectedTiming = "This Week";
+
+      function getSelectedServices() {
+        var list = [];
+        serviceButtons.forEach(function (btn) {
+          if (btn.getAttribute("aria-pressed") === "true") {
+            list.push(btn.getAttribute("data-service"));
+          }
+        });
+        return list;
+      }
+
+      function renderSummary() {
+        var services = getSelectedServices();
+        var servicesText = services.length > 0 ? services.join(", ") : "General Electrical Inquiry";
+        var noteVal = noteInput.value.trim();
+        var noteText = noteVal.length > 0 ? noteVal : "No additional notes added.";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteText;
+
+        var subject = "Electrical Service Request - " + servicesText;
+        var body = [
+          "Hello McElroy Electric Inc,",
+          "",
+          "I would like to request an estimate / appointment:",
+          "- Services: " + servicesText,
+          "- Preferred Timing: " + selectedTiming,
+          "- Notes: " + noteText,
+          "",
+          "Thank you!"
+        ].join("\n");
+
+        emailLinkEl.href = "mailto:grant.sillmon@mcelroys.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      }
+
+      serviceButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var isPressed = btn.getAttribute("aria-pressed") === "true";
+          var serviceLabel = btn.getAttribute("data-service");
+          btn.setAttribute("aria-pressed", String(!isPressed));
+          btn.textContent = (!isPressed ? "\u2713 " : "") + serviceLabel;
+          copyFeedback.textContent = "";
+          renderSummary();
+        });
+      });
+
+      timingButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          timingButtons.forEach(function (b) {
+            b.setAttribute("aria-pressed", "false");
+          });
+          btn.setAttribute("aria-pressed", "true");
+          selectedTiming = btn.getAttribute("data-timing");
+          copyFeedback.textContent = "";
+          renderSummary();
+        });
+      });
+
+      noteInput.addEventListener("input", function () {
+        copyFeedback.textContent = "";
+        renderSummary();
+      });
+
+      copyBtn.addEventListener("click", function () {
+        var services = getSelectedServices();
+        var servicesText = services.length > 0 ? services.join(", ") : "General Electrical Inquiry";
+        var noteVal = noteInput.value.trim() || "None";
+        var textToCopy = "McElroy Electric Inc Request\nServices: " + servicesText + "\nTiming: " + selectedTiming + "\nNotes: " + noteVal + "\nPhone: (785) 266-7111";
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            copyFeedback.textContent = "Summary copied. Paste it into an email or keep it handy when calling.";
+          }).catch(function () {
+            copyFeedback.textContent = "Could not access clipboard automatically.";
+          });
+        } else {
+          copyFeedback.textContent = "Copy is not supported in this browser.";
+        }
+      });
+
+      renderSummary();
+
+      // 3. FAQ Accordion
+      var faqTriggers = document.querySelectorAll("#faq-accordion .faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var expanded = trigger.getAttribute("aria-expanded") === "true";
+          var panelId = trigger.getAttribute("aria-controls");
+          var panel = document.getElementById(panelId);
+          var icon = trigger.querySelector(".faq-icon");
+
+          trigger.setAttribute("aria-expanded", String(!expanded));
+          if (expanded) {
+            panel.hidden = true;
+            icon.textContent = "+";
+          } else {
+            panel.hidden = false;
+            icon.innerHTML = "&minus;";
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
