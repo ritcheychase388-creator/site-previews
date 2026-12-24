@@ -166,5 +166,17 @@
     "name": "Shockwave Electric INC",
     "phone": "(785) 357-8583",
     "address": "1410 NE Seward Ave, Topeka, KS 66616, USA"
+  },
+  {
+    "place_id": "ChIJ53F3JtADv4cRbNYr3mRxLfY",
+    "name": "Douds Auto Repair",
+    "phone": "(785) 354-7863",
+    "address": "2225 NW Clay St, Topeka, KS 66608, USA"
+  },
+  {
+    "place_id": "ChIJ_____5sCv4cRtHRogkovoQ0",
+    "name": "CD Electric",
+    "phone": "(785) 221-7357",
+    "address": "1733 NW Taylor St, Topeka, KS 66608, USA"
   }
 ]
