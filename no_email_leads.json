@@ -178,5 +178,17 @@
     "name": "CD Electric",
     "phone": "(785) 221-7357",
     "address": "1733 NW Taylor St, Topeka, KS 66608, USA"
+  },
+  {
+    "place_id": "ChIJd7MwT-4dv4cRigOIEHhKEGU",
+    "name": "Greenkeepers Lawn & Landscape",
+    "phone": "(785) 608-8372",
+    "address": "2941 SE Fremont St, Topeka, KS 66605, USA"
+  },
+  {
+    "place_id": "ChIJaWBosHX9vocRuzROhAepS0M",
+    "name": "Free State Fence & Deck",
+    "phone": "(785) 550-2450",
+    "address": "909 SW Kent Pl, Topeka, KS 66606, USA"
   }
 ]

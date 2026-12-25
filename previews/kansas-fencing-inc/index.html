@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kansas Fencing Inc. | Manhattan, KS Fence Installation &amp; Repair</title>
+  <meta name="description" content="Kansas Fencing Inc. in Manhattan, KS. Wood, vinyl, composite, chain link, steel, and aluminum fencing installation and gate repair. Call (785) 776-7042.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-ink: #ffffff;
+      --hero-bg: #18181b;
+      --border: #e4e4e7;
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background-color: var(--hero-bg);
+      border-bottom: 1px solid #27272a;
+      color: #f4f4f5;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      letter-spacing: 0.05em;
+      line-height: 1;
+      color: #ffffff;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      color: #a1a1aa;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #d4d4d8;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .nav-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 9px 16px;
+      border-radius: 4px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .nav-call:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Hero Section - Split Screen */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 48px 0 64px;
+      border-bottom: 4px solid var(--accent);
+      background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #27272a;
+      border: 1px solid #3f3f46;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #f4f4f5;
+      margin-bottom: 18px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: #71717a;
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background-color: #22c55e;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+    }
+
+    .status-dot.is-closed {
+      background-color: #f59e0b;
+    }
+
+    .hero-kicker {
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 6vw, 4.75rem);
+      line-height: 0.96;
+      letter-spacing: 0.02em;
+      margin: 0 0 18px;
+      color: #ffffff;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: #d4d4d8;
+      max-width: 52ch;
+      margin: 0 0 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 2px solid var(--accent);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: transparent;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 14px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 2px solid #52525b;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.06);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid #27272a;
+      font-size: 0.9rem;
+      color: #d4d4d8;
+    }
+
+    .hero-meta-item strong {
+      color: #ffffff;
+      display: block;
+      font-size: 0.95rem;
+    }
+
+    .hero-card {
+      background-color: #27272a;
+      border: 2px solid #3f3f46;
+      padding: 12px;
+      border-radius: 6px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-card-img-wrap {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 3px;
+      background-color: #18181b;
+    }
+
+    .hero-card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-card-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 4px 4px;
+      font-size: 0.85rem;
+      color: #d4d4d8;
+    }
+
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .stars {
+      color: #f59e0b;
+      letter-spacing: 1px;
+    }
+
+    /* Section Shared */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 6px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      line-height: 1;
+      letter-spacing: 0.02em;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .section-lead {
+      color: var(--muted);
+      margin: 0;
+      max-width: 60ch;
+      font-size: 1rem;
+    }
+
+    /* Quick Estimate Selector */
+    .estimator-shell {
+      background-color: var(--surface);
+      border: 2px solid var(--ink);
+      border-radius: 6px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      overflow: hidden;
+    }
+
+    .estimator-form {
+      padding: 28px;
+      border-right: 1px solid var(--border);
+    }
+
+    .estimator-step {
+      margin-bottom: 24px;
+    }
+
+    .estimator-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip {
+      appearance: none;
+      background-color: var(--bg);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--ink);
+    }
+
+    .service-chip.is-selected {
+      background-color: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .service-chip .chip-check {
+      width: 16px;
+      height: 16px;
+      border: 1.5px solid currentColor;
+      border-radius: 2px;
+      display: inline-grid;
+      place-items: center;
+      font-size: 0.7rem;
+      line-height: 1;
+    }
+
+    .service-chip.is-selected .chip-check {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .timing-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .timing-btn {
+      appearance: none;
+      background-color: var(--bg);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .timing-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .timing-btn.is-selected {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .note-input {
+      width: 100%;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 4px;
+      background-color: var(--bg);
+      color: var(--ink);
+      resize: vertical;
+      min-height: 76px;
+    }
+
+    .note-input:focus {
+      outline: 2px solid var(--accent);
+      border-color: var(--accent);
+    }
+
+    .estimator-summary {
+      background-color: #f4f4f5;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .summary-title {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      letter-spacing: 0.03em;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    .summary-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 16px;
+      font-size: 0.92rem;
+    }
+
+    .summary-row {
+      margin-bottom: 10px;
+    }
+
+    .summary-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-row-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--muted);
+      display: block;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-block {
+      width: 100%;
+      text-align: center;
+    }
+
+    .btn-outline-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 18px;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 1.5px solid var(--ink);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: #15803d;
+      font-weight: 600;
+      min-height: 1.2em;
+      text-align: center;
+    }
+
+    /* Photo Gallery & Reviews */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 48px;
+    }
+
+    .gallery-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .gallery-img-wrap {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      background-color: #e4e4e7;
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .gallery-card:hover .gallery-img-wrap img {
+      transform: scale(1.03);
+    }
+
+    .gallery-caption {
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .reviews-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .rating-summary-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--ink);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 4px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .review-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-stars {
+      color: var(--accent);
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    .review-time {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .review-author {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    /* Hours, Address & Map */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .info-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .info-block-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin: 0 0 6px;
+    }
+
+    .info-block-value {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .info-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .text-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .hours-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .hours-item.is-today {
+      font-weight: 700;
+      color: var(--ink);
+      background-color: #fef3c7;
+      padding-left: 8px;
+      padding-right: 8px;
+      margin: 0 -8px;
+    }
+
+    .map-frame-wrap {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      min-height: 360px;
+      background-color: #e4e4e7;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 18px 20px;
+      text-align: left;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-trigger:hover {
+      background-color: var(--bg);
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--hero-bg);
+      color: #a1a1aa;
+      padding: 36px 0;
+      font-size: 0.875rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: #d4d4d8;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 920px) {
+      .hero-grid,
+      .estimator-shell,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .estimator-form {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 739px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 32px 0 44px;
+      }
+
+      .section {
+        padding: 46px 0;
+      }
+
+      .gallery-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      body {
+        padding-bottom: 72px;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        background-color: var(--hero-bg);
+        border-top: 2px solid var(--accent);
+        padding: 10px 14px;
+        gap: 10px;
+      }
+
+      .mobile-call-btn {
+        flex: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background-color: var(--accent);
+        color: var(--accent-ink);
+        font-weight: 700;
+        font-size: 0.98rem;
+        padding: 12px 14px;
+        border-radius: 4px;
+        text-decoration: none;
+      }
+
+      .mobile-quote-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #27272a;
+        color: #ffffff;
+        border: 1px solid #52525b;
+        font-weight: 600;
+        font-size: 0.92rem;
+        padding: 12px 14px;
+        border-radius: 4px;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">KF</span>
+        <span>
+          <span class="brand-name">Kansas Fencing Inc.</span>
+          <span class="brand-sub">Manhattan, KS</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#estimate">Quick Estimate</a>
+        <a href="#work">Photos &amp; Reviews</a>
+        <a href="#hours-map">Hours &amp; Map</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="tel:7857767042" class="nav-call">Call (785) 776-7042</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Split-Screen Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill" id="live-status-pill" aria-live="polite">
+            <span class="status-dot" id="live-status-dot"></span>
+            <span id="live-status-text">Checking current hours...</span>
+          </div>
+          <p class="hero-kicker">General Contractor &bull; Manhattan, Kansas</p>
+          <h1>Built-to-Last Residential &amp; Commercial Fencing</h1>
+          <p class="hero-desc">
+            Kansas Fencing Inc. builds and repairs wood, vinyl, composite, chain link, steel, and aluminum fences across Manhattan, KS and surrounding communities.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:7857767042" class="btn-primary">Call (785) 776-7042</a>
+            <a href="#estimate" class="btn-secondary">Build a Quick Estimate Request</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>4.5 / 5 Stars</strong>
+              38 Google Reviews
+            </div>
+            <div class="hero-meta-item">
+              <strong>Mon–Fri, 7:00 AM – 3:30 PM</strong>
+              5005 Murray Rd, Manhattan, KS
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-img-wrap">
+            <img src="photo1.jpg" alt="Completed fence installation by Kansas Fencing Inc.">
+          </div>
+          <div class="hero-card-caption">
+            <span>Local fence installation &amp; repair</span>
+            <span class="rating-badge">
+              <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span>4.5 (38)</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Estimate Selector -->
+    <section class="section" id="estimate">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Project Planner</p>
+          <h2 class="section-title">Quick Estimate Request</h2>
+          <p class="section-lead">
+            Select the fence work you need, choose your timing, and call or email our office with your project details ready.
+          </p>
+        </div>
+
+        <div class="estimator-shell">
+          <div class="estimator-form">
+            <div class="estimator-step">
+              <span class="step-label">1. Select One or More Services</span>
+              <div class="chip-grid" id="service-chips">
+                <button type="button" class="service-chip is-selected" data-service="Wood Privacy Fence" aria-pressed="true">
+                  <span class="chip-check" aria-hidden="true">&#10003;</span>
+                  Wood Privacy Fence
+                </button>
+                <button type="button" class="service-chip" data-service="Chain Link Fence" aria-pressed="false">
+                  <span class="chip-check" aria-hidden="true"></span>
+                  Chain Link Fence
+                </button>
+                <button type="button" class="service-chip" data-service="Vinyl / Aluminum Fence" aria-pressed="false">
+                  <span class="chip-check" aria-hidden="true"></span>
+                  Vinyl / Aluminum Fence
+                </button>
+                <button type="button" class="service-chip" data-service="Gate Repair" aria-pressed="false">
+                  <span class="chip-check" aria-hidden="true"></span>
+                  Gate Repair
+                </button>
+                <button type="button" class="service-chip" data-service="Storm Fence Repair" aria-pressed="false">
+                  <span class="chip-check" aria-hidden="true"></span>
+                  Storm Fence Repair
+                </button>
+              </div>
+            </div>
+
+            <div class="estimator-step">
+              <span class="step-label">2. Preferred Timing</span>
+              <div class="timing-group" id="timing-buttons">
+                <button type="button" class="timing-btn is-selected" data-timing="This Week" aria-pressed="true">This Week</button>
+                <button type="button" class="timing-btn" data-timing="This Month" aria-pressed="false">This Month</button>
+                <button type="button" class="timing-btn" data-timing="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="estimator-step">
+              <label for="project-note" class="step-label">3. Short Project Note (Optional)</label>
+              <textarea id="project-note" class="note-input" placeholder="Example: Approx. 150 ft backyard fence, 1 walk gate, Manhattan address..."></textarea>
+            </div>
+          </div>
+
+          <div class="estimator-summary">
+            <div>
+              <h3 class="summary-title">Your Request Summary</h3>
+              <div class="summary-box" id="estimate-summary-box">
+                <div class="summary-row">
+                  <span class="summary-row-label">Selected Services</span>
+                  <span id="summary-services">Wood Privacy Fence</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-row-label">Timing</span>
+                  <span id="summary-timing">This Week</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-row-label">Project Notes</span>
+                  <span id="summary-note">None added</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a href="tel:7857767042" class="btn-primary btn-block">Call (785) 776-7042</a>
+              <a href="mailto:tricia@kansasfenceco.com" id="summary-mailto" class="btn-outline-dark btn-block">Email Tricia at kansasfenceco.com</a>
+              <button type="button" id="copy-summary-btn" class="btn-outline-dark btn-block">Copy Details to Clipboard</button>
+              <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery & Real Reviews -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Our Work</p>
+          <h2 class="section-title">Recent Fence Projects</h2>
+          <p class="section-lead">
+            From residential yards to commercial properties, see examples of our fence installations and materials.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card" style="margin: 0;">
+            <div class="gallery-img-wrap">
+              <img src="photo1.jpg" alt="Kansas Fencing Inc. fence project photo 1" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">Wood, composite &amp; privacy fencing</figcaption>
+          </figure>
+          <figure class="gallery-card" style="margin: 0;">
+            <div class="gallery-img-wrap">
+              <img src="photo2.jpg" alt="Kansas Fencing Inc. fence project photo 2" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">Clean lines &amp; solid post work</figcaption>
+          </figure>
+          <figure class="gallery-card" style="margin: 0;">
+            <div class="gallery-img-wrap">
+              <img src="photo3.jpg" alt="Kansas Fencing Inc. fence project photo 3" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">Home &amp; business perimeter installs</figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews-header">
+          <div>
+            <p class="section-kicker">Verified Feedback</p>
+            <h2 class="section-title" style="margin-bottom: 0;">Customer Reviews</h2>
+          </div>
+          <div class="rating-summary-pill">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>4.5 Average &bull; 38 Google Reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">6 years ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 10px;">
+                &ldquo;I recently had the pleasure of working with Jon. He is very responsive and is great with communication! I saw a Trex Fencing install they did and the fence looks amazing! I would highly recommend this company to anyone that needs a fence installed!&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; Alexis Crockett</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">2 years ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 10px;">
+                &ldquo;They did a wonderful job! Had a large panel fence moved. Was very reasonable price and quality work! The crew was extremely knowledgeable (hard to find these days) and hard working. Couldn't ask for better results. Wouldn't hesitate to recommend them.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; J Glow</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">6 years ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 10px;">
+                &ldquo;Best fencing contractor in the area. They install cedar fencing that looks amazing and also vinyl, composite, steel or aluminum. Tri City can put in a fence for your home or business and make it look good too!&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; Jon Klimek</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-time">7 years ago</span>
+              </div>
+              <p class="review-text" style="margin-top: 10px;">
+                &ldquo;They put a new vinyl fence in for my back door neighbor, it was installed a bit different than the original, they were kind and fixed my back yard so that my 3 little fur babies couldn't get out and did no charge me. That was above and beyond and for that I appreciate. They could have charged me, but they didn't. They were great to work with, that being said I have also asked for a quote. They did a beautiful job.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; Siegrid Sloan</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Address & Map -->
+    <section class="section" id="hours-map">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Location &amp; Schedule</p>
+          <h2 class="section-title">Hours, Address &amp; Map</h2>
+          <p class="section-lead">
+            Reach us Monday through Friday or stop by our Manhattan, KS location on Murray Rd.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-card">
+            <div>
+              <p class="info-block-label">Address</p>
+              <p class="info-block-value">5005 Murray Rd, Manhattan, KS 66503, USA</p>
+              <div class="info-links">
+                <a href="https://maps.google.com/?cid=11884132451230235943&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="text-link">Open in Google Maps</a>
+                <a href="https://facebook.com/1547752978873521" target="_blank" rel="noopener noreferrer" class="text-link">Facebook Page</a>
+              </div>
+            </div>
+
+            <div>
+              <p class="info-block-label">Direct Contact</p>
+              <p class="info-block-value">
+                <a href="tel:7857767042" style="text-decoration: none;">(785) 776-7042</a>
+              </p>
+              <p style="margin: 4px 0 0; font-size: 0.92rem; color: var(--muted);">
+                Email: <a href="mailto:tricia@kansasfenceco.com" class="text-link">tricia@kansasfenceco.com</a>
+              </p>
+            </div>
+
+            <div>
+              <p class="info-block-label">Business Hours (Central Time)</p>
+              <ul class="hours-list" id="hours-list"></ul>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=5005+Murray+Rd%2C+Manhattan%2C+KS+66503%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              title="Business Location Map"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Common Questions</p>
+          <h2 class="section-title">Fencing FAQ</h2>
+          <p class="section-lead">
+            Helpful answers for homeowners and businesses planning a new fence or repair in the Manhattan, KS area.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What types of fencing do you install and repair?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              We install and service wood and cedar privacy fences, vinyl, composite (including Trex fencing), chain link, steel, and aluminum fences for both residential yards and commercial properties, along with gate repairs and moving or repairing existing panels.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I schedule an on-site estimate?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Call us at (785) 776-7042 during our weekday hours (Monday–Friday, 7:00 AM – 3:30 PM) or email tricia@kansasfenceco.com with your address, the fence style you are considering, and approximate footage. We will follow up to set up a look at your property.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What should I check before fence installation begins?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Before digging starts, it is important to confirm your property lines, review any neighborhood or HOA rules, and make sure underground utilities are marked through Kansas 811. When we review your project, we will go over gate placement, yard slope, and pet-containment needs.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can you repair or relocate an existing fence after storm damage?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Whether Kansas wind damaged a section, a gate needs realignment, or large fence panels need to be moved or adjusted to keep pets safely in the yard, give us a call at (785) 776-7042 to discuss the repair.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Kansas Fencing Inc.</div>
+        <div>5005 Murray Rd, Manhattan, KS 66503, USA &bull; (785) 776-7042</div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:7857767042">Call Now</a>
+        <a href="mailto:tricia@kansasfenceco.com">Email</a>
+        <a href="https://facebook.com/1547752978873521" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://maps.google.com/?cid=11884132451230235943&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar (< 740px) -->
+  <div class="mobile-call-bar" aria-label="Quick mobile actions">
+    <a href="tel:7857767042" class="mobile-call-btn">Call (785) 776-7042</a>
+    <a href="#estimate" class="mobile-quote-btn">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open/Closed status in America/Chicago
+      var hoursData = [
+        "Monday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Tuesday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Wednesday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Thursday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Friday: 7:00\u202fAM\u2009\u2013\u20093:30\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      function normalizeSpaces(str) {
+        return str.replace(/[\u2009\u202f\u00a0]/g, " ").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        var clean = normalizeSpaces(timeStr).toUpperCase();
+        var match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+        if (!match) return null;
+        var hours = parseInt(match[1], 10);
+        var mins = parseInt(match[2], 10);
+        var period = match[3];
+        if (period === "AM" && hours === 12) hours = 0;
+        if (period === "PM" && hours !== 12) hours += 12;
+        return hours * 60 + mins;
+      }
+
+      function getChicagoNow() {
+        var now = new Date();
+        var parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(now);
+
+        var weekday = "";
+        var hour = 0;
+        var minute = 0;
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === "weekday") weekday = parts[i].value;
+          if (parts[i].type === "hour") hour = parseInt(parts[i].value, 10);
+          if (parts[i].type === "minute") minute = parseInt(parts[i].value, 10);
+        }
+        if (hour === 24) hour = 0;
+        return { weekday: weekday, minutes: hour * 60 + minute };
+      }
+
+      function updateHoursAndStatus() {
+        var chicago = getChicagoNow();
+        var hoursListEl = document.getElementById("hours-list");
+        var statusDotEl = document.getElementById("live-status-dot");
+        var statusTextEl = document.getElementById("live-status-text");
+
+        var todaySchedule = "";
+        hoursListEl.innerHTML = "";
+
+        hoursData.forEach(function (entry) {
+          var colonIdx = entry.indexOf(":");
+          var day = entry.slice(0, colonIdx).trim();
+          var desc = normalizeSpaces(entry.slice(colonIdx + 1));
+
+          var li = document.createElement("li");
+          li.className = "hours-item" + (day === chicago.weekday ? " is-today" : "");
+
+          var daySpan = document.createElement("span");
+          daySpan.textContent = day;
+          var timeSpan = document.createElement("span");
+          timeSpan.textContent = desc;
+
+          li.appendChild(daySpan);
+          li.appendChild(timeSpan);
+          hoursListEl.appendChild(li);
+
+          if (day === chicago.weekday) {
+            todaySchedule = desc;
+          }
+        });
+
+        var isOpen = false;
+        var statusLabel = "Closed now";
+
+        if (/open 24 hours/i.test(todaySchedule)) {
+          isOpen = true;
+          statusLabel = "Open 24 hours";
+        } else if (/closed/i.test(todaySchedule) || !todaySchedule) {
+          isOpen = false;
+          statusLabel = "Closed today (" + chicago.weekday + ") \u2022 Opens Mon 7:00 AM";
+        } else {
+          var ranges = todaySchedule.split(",");
+          for (var r = 0; r < ranges.length; r++) {
+            var seg = ranges[r].split(/\u2013|-/);
+            if (seg.length === 2) {
+              var startMins = parseTimeToMinutes(seg[0]);
+              var endMins = parseTimeToMinutes(seg[1]);
+              if (startMins !== null && endMins !== null) {
+                if (chicago.minutes >= startMins && chicago.minutes < endMins) {
+                  isOpen = true;
+                  statusLabel = "Open now \u2022 Closes at " + normalizeSpaces(seg[1]);
+                  break;
+                } else if (chicago.minutes < startMins) {
+                  statusLabel = "Closed now \u2022 Opens at " + normalizeSpaces(seg[0]);
+                } else {
+                  statusLabel = "Closed for today \u2022 Hours: " + todaySchedule;
+                }
+              }
+            }
+          }
+        }
+
+        statusDotEl.className = "status-dot " + (isOpen ? "is-open" : "is-closed");
+        statusTextEl.textContent = statusLabel;
+      }
+
+      updateHoursAndStatus();
+      setInterval(updateHoursAndStatus, 60000);
+
+      // 2. Quick Estimate Selector
+      var selectedServices = ["Wood Privacy Fence"];
+      var selectedTiming = "This Week";
+
+      var serviceChipsContainer = document.getElementById("service-chips");
+      var timingButtonsContainer = document.getElementById("timing-buttons");
+      var projectNoteInput = document.getElementById("project-note");
+
+      var summaryServicesEl = document.getElementById("summary-services");
+      var summaryTimingEl = document.getElementById("summary-timing");
+      var summaryNoteEl = document.getElementById("summary-note");
+      var summaryMailtoEl = document.getElementById("summary-mailto");
+      var copyBtn = document.getElementById("copy-summary-btn");
+      var copyFeedbackEl = document.getElementById("copy-feedback");
+
+      function updateEstimateSummary() {
+        var servicesText = selectedServices.length ? selectedServices.join(", ") : "General Fence Inquiry";
+        var noteText = projectNoteInput.value.trim();
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteText || "None added";
+
+        var emailSubject = "Fence Estimate Request: " + servicesText;
+        var emailBody =
+          "Hello Kansas Fencing Inc.,\n\n" +
+          "I would like to request an estimate for:\n" +
+          "- Services: " + servicesText + "\n" +
+          "- Preferred Timing: " + selectedTiming + "\n" +
+          "- Notes: " + (noteText || "N/A") + "\n\n" +
+          "Best phone/address to reach me:\n";
+
+        summaryMailtoEl.href =
+          "mailto:tricia@kansasfenceco.com?subject=" +
+          encodeURIComponent(emailSubject) +
+          "&body=" +
+          encodeURIComponent(emailBody);
+      }
+
+      serviceChipsContainer.addEventListener("click", function (e) {
+        var btn = e.target.closest(".service-chip");
+        if (!btn) return;
+        var service = btn.getAttribute("data-service");
+        var idx = selectedServices.indexOf(service);
+        var checkEl = btn.querySelector(".chip-check");
+
+        if (idx > -1) {
+          selectedServices.splice(idx, 1);
+          btn.classList.remove("is-selected");
+          btn.setAttribute("aria-pressed", "false");
+          checkEl.textContent = "";
+        } else {
+          selectedServices.push(service);
+          btn.classList.add("is-selected");
+          btn.setAttribute("aria-pressed", "true");
+          checkEl.innerHTML = "&#10003;";
+        }
+        updateEstimateSummary();
+      });
+
+      timingButtonsContainer.addEventListener("click", function (e) {
+        var btn = e.target.closest(".timing-btn");
+        if (!btn) return;
+        selectedTiming = btn.getAttribute("data-timing");
+        var allBtns = timingButtonsContainer.querySelectorAll(".timing-btn");
+        allBtns.forEach(function (b) {
+          var isMatch = b === btn;
+          b.classList.toggle("is-selected", isMatch);
+          b.setAttribute("aria-pressed", isMatch ? "true" : "false");
+        });
+        updateEstimateSummary();
+      });
+
+      projectNoteInput.addEventListener("input", updateEstimateSummary);
+
+      copyBtn.addEventListener("click", function () {
+        var servicesText = selectedServices.length ? selectedServices.join(", ") : "General Fence Inquiry";
+        var noteText = projectNoteInput.value.trim() || "None added";
+        var textToCopy =
+          "Kansas Fencing Inc. Estimate Request\n" +
+          "Services: " + servicesText + "\n" +
+          "Timing: " + selectedTiming + "\n" +
+          "Notes: " + noteText + "\n" +
+          "Phone: (785) 776-7042";
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(textToCopy).then(function () {
+            copyFeedbackEl.textContent = "Summary copied to clipboard.";
+            setTimeout(function () { copyFeedbackEl.textContent = ""; }, 3000);
+          });
+        } else {
+          copyFeedbackEl.textContent = "Ready — call (785) 776-7042 or click Email.";
+        }
+      });
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      var faqList = document.getElementById("faq-list");
+      faqList.addEventListener("click", function (e) {
+        var trigger = e.target.closest(".faq-trigger");
+        if (!trigger) return;
+        var item = trigger.parentElement;
+        var isOpen = item.classList.contains("is-open");
+
+        var allItems = faqList.querySelectorAll(".faq-item");
+        allItems.forEach(function (el) {
+          el.classList.remove("is-open");
+          el.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+        });
+
+        if (!isOpen) {
+          item.classList.add("is-open");
+          trigger.setAttribute("aria-expanded", "true");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

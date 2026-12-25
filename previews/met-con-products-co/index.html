@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Met-Con Products Co | Fencing &amp; General Contracting in Topeka, KS</title>
+  <meta name="description" content="Met-Con Products Co at 4110 SW Topeka Blvd, Topeka, KS. Wood privacy fences, chain link, vinyl &amp; aluminum fencing, gate repair, and storm fence repair. Call (785) 266-8706.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcfbf7;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #15803d;
+      --accent-ink: #ffffff;
+      --hero-bg: #14532d;
+      --border: #e7e5e4;
+      --soft-green: #f0fdf4;
+      --soft-stone: #f5f5f4;
+      --radius: 14px;
+      --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);
+      --shadow-md: 0 12px 32px rgba(20, 83, 45, 0.12);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, iframe {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', serif;
+      color: var(--ink);
+      line-height: 1.2;
+      margin-top: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .site-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: 'Fraunces', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-nav a.nav-link {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .header-nav a.nav-link:hover {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+      text-decoration: none;
+      line-height: 1.2;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background-color: #166534;
+    }
+
+    .btn-light {
+      background-color: var(--surface);
+      color: var(--hero-bg);
+      border-color: var(--border);
+    }
+
+    .btn-light:hover {
+      background-color: #f5f5f4;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--soft-stone);
+    }
+
+    /* Section 1: Asymmetric Overlapping Grid Hero */
+    .hero-section {
+      padding: 36px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-panel {
+      background-color: var(--hero-bg);
+      color: var(--accent-ink);
+      border-radius: 18px;
+      padding: 48px 72px 48px 44px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero-panel h1 {
+      color: #ffffff;
+      font-size: clamp(2rem, 3.6vw, 2.95rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.015em;
+    }
+
+    .hero-lead {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.1rem;
+      margin: 0 0 24px;
+      max-width: 52ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta-outline {
+      background-color: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .hero-cta-outline:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-collage-wrap {
+      margin-left: -44px;
+      position: relative;
+      z-index: 2;
+      background-color: var(--surface);
+      padding: 14px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-collage {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 220px 150px;
+      gap: 10px;
+    }
+
+    .collage-item {
+      border-radius: 12px;
+      overflow: hidden;
+      background-color: var(--soft-stone);
+      border: 1px solid var(--border);
+    }
+
+    .collage-item.main {
+      grid-column: 1 / -1;
+    }
+
+    .collage-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .collage-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 4px 2px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Common Section Styling */
+    .section {
+      padding: 56px 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+      max-width: 680px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Section 2: Live Hours & Neighborhood Coverage */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background-color: var(--soft-stone);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .status-banner.is-open {
+      background-color: var(--soft-green);
+      border-color: #bbf7d0;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: #78716c;
+      flex-shrink: 0;
+    }
+
+    .status-banner.is-open .status-dot {
+      background-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(21, 128, 61, 0.16);
+    }
+
+    .status-detail {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+      border-radius: 6px;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-list li.today-row {
+      background-color: var(--soft-green);
+      font-weight: 700;
+      color: var(--hero-bg);
+    }
+
+    .hours-day {
+      font-weight: 600;
+    }
+
+    .hours-time {
+      color: var(--muted);
+    }
+
+    .hours-list li.today-row .hours-time {
+      color: var(--hero-bg);
+    }
+
+    .coverage-areas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 20px;
+    }
+
+    .area-tag {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .contact-facts {
+      display: grid;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .fact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .fact-label {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .fact-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Section 3: Quick Estimate Builder */
+    .estimate-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .step-block {
+      margin-bottom: 22px;
+    }
+
+    .step-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-label {
+      display: block;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .service-chip, .timing-chip {
+      appearance: none;
+      background-color: var(--bg);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 10px 15px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-chip:hover, .timing-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip[aria-pressed="true"], .timing-chip[aria-pressed="true"] {
+      background-color: var(--hero-bg);
+      border-color: var(--hero-bg);
+      color: #ffffff;
+    }
+
+    .note-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background-color: var(--bg);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.98rem;
+      color: var(--ink);
+      resize: vertical;
+      min-height: 86px;
+    }
+
+    .note-input:focus {
+      outline: 2px solid rgba(21, 128, 61, 0.25);
+      border-color: var(--accent);
+    }
+
+    .summary-card {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-card h3 {
+      color: #ffffff;
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .summary-box {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 18px;
+      font-size: 0.95rem;
+    }
+
+    .summary-line {
+      margin-bottom: 10px;
+    }
+
+    .summary-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-line strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 2px;
+    }
+
+    .summary-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .copy-feedback {
+      font-size: 0.88rem;
+      color: #bbf7d0;
+      min-height: 1.2em;
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    /* Section 4: Reviews & Photo Showcase */
+    .rating-summary-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 22px;
+    }
+
+    .stars {
+      color: #b45309;
+      letter-spacing: 1px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-quote {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+
+    .review-meta {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-time {
+      color: var(--muted);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-frame {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gallery-img-wrap {
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background-color: var(--soft-stone);
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Section 5: Embedded Map & FAQ */
+    .map-faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .map-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-frame-wrap {
+      width: 100%;
+      height: 320px;
+      background-color: var(--soft-stone);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .map-card-footer {
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 17px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-family: 'Fraunces', serif;
+      font-size: 1.06rem;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .faq-trigger:hover {
+      background-color: var(--bg);
+    }
+
+    .faq-icon {
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.97rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #1c1917;
+      color: #e7e5e4;
+      padding: 40px 0;
+      font-size: 0.95rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 24px;
+    }
+
+    .site-footer h3, .site-footer h4 {
+      color: #ffffff;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .site-footer a {
+      color: #bbf7d0;
+    }
+
+    .footer-muted {
+      color: #a8a29e;
+      margin: 0;
+    }
+
+    /* Mobile Sticky Call Bar */
+    .mobile-call-bar {
+      display: none;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .hero-panel {
+        padding: 36px 28px;
+      }
+
+      .hero-collage-wrap {
+        margin-left: 0;
+      }
+
+      .coverage-grid,
+      .estimate-grid,
+      .map-faq-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 739px) {
+      body {
+        padding-bottom: 76px;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .hero-section {
+        padding: 20px 0 40px;
+      }
+
+      .hero-panel {
+        padding: 28px 20px;
+      }
+
+      .hero-collage {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 175px 120px;
+      }
+
+      .section {
+        padding: 40px 0;
+      }
+
+      .reviews-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        background-color: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 10px 14px;
+        gap: 10px;
+        box-shadow: 0 -4px 18px rgba(28, 25, 23, 0.12);
+      }
+
+      .mobile-call-bar .btn {
+        flex: 1;
+        padding: 12px 10px;
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Met-Con Products Co</span>
+        <span class="brand-sub">4110 SW Topeka Blvd · Topeka, KS</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#hours-coverage" class="nav-link">Hours</a>
+        <a href="#estimate" class="nav-link">Quick Estimate</a>
+        <a href="#reviews-gallery" class="nav-link">Reviews</a>
+        <a href="#map-faq" class="nav-link">Map &amp; FAQ</a>
+        <a href="tel:7852668706" class="btn btn-primary">(785) 266-8706</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero: Asymmetric Overlapping Grid -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-panel">
+            <span class="hero-eyebrow">General Contractor &amp; Fencing · Topeka, KS</span>
+            <h1>Dependable fencing and metalwork built to hold up in Kansas weather.</h1>
+            <p class="hero-lead">
+              Located right on SW Topeka Blvd, Met-Con Products Co helps homeowners, shops, and businesses across Topeka with wood privacy fences, chain link, vinyl and aluminum fencing, gate repairs, and storm damage fixes.
+            </p>
+            <div class="hero-actions">
+              <a href="tel:7852668706" class="btn btn-light">Call (785) 266-8706</a>
+              <a href="#estimate" class="btn hero-cta-outline">Build a Quick Estimate</a>
+            </div>
+            <div class="hero-meta-row">
+              <span class="hero-meta-item">★ 4.3 Rating (6 Google Reviews)</span>
+              <span class="hero-meta-item">Mon–Fri · 8:00 AM – 5:00 PM</span>
+            </div>
+          </div>
+
+          <div class="hero-collage-wrap">
+            <div class="hero-collage">
+              <div class="collage-item main">
+                <img src="photo1.jpg" alt="Met-Con Products Co fencing and contracting work in Topeka">
+              </div>
+              <div class="collage-item">
+                <img src="photo2.jpg" alt="Fence installation and materials from Met-Con Products Co">
+              </div>
+              <div class="collage-item">
+                <img src="photo3.jpg" alt="Gate and perimeter work by Met-Con Products Co">
+              </div>
+            </div>
+            <div class="collage-caption">
+              <span>4110 SW Topeka Blvd, Topeka, KS 66609</span>
+              <a href="#reviews-gallery">See photos &amp; reviews →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Live Hours & Neighborhood Coverage -->
+    <section id="hours-coverage" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Hours &amp; Local Service</span>
+          <h2>Open weekdays in South Topeka</h2>
+          <p>Check whether our shop is open right now in Central Time (Topeka, KS), review our weekly schedule, and see the neighborhoods we serve.</p>
+        </div>
+
+        <div class="coverage-grid">
+          <div class="card">
+            <div id="live-status-banner" class="status-banner" aria-live="polite">
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="live-status-text">Checking current hours...</span>
+              </span>
+              <span id="live-status-sub" class="status-detail">Topeka, KS (CT)</span>
+            </div>
+
+            <ul id="hours-list" class="hours-list">
+              <!-- Populated and highlighted by JS from verified hours array -->
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Where we work around Topeka</h3>
+            <p style="color: var(--muted); margin-top: 6px;">
+              From our yard on SW Topeka Blvd, we handle residential yards, commercial lots, and shop projects throughout Topeka and nearby Shawnee County communities.
+            </p>
+            <div class="coverage-areas">
+              <span class="area-tag">South Topeka</span>
+              <span class="area-tag">Westboro &amp; Gage Park</span>
+              <span class="area-tag">Montara &amp; Forbes Field</span>
+              <span class="area-tag">Downtown Topeka</span>
+              <span class="area-tag">North Topeka</span>
+              <span class="area-tag">Shawnee County</span>
+            </div>
+            <div class="contact-facts">
+              <div class="fact-row">
+                <span class="fact-label">Phone</span>
+                <a href="tel:7852668706" class="fact-value">(785) 266-8706</a>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Address</span>
+                <span class="fact-value">4110 SW Topeka Blvd, Topeka, KS 66609, USA</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Email</span>
+                <a href="mailto:youroffice@domain.com" class="fact-value">youroffice@domain.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Quick Estimate Builder -->
+    <section id="estimate" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Quick Estimate Builder</span>
+          <h2>Put together your fence or repair request</h2>
+          <p>Select one or more services, choose your preferred timing, and add a quick note. Your summary updates automatically so you can call or email with everything ready.</p>
+        </div>
+
+        <div class="estimate-grid">
+          <div class="card">
+            <div class="step-block">
+              <span class="step-label">1. What do you need help with? (Select 1 or more)</span>
+              <div id="service-chips" class="chip-group" role="group" aria-label="Fence services">
+                <button type="button" class="service-chip" data-service="Wood Privacy Fence" aria-pressed="true">✓ Wood Privacy Fence</button>
+                <button type="button" class="service-chip" data-service="Chain Link Fence" aria-pressed="false">Chain Link Fence</button>
+                <button type="button" class="service-chip" data-service="Vinyl / Aluminum Fence" aria-pressed="false">Vinyl / Aluminum Fence</button>
+                <button type="button" class="service-chip" data-service="Gate Repair" aria-pressed="false">Gate Repair</button>
+                <button type="button" class="service-chip" data-service="Storm Fence Repair" aria-pressed="false">Storm Fence Repair</button>
+              </div>
+            </div>
+
+            <div class="step-block">
+              <span class="step-label">2. When are you hoping to get started?</span>
+              <div id="timing-chips" class="chip-group" role="group" aria-label="Project timing">
+                <button type="button" class="timing-chip" data-timing="Today" aria-pressed="false">Today</button>
+                <button type="button" class="timing-chip" data-timing="This Week" aria-pressed="true">This Week</button>
+                <button type="button" class="timing-chip" data-timing="Flexible" aria-pressed="false">Flexible</button>
+              </div>
+            </div>
+
+            <div class="step-block">
+              <label for="project-note" class="step-label">3. Short project note (optional)</label>
+              <textarea id="project-note" class="note-input" placeholder="Example: Back yard gate is sagging after wind, or looking for roughly 150 ft of privacy fence near SW Gage Blvd."></textarea>
+            </div>
+          </div>
+
+          <aside class="summary-card" aria-live="polite">
+            <h3>Your Project Summary</h3>
+            <div class="summary-box">
+              <div class="summary-line">
+                <strong>Selected Services</strong>
+                <span id="summary-services">Wood Privacy Fence</span>
+              </div>
+              <div class="summary-line">
+                <strong>Preferred Timing</strong>
+                <span id="summary-timing">This Week</span>
+              </div>
+              <div class="summary-line">
+                <strong>Notes</strong>
+                <span id="summary-note">No extra notes added yet.</span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <a id="estimate-call-btn" href="tel:7852668706" class="btn btn-light">Call (785) 266-8706 Now</a>
+              <a id="estimate-email-btn" href="mailto:youroffice@domain.com" class="btn hero-cta-outline">Email This Request</a>
+              <button type="button" id="copy-summary-btn" class="btn hero-cta-outline">Copy Summary to Clipboard</button>
+            </div>
+            <div id="copy-feedback" class="copy-feedback" role="status"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Reviews & Photo Showcase -->
+    <section id="reviews-gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Customer Feedback &amp; Photos</span>
+          <h2>What Topeka customers say</h2>
+          <p>Real feedback from Google reviews alongside photos of work and materials from Met-Con Products Co.</p>
+        </div>
+
+        <div class="rating-summary-bar">
+          <span class="stars" aria-hidden="true">★★★★☆</span>
+          <span>4.3 out of 5 stars · Based on 6 Google reviews</span>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="review-quote" style="margin-top: 10px;">
+                “Very helpful guys...they built me an EXCELLENT spiral staircase for my shop.”
+              </blockquote>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Google Reviewer</span>
+              <span class="review-time">8 years ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="review-quote" style="margin-top: 10px;">
+                “Very helpful and easy to work with.  Quality work.”
+              </blockquote>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Blaine Smith</span>
+              <span class="review-time">10 years ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="review-quote" style="margin-top: 10px;">
+                “Greatest people, Company....Here in Topeka,ks...”
+              </blockquote>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Dale Cubie</span>
+              <span class="review-time">4 years ago</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-frame">
+            <div class="gallery-img-wrap">
+              <img src="photo1.jpg" alt="Met-Con Products Co fencing project photo 1">
+            </div>
+          </div>
+          <div class="gallery-frame">
+            <div class="gallery-img-wrap">
+              <img src="photo2.jpg" alt="Met-Con Products Co fencing project photo 2">
+            </div>
+          </div>
+          <div class="gallery-frame">
+            <div class="gallery-img-wrap">
+              <img src="photo3.jpg" alt="Met-Con Products Co fencing project photo 3">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Embedded Map & FAQ -->
+    <section id="map-faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Directions &amp; Common Questions</span>
+          <h2>Visit us on SW Topeka Blvd or read our FAQ</h2>
+          <p>Stop by during weekday business hours or call ahead to talk through your fence or repair job.</p>
+        </div>
+
+        <div class="map-faq-grid">
+          <div class="map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=4110+SW+Topeka+Blvd%2C+Topeka%2C+KS+66609%2C+USA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                title="Business Location Map"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="map-card-footer">
+              <div>
+                <strong style="display: block;">Met-Con Products Co</strong>
+                <span style="color: var(--muted); font-size: 0.92rem;">4110 SW Topeka Blvd, Topeka, KS 66609, USA</span>
+              </div>
+              <a href="https://maps.google.com/?cid=6234041280859372066&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Open in Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faq-accordion">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>How do I schedule a fence estimate in Topeka?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                Give us a call at <a href="tel:7852668706">(785) 266-8706</a> Monday through Friday between 8:00 AM and 5:00 PM, or use the Quick Estimate tool above to email your project details. We will go over measurements, fence style, and site access with you.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Do you repair storm-damaged fences and sagging gates?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                Yes. Kansas wind and storms can knock down panels, loosen posts, or twist latches out of alignment. Call us for gate repair and storm fence repair so we can assess whether sections need re-setting, hardware replacement, or new panels.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What types of fencing do you work with?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                We handle wood privacy fences, chain link fencing for residential yards and commercial lots, and vinyl or aluminum fencing depending on your property needs and maintenance preferences.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Should I check property lines or utility locates before installation?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                Yes, knowing your lot pins and calling Kansas 811 for underground utility locates before digging fence posts keeps your project safe and avoids boundary headaches with neighbors or the City of Topeka.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Met-Con Products Co</h3>
+        <p class="footer-muted">General Contractor &amp; Fencing serving Topeka, KS.</p>
+        <p class="footer-muted" style="margin-top: 8px;">4110 SW Topeka Blvd, Topeka, KS 66609, USA</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p style="margin: 0 0 6px;"><a href="tel:7852668706">(785) 266-8706</a></p>
+        <p style="margin: 0;"><a href="mailto:youroffice@domain.com">youroffice@domain.com</a></p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p class="footer-muted">Monday – Friday: 8:00 AM – 5:00 PM</p>
+        <p class="footer-muted">Saturday – Sunday: Closed</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Call Bar (< 740px) -->
+  <div class="mobile-call-bar" role="region" aria-label="Quick Contact Actions">
+    <a href="tel:7852668706" class="btn btn-primary">Call (785) 266-8706</a>
+    <a href="#estimate" class="btn btn-outline">Quick Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Live Open / Closed Status in America/Chicago
+      const VERIFIED_HOURS = [
+        "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ];
+
+      const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+      function normalizeSpaces(str) {
+        return str.replace(/[\u202f\u2009\u00a0\s]+/g, " ").trim();
+      }
+
+      function parseTimeToMinutes(timeStr) {
+        const clean = normalizeSpaces(timeStr).toUpperCase();
+        const match = clean.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+        if (!match) return null;
+        let hour = parseInt(match[1], 10);
+        const minute = parseInt(match[2], 10);
+        const period = match[3];
+        if (period === "AM" && hour === 12) hour = 0;
+        if (period === "PM" && hour !== 12) hour += 12;
+        return hour * 60 + minute;
+      }
+
+      function parseSchedule(hoursArr) {
+        const schedule = {};
+        hoursArr.forEach((line) => {
+          const colonIdx = line.indexOf(":");
+          if (colonIdx === -1) return;
+          const day = normalizeSpaces(line.slice(0, colonIdx));
+          const rawRange = normalizeSpaces(line.slice(colonIdx + 1));
+
+          if (/^closed$/i.test(rawRange)) {
+            schedule[day] = { type: "closed", display: "Closed" };
+          } else if (/^open 24 hours$/i.test(rawRange)) {
+            schedule[day] = { type: "24h", display: "Open 24 hours" };
+          } else {
+            const parts = rawRange.split(/\s*[\u2013\u2014-]\s*/);
+            if (parts.length === 2) {
+              const startMin = parseTimeToMinutes(parts[0]);
+              const endMin = parseTimeToMinutes(parts[1]);
+              if (startMin !== null && endMin !== null) {
+                schedule[day] = {
+                  type: "range",
+                  startMin,
+                  endMin,
+                  openLabel: parts[0],
+                  closeLabel: parts[1],
+                  display: parts[0] + " – " + parts[1]
+                };
+                return;
+              }
+            }
+            schedule[day] = { type: "closed", display: rawRange };
+          }
+        });
+        return schedule;
+      }
+
+      function getChicagoNow() {
+        const now = new Date();
+        const parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "long",
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(now);
+
+        let weekday = "Monday";
+        let hour = 0;
+        let minute = 0;
+        parts.forEach((p) => {
+          if (p.type === "weekday") weekday = p.value;
+          if (p.type === "hour") hour = parseInt(p.value, 10) % 24;
+          if (p.type === "minute") minute = parseInt(p.value, 10);
+        });
+
+        return {
+          weekday,
+          minutes: hour * 60 + minute
+        };
+      }
+
+      function findNextOpen(schedule, currentDayName) {
+        const startIdx = DAY_NAMES.indexOf(currentDayName);
+        for (let offset = 1; offset <= 7; offset++) {
+          const nextDay = DAY_NAMES[(startIdx + offset) % 7];
+          const entry = schedule[nextDay];
+          if (entry && entry.type === "24h") {
+            return offset === 1 ? "Opens tomorrow (Open 24 hours)" : "Opens " + nextDay;
+          }
+          if (entry && entry.type === "range") {
+            return (offset === 1 ? "Opens tomorrow at " : "Opens " + nextDay + " at ") + entry.openLabel;
+          }
+        }
+        return "See weekly hours below";
+      }
+
+      function renderHoursAndStatus() {
+        const schedule = parseSchedule(VERIFIED_HOURS);
+        const chicago = getChicagoNow();
+        const todayEntry = schedule[chicago.weekday];
+
+        const banner = document.getElementById("live-status-banner");
+        const statusText = document.getElementById("live-status-text");
+        const statusSub = document.getElementById("live-status-sub");
+        const hoursList = document.getElementById("hours-list");
+
+        let isOpen = false;
+        let subMessage = "";
+
+        if (todayEntry) {
+          if (todayEntry.type === "24h") {
+            isOpen = true;
+            subMessage = "Open 24 hours · Topeka, KS (CT)";
+          } else if (todayEntry.type === "range") {
+            if (chicago.minutes >= todayEntry.startMin && chicago.minutes < todayEntry.endMin) {
+              isOpen = true;
+              subMessage = "Closes at " + todayEntry.closeLabel + " CT";
+            } else if (chicago.minutes < todayEntry.startMin) {
+              isOpen = false;
+              subMessage = "Opens today at " + todayEntry.openLabel + " CT";
+            } else {
+              isOpen = false;
+              subMessage = findNextOpen(schedule, chicago.weekday);
+            }
+          } else {
+            isOpen = false;
+            subMessage = findNextOpen(schedule, chicago.weekday);
+          }
+        }
+
+        banner.classList.toggle("is-open", isOpen);
+        statusText.textContent = isOpen ? "Open Now" : "Closed Now";
+        statusSub.textContent = subMessage;
+
+        hoursList.innerHTML = "";
+        VERIFIED_HOURS.forEach((line) => {
+          const idx = line.indexOf(":");
+          const day = normalizeSpaces(line.slice(0, idx));
+          const display = schedule[day] ? schedule[day].display : normalizeSpaces(line.slice(idx + 1));
+
+          const li = document.createElement("li");
+          if (day === chicago.weekday) {
+            li.className = "today-row";
+          }
+
+          const daySpan = document.createElement("span");
+          daySpan.className = "hours-day";
+          daySpan.textContent = day === chicago.weekday ? day + " (Today)" : day;
+
+          const timeSpan = document.createElement("span");
+          timeSpan.className = "hours-time";
+          timeSpan.textContent = display;
+
+          li.appendChild(daySpan);
+          li.appendChild(timeSpan);
+          hoursList.appendChild(li);
+        });
+      }
+
+      renderHoursAndStatus();
+      setInterval(renderHoursAndStatus, 60000);
+
+      // 2. Quick Estimate / Service Selector
+      const serviceChips = document.querySelectorAll(".service-chip");
+      const timingChips = document.querySelectorAll(".timing-chip");
+      const noteInput = document.getElementById("project-note");
+
+      const summaryServicesEl = document.getElementById("summary-services");
+      const summaryTimingEl = document.getElementById("summary-timing");
+      const summaryNoteEl = document.getElementById("summary-note");
+      const emailBtn = document.getElementById("estimate-email-btn");
+      const copyBtn = document.getElementById("copy-summary-btn");
+      const copyFeedback = document.getElementById("copy-feedback");
+
+      let selectedServices = ["Wood Privacy Fence"];
+      let selectedTiming = "This Week";
+
+      function updateEstimateSummary() {
+        const servicesText = selectedServices.length > 0
+          ? selectedServices.join(", ")
+          : "General Fencing Inquiry (no specific service selected)";
+        const noteText = noteInput.value.trim() || "No extra notes added yet.";
+
+        summaryServicesEl.textContent = servicesText;
+        summaryTimingEl.textContent = selectedTiming;
+        summaryNoteEl.textContent = noteText;
+
+        const subject = "Fence Estimate Request - " + (selectedServices[0] || "Met-Con Products Co");
+        const body = [
+          "Hello Met-Con Products Co,",
+          "",
+          "I would like an estimate for the following:",
+          "Services: " + servicesText,
+          "Preferred Timing: " + selectedTiming,
+          "Notes: " + (noteInput.value.trim() || "None"),
+          "",
+          "Thank you!"
+        ].join("\n");
+
+        emailBtn.href = "mailto:youroffice@domain.com?subject=" +
+          encodeURIComponent(subject) +
+          "&body=" + encodeURIComponent(body);
+      }
+
+      serviceChips.forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const serviceName = chip.getAttribute("data-service");
+          const pressed = chip.getAttribute("aria-pressed") === "true";
+
+          if (pressed) {
+            selectedServices = selectedServices.filter((s) => s !== serviceName);
+            chip.setAttribute("aria-pressed", "false");
+            chip.textContent = serviceName;
+          } else {
+            selectedServices.push(serviceName);
+            chip.setAttribute("aria-pressed", "true");
+            chip.textContent = "✓ " + serviceName;
+          }
+          updateEstimateSummary();
+        });
+      });
+
+      timingChips.forEach((chip) => {
+        chip.addEventListener("click", () => {
+          timingChips.forEach((c) => c.setAttribute("aria-pressed", "false"));
+          chip.setAttribute("aria-pressed", "true");
+          selectedTiming = chip.getAttribute("data-timing");
+          updateEstimateSummary();
+        });
+      });
+
+      noteInput.addEventListener("input", updateEstimateSummary);
+
+      copyBtn.addEventListener("click", () => {
+        const servicesText = selectedServices.length > 0 ? selectedServices.join(", ") : "General Fencing Inquiry";
+        const summaryString =
+          "Met-Con Products Co Estimate Request\n" +
+          "Services: " + servicesText + "\n" +
+          "Timing: " + selectedTiming + "\n" +
+          "Notes: " + (noteInput.value.trim() || "None") + "\n" +
+          "Phone: (785) 266-8706";
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summaryString).then(() => {
+            copyFeedback.textContent = "Summary copied. Paste it into an email or text message.";
+            setTimeout(() => { copyFeedback.textContent = ""; }, 4000);
+          }).catch(() => {
+            copyFeedback.textContent = "Unable to copy automatically — please use Email or Call above.";
+          });
+        } else {
+          copyFeedback.textContent = "Please use Email This Request or Call (785) 266-8706 above.";
+        }
+      });
+
+      updateEstimateSummary();
+
+      // 3. FAQ Accordion
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach((item) => {
+        const trigger = item.querySelector(".faq-trigger");
+        trigger.addEventListener("click", () => {
+          const isOpen = item.classList.contains("is-open");
+          faqItems.forEach((other) => {
+            other.classList.remove("is-open");
+            other.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
